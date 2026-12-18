@@ -34,23 +34,6 @@ Name: VPN切换
 
 Package: com.minis.cclighttime
 Version: 0.1.31
-Architecture: iphoneos-arm64e
-Maintainer: Ntonia
-Installed-Size: 472
-Depends: com.opa334.ccsupport, firmware (>= 15.0)
-Filename: debs/自动锁定_0.1.31_roothide.deb
-Size: 84344
-MD5sum: fd61fbb4e4f17cc6c8511bd9bca197b2
-SHA1: dcc3a082dbd4671fd70730cca7b76493c7ccb2ea
-SHA256: 43fa98a69af4ceb4231458fd6a3577d27ce12e674fc7987506f48bc3585eae22
-Section: CC模块
-Description: 自定义多少时间锁屏控制中心模块（适配 iOS 16–17.3.1，无根/隐根双版本）
-Author: Ntonia
-Icon: https://raw.githubusercontent.com/ytj291148207-design/Ntonia-GameCard/cclighttime-rootHide-fix/CCLightTime/art/package-icon-sileo.png
-Name: 自动锁定cc模块
-
-Package: com.minis.cclighttime
-Version: 0.1.31
 Architecture: iphoneos-arm64
 Maintainer: Ntonia
 Installed-Size: 472
@@ -66,60 +49,43 @@ Author: Ntonia
 Icon: https://raw.githubusercontent.com/ytj291148207-design/Ntonia-GameCard/cclighttime-rootHide-fix/CCLightTime/art/package-icon-sileo.png
 Name: 自动锁定cc模块
 
-Package: com.netskao.batterycycletime
-Version: 5.02
-Architecture: iphoneos-arm64
+Package: com.minis.cclighttime
+Version: 0.1.31
+Architecture: iphoneos-arm64e
 Maintainer: Ntonia
-Installed-Size: 1460
-Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0), com.opa334.ccsupport
-Filename: debs/电池周期_5.02_rootless.deb
-Size: 303490
-MD5sum: a62a60fcd70c5d1f98c1ad8d8480fa6f
-SHA1: 74164099b3d2238eacc09bc637fcf372074a03f5
-SHA256: 8cbcba119c5b6fc880965609982cb1922510c1932d96ad36b307d1aa5724929d
-Section: 工具
+Installed-Size: 472
+Depends: com.opa334.ccsupport, firmware (>= 15.0)
+Filename: debs/自动锁定_0.1.31_roothide.deb
+Size: 84344
+MD5sum: fd61fbb4e4f17cc6c8511bd9bca197b2
+SHA1: dcc3a082dbd4671fd70730cca7b76493c7ccb2ea
+SHA256: 43fa98a69af4ceb4231458fd6a3577d27ce12e674fc7987506f48bc3585eae22
+Section: CC模块
+Description: 自定义多少时间锁屏控制中心模块（适配 iOS 16–17.3.1，无根/隐根双版本）
+Author: Ntonia
+Icon: https://raw.githubusercontent.com/ytj291148207-design/Ntonia-GameCard/cclighttime-rootHide-fix/CCLightTime/art/package-icon-sileo.png
+Name: 自动锁定cc模块
+
+Package: com.ntonia.batterycycletime
+Name: 电池周期
 Description: 此插件主要的作用是停止充电后记录亮屏与息屏的时间，便于查看续航与app耗电是否有正常；新增充电记录详情，调取MiniWatts的检测方法，取纳实用功能简化内容。
  .
  新增控制中心cc模块，点击与长按即可展示卡片显示亮屏/熄屏/合计详情；素材太阳转圈圈可在设置-控制中心-电池周期模块点击进入调节转速。
  .
  素材不喜欢可自行filza跳转到插件路径更换自己的素材。
+Maintainer: Ntonia
 Author: Ntonia
+Section: 工具
+Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0), com.opa334.ccsupport
 Icon: https://cdn.jsdelivr.net/gh/ytj291148207-design/Ntonia-GameCard@e4a9c27fbfbbacf6dfa24833b64a1b9e043741c7/BatteryCycleTime/icon/icon-sileo.png
-Name: 电池周期
-
-Package: com.netskao.perfectgrabber
-Version: 3.0
 Architecture: iphoneos-arm64
-Maintainer: Ntonia
-Installed-Size: 1032
-Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0)
-Filename: debs/游戏便捷卡片_3.0_rootless.deb
-Size: 228310
-MD5sum: bdc27a00c379e8de9b89ed6227711086
-SHA1: 487f60fc578eb036b7b502dd2d7817c2255e1de2
-SHA256: 138c3f38178ed42c6212ad95c411149c15f459c2629416a819c7685db44f6d32
-Section: 工具
-Description: 游戏界面下拉通知栏感受震动呼出卡片，再次下拉展开播放控制
-Author: Ntonia
-Icon: https://raw.githubusercontent.com/ytj291148207-design/Ntonia-GameCard/main/icon/NtoniaGameCard.png
-Name: 游戏便捷卡片
-
-Package: com.netskao.perfectgrabber
-Version: 3.0+roothide
-Architecture: iphoneos-arm64e
-Maintainer: Ntonia
-Installed-Size: 1032
-Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0)
-Filename: debs/游戏便捷卡片_3.0_roothide.deb
-Size: 365008
-MD5sum: 2b1b42b8a8840388b2f20f8b882fb1ed
-SHA1: b49c69cc03e29dc3717aa3be3fdb970c1fed3947
-SHA256: f00dd7d5bfad351ae1fdbda945add46c843309d310615af565749af4e5571f42
-Section: 工具
-Description: 游戏界面下拉通知栏感受震动呼出卡片，再次下拉展开播放控制
-Author: Ntonia
-Icon: https://raw.githubusercontent.com/ytj291148207-design/Ntonia-GameCard/main/icon/NtoniaGameCard.png
-Name: 游戏便捷卡片
+Version: 5.02
+Installed-Size: 1460
+Filename: debs/电池周期_5.02_rootless.deb
+Size: 303454
+MD5sum: 525389518d983ed3a5ae34e2233fad9d
+SHA1: 479b1f784dd149f3c06d2715b6048e3c08b5a7ce
+SHA256: 302277cc904a074ad16ddc4578f2ceafebb472c521e3429f59b5362429cf7a86
 
 Package: com.ntonia.batterycycletime
 Version: 5.02+roothide
@@ -143,20 +109,20 @@ Icon: https://cdn.jsdelivr.net/gh/ytj291148207-design/Ntonia-GameCard@e4a9c27fbf
 Name: 电池周期
 
 Package: com.ntonia.lockscreenheader
-Version: 0.1.4
-Architecture: iphoneos-arm64
-Maintainer: Ntonia
-Installed-Size: 344
-Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0), firmware (<< 17.4)
-Filename: debs/锁屏信息隐藏_0.1.4_Rootless.deb
-Size: 12490
-MD5sum: 1641dc1937413cc6a351313f3f3f1a11
-SHA1: 515a5f3cae9e5c46887d3fff1dc77d6e4026269e
-SHA256: 4f4ec17dab94fbe7ca76800c7542178e680c83cb6b5ce830f1aebcf690dcca42
-Section: Tweaks
-Description: 一键隐藏锁屏时间上方的日期/天气内联信息，保留大号时间。适配 iOS 15.0–17.3.1。
-Author: Ntonia
 Name: 锁屏信息隐藏
+Description: 一键隐藏锁屏时间上方的日期/天气内联信息，保留大号时间。适配 iOS 15.0–17.3.1。
+Maintainer: Ntonia
+Author: Ntonia
+Section: 工具
+Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0), firmware (<< 17.4)
+Architecture: iphoneos-arm64
+Version: 0.1.4
+Installed-Size: 344
+Filename: debs/锁屏信息隐藏_0.1.4_Rootless.deb
+Size: 12468
+MD5sum: c738aabb0ec8615240c6d2bf55698f13
+SHA1: ad6f0c9445c588233f4179bbf639493ffea78e4c
+SHA256: 48d8c67129101b6f70fbf78da791ec661f935423216e87fcd6d12c680fcd614f
 
 Package: com.ntonia.lockscreenheader
 Version: 0.1.4+roothide
@@ -173,6 +139,42 @@ Section: 工具
 Description: 一键隐藏锁屏时间上方的日期/天气内联信息，保留大号时间。适配 iOS 15.0–17.3.1。
 Author: Ntonia
 Name: 锁屏信息隐藏
+
+Package: com.ntonia.perfectgrabber
+Name: 游戏便捷卡片
+Description: 游戏界面下拉通知栏感受震动呼出卡片，再次下拉展开播放控制
+Maintainer: Ntonia
+Author: Ntonia
+Section: 工具
+icon: https://raw.githubusercontent.com/ytj291148207-design/Ntonia-GameCard/main/icon/NtoniaGameCard.png
+Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0)
+Architecture: iphoneos-arm64
+Version: 3.0
+Installed-Size: 1032
+Icon: https://raw.githubusercontent.com/ytj291148207-design/Ntonia-GameCard/main/icon/NtoniaGameCard.png
+Filename: debs/游戏便捷卡片_3.0_rootless.deb
+Size: 228314
+MD5sum: 6df770807444399b8b6831dfb28936af
+SHA1: ee021e11d184bddfba3dd3f7926c6919e1e0da49
+SHA256: 20c9af568f403b1af604d5ef9b02e20d11111bff2ca781138233db70f781b041
+
+Package: com.ntonia.perfectgrabber
+Name: 游戏便捷卡片
+Description: 游戏界面下拉通知栏感受震动呼出卡片，再次下拉展开播放控制
+Maintainer: Ntonia
+Author: Ntonia
+Section: 工具
+icon: https://raw.githubusercontent.com/ytj291148207-design/Ntonia-GameCard/main/icon/NtoniaGameCard.png
+Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0)
+Architecture: iphoneos-arm64e
+Version: 3.0+roothide
+Installed-Size: 1032
+Icon: https://raw.githubusercontent.com/ytj291148207-design/Ntonia-GameCard/main/icon/NtoniaGameCard.png
+Filename: debs/游戏便捷卡片_3.0_roothide.deb
+Size: 364992
+MD5sum: c59b28e038246fa1917f465d4b05471e
+SHA1: b368c3fca952c908f5dd3393ae72156a7d45799c
+SHA256: 22b984b0332f94374ca4d275af920e22c42b566517ffcbea6d09a064113b3f51
 
 Package: com.ntonia.picsewcc
 Version: 1.1.0
