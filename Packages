@@ -229,6 +229,40 @@ Author: Ntonia
 Icon: https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/a7/79/05/a7790535-af8f-e78e-1c0f-c9836af852f2/AppIcon-0-0-1x_U007epad-0-1-0-85-220.jpeg/512x512bb.jpg
 Name: Picsew-cc模块
 
+Package: com.ntonia.picsewcc
+Name: Picsew-cc模块
+Description: picsew长截图录屏cc模块，点击模块即可开始，第一次震动代表开始录制，第二次震动代表停止录制，等待Picsew软件弹窗即可（前提要有软件）；可自行切换模块大小与素材。
+Icon: https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/a7/79/05/a7790535-af8f-e78e-1c0f-c9836af852f2/AppIcon-0-0-1x_U007epad-0-1-0-85-220.jpeg/512x512bb.jpg
+Maintainer: Ntonia
+Author: Ntonia
+Section: Control Center (Modules)
+Depends: mobilesubstrate, com.opa334.ccsupport, firmware (>= 15.0)
+Architecture: iphoneos-arm64
+Version: 1.0.8
+Installed-Size: 392
+Filename: debs/PicsewCC-1.0.8-rootless.deb
+Size: 49664
+MD5sum: 0251e5615453f1c821f2584d192babd5
+SHA1: f7eb56da106a17be95e3b8ea145b9363ff308c95
+SHA256: 49ae559f93ac521d9dc293ca891582c3b0f1096384cfe6b05d4ff623de79b6f4
+
+Package: com.ntonia.picsewcc
+Name: Picsew-cc模块
+Description: picsew长截图录屏cc模块，点击模块即可开始，第一次震动代表开始录制，第二次震动代表停止录制，等待Picsew软件弹窗即可（前提要有软件）；可自行切换模块大小与素材。
+Icon: https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/a7/79/05/a7790535-af8f-e78e-1c0f-c9836af852f2/AppIcon-0-0-1x_U007epad-0-1-0-85-220.jpeg/512x512bb.jpg
+Maintainer: Ntonia
+Author: Ntonia
+Section: Control Center (Modules)
+Depends: mobilesubstrate, com.opa334.ccsupport, firmware (>= 15.0)
+Architecture: iphoneos-arm64e
+Version: 1.0.8+roothide
+Installed-Size: 392
+Filename: debs/PicsewCC-1.0.8-roothide.deb
+Size: 68026
+MD5sum: 1516721f19ccbdc2c3163c306194683d
+SHA1: 1ca58b5d9c64bdce723a84a0301afb501535fc9e
+SHA256: 78c4a3107b05f88ca8bb5a309c4ed8733fef7452aa256c26fb0310c7258e855a
+
 Package: com.ntonia.repo.info
 Version: 1.0.0
 Architecture: all
