@@ -34,23 +34,6 @@ Name: VPN切换
 
 Package: com.minis.cclighttime
 Version: 0.1.31
-Architecture: iphoneos-arm64e
-Maintainer: Ntonia
-Installed-Size: 472
-Depends: com.opa334.ccsupport, firmware (>= 15.0)
-Filename: debs/自动锁定_0.1.31_roothide.deb
-Size: 84344
-MD5sum: fd61fbb4e4f17cc6c8511bd9bca197b2
-SHA1: dcc3a082dbd4671fd70730cca7b76493c7ccb2ea
-SHA256: 43fa98a69af4ceb4231458fd6a3577d27ce12e674fc7987506f48bc3585eae22
-Section: CC模块
-Description: 自定义多少时间锁屏控制中心模块（适配 iOS 16–17.3.1，无根/隐根双版本）
-Author: Ntonia
-Icon: https://raw.githubusercontent.com/ytj291148207-design/Ntonia-GameCard/cclighttime-rootHide-fix/CCLightTime/art/package-icon-sileo.png
-Name: 自动锁定cc模块
-
-Package: com.minis.cclighttime
-Version: 0.1.31
 Architecture: iphoneos-arm64
 Maintainer: Ntonia
 Installed-Size: 472
@@ -60,6 +43,23 @@ Size: 61108
 MD5sum: a6cbaa9d8ea0e4db6dd3e987bc84cee6
 SHA1: 86d28ee8b5bf45da967d214c4f0df39c2e3d5e8e
 SHA256: 47c4589c2455f071781a45d9a9ee2a6426c30191d99752a98c31d5e44114efbe
+Section: CC模块
+Description: 自定义多少时间锁屏控制中心模块（适配 iOS 16–17.3.1，无根/隐根双版本）
+Author: Ntonia
+Icon: https://raw.githubusercontent.com/ytj291148207-design/Ntonia-GameCard/cclighttime-rootHide-fix/CCLightTime/art/package-icon-sileo.png
+Name: 自动锁定cc模块
+
+Package: com.minis.cclighttime
+Version: 0.1.31
+Architecture: iphoneos-arm64e
+Maintainer: Ntonia
+Installed-Size: 472
+Depends: com.opa334.ccsupport, firmware (>= 15.0)
+Filename: debs/自动锁定_0.1.31_roothide.deb
+Size: 84344
+MD5sum: fd61fbb4e4f17cc6c8511bd9bca197b2
+SHA1: dcc3a082dbd4671fd70730cca7b76493c7ccb2ea
+SHA256: 43fa98a69af4ceb4231458fd6a3577d27ce12e674fc7987506f48bc3585eae22
 Section: CC模块
 Description: 自定义多少时间锁屏控制中心模块（适配 iOS 16–17.3.1，无根/隐根双版本）
 Author: Ntonia
@@ -194,6 +194,40 @@ Section: 工具
 Description: 一键隐藏锁屏时间上方的日期/天气内联信息，保留大号时间。适配 iOS 15.0–17.3.1。
 Author: Ntonia
 Name: 锁屏信息隐藏
+
+Package: com.ntonia.picsewcc
+Name: Picsew-cc模块
+Description: picsew长截图录屏cc模块，点击模块即可开始，第一次震动代表开始录制，第二次震动代表停止录制，等待Picsew软件弹窗即可（前提要有软件）；可自行切换模块大小与素材。
+Icon: https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/a7/79/05/a7790535-af8f-e78e-1c0f-c9836af852f2/AppIcon-0-0-1x_U007epad-0-1-0-85-220.jpeg/512x512bb.jpg
+Maintainer: Ntonia
+Author: Ntonia
+Section: CC模块
+Depends: mobilesubstrate, com.opa334.ccsupport, firmware (>= 15.0)
+Architecture: iphoneos-arm64
+Version: 1.0.7
+Installed-Size: 392
+Filename: debs/PicsewCC-1.0.7-rootless.deb
+Size: 49630
+MD5sum: 8fb3096a0214a7a4679828a880576be5
+SHA1: f97c65fda0415df164ccda9a886104074a2bc545
+SHA256: 6e13e9d245b4182752553dc281465e0f2f214f2ec144e3d0a28c1aefe0de0956
+
+Package: com.ntonia.picsewcc
+Name: Picsew-cc模块
+Description: picsew长截图录屏cc模块，点击模块即可开始，第一次震动代表开始录制，第二次震动代表停止录制，等待Picsew软件弹窗即可（前提要有软件）；可自行切换模块大小与素材。
+Icon: https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/a7/79/05/a7790535-af8f-e78e-1c0f-c9836af852f2/AppIcon-0-0-1x_U007epad-0-1-0-85-220.jpeg/512x512bb.jpg
+Maintainer: Ntonia
+Author: Ntonia
+Section: CC模块
+Depends: mobilesubstrate, com.opa334.ccsupport, firmware (>= 15.0)
+Architecture: iphoneos-arm64e
+Version: 1.0.7+roothide
+Installed-Size: 392
+Filename: debs/PicsewCC-1.0.7-roothide.deb
+Size: 68024
+MD5sum: 4a9956a532a8b77c0e695a9a24fcc011
+SHA1: 24a960524584e8c490a97883d73f02e0571bc96a
+SHA256: 0ecf04ffb532157646fd6595bb5b13b0a55e1ed18ac76a36cb15eb397cc21268
 
 Package: com.ntonia.repo.info
 Version: 1.0.0
