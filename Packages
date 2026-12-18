@@ -34,23 +34,6 @@ Name: VPN切换
 
 Package: com.minis.cclighttime
 Version: 0.1.31
-Architecture: iphoneos-arm64
-Maintainer: Ntonia
-Installed-Size: 472
-Depends: com.opa334.ccsupport, firmware (>= 15.0)
-Filename: debs/自动锁定_0.1.31_rootless.deb
-Size: 61108
-MD5sum: a6cbaa9d8ea0e4db6dd3e987bc84cee6
-SHA1: 86d28ee8b5bf45da967d214c4f0df39c2e3d5e8e
-SHA256: 47c4589c2455f071781a45d9a9ee2a6426c30191d99752a98c31d5e44114efbe
-Section: CC模块
-Description: 自定义多少时间锁屏控制中心模块（适配 iOS 16–17.3.1，无根/隐根双版本）
-Author: Ntonia
-Icon: https://raw.githubusercontent.com/ytj291148207-design/Ntonia-GameCard/cclighttime-rootHide-fix/CCLightTime/art/package-icon-sileo.png
-Name: 自动锁定cc模块
-
-Package: com.minis.cclighttime
-Version: 0.1.31
 Architecture: iphoneos-arm64e
 Maintainer: Ntonia
 Installed-Size: 472
@@ -60,6 +43,23 @@ Size: 84344
 MD5sum: fd61fbb4e4f17cc6c8511bd9bca197b2
 SHA1: dcc3a082dbd4671fd70730cca7b76493c7ccb2ea
 SHA256: 43fa98a69af4ceb4231458fd6a3577d27ce12e674fc7987506f48bc3585eae22
+Section: CC模块
+Description: 自定义多少时间锁屏控制中心模块（适配 iOS 16–17.3.1，无根/隐根双版本）
+Author: Ntonia
+Icon: https://raw.githubusercontent.com/ytj291148207-design/Ntonia-GameCard/cclighttime-rootHide-fix/CCLightTime/art/package-icon-sileo.png
+Name: 自动锁定cc模块
+
+Package: com.minis.cclighttime
+Version: 0.1.31
+Architecture: iphoneos-arm64
+Maintainer: Ntonia
+Installed-Size: 472
+Depends: com.opa334.ccsupport, firmware (>= 15.0)
+Filename: debs/自动锁定_0.1.31_rootless.deb
+Size: 61108
+MD5sum: a6cbaa9d8ea0e4db6dd3e987bc84cee6
+SHA1: 86d28ee8b5bf45da967d214c4f0df39c2e3d5e8e
+SHA256: 47c4589c2455f071781a45d9a9ee2a6426c30191d99752a98c31d5e44114efbe
 Section: CC模块
 Description: 自定义多少时间锁屏控制中心模块（适配 iOS 16–17.3.1，无根/隐根双版本）
 Author: Ntonia
@@ -120,27 +120,6 @@ Description: 游戏界面下拉通知栏感受震动呼出卡片，再次下拉�
 Author: Ntonia
 Icon: https://raw.githubusercontent.com/ytj291148207-design/Ntonia-GameCard/main/icon/NtoniaGameCard.png
 Name: 游戏便捷卡片
-
-Package: com.ntonia.batterycycletime
-Version: 5.02
-Architecture: iphoneos-arm64
-Maintainer: Ntonia
-Installed-Size: 1460
-Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0), com.opa334.ccsupport
-Filename: debs/电池周期_5.02_rootless-edited.deb
-Size: 303488
-MD5sum: 2f4c196cf25e176a6547ab4e2fc23719
-SHA1: a1879678ffe8da06880b4718e98a7ba3971a91a1
-SHA256: f55ed6e1e93339447062f589003fe3a8fcf37a8cb053196f8682a74a6a6d5585
-Section: 工具
-Description: 此插件主要的作用是停止充电后记录亮屏与息屏的时间，便于查看续航与app耗电是否有正常；新增充电记录详情，调取MiniWatts的检测方法，取纳实用功能简化内容。
- .
- 新增控制中心cc模块，点击与长按即可展示卡片显示亮屏/熄屏/合计详情；素材太阳转圈圈可在设置-控制中心-电池周期模块点击进入调节转速。
- .
- 素材不喜欢可自行filza跳转到插件路径更换自己的素材。
-Author: Ntonia
-Icon: https://cdn.jsdelivr.net/gh/ytj291148207-design/Ntonia-GameCard@e4a9c27fbfbbacf6dfa24833b64a1b9e043741c7/BatteryCycleTime/icon/icon-sileo.png
-Name: 电池周期
 
 Package: com.ntonia.batterycycletime
 Version: 5.02+roothide
