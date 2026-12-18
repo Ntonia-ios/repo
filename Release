@@ -6,20 +6,20 @@ Codename: stable
 Architectures: iphoneos-arm64 iphoneos-arm64e
 Components: main
 Description: Ntonia Jailbreak Repository
-Date: Fri, 18 Dec 2026 23:40:02 +0800
+Date: Sat, 19 Dec 2026 00:35:48 +0800
 
 MD5Sum:
- 26b503bfa0958a7853975deb46d92d3e 17070 Packages
- 08ea5ce5d096acdf65c3acd0ff48cefa 5696 Packages.gz
+ fed1e0d5f952e6bdc39a8ad9eb9b018d 17072 Packages
+ 83363e2cde32b5846c896a6eb6effd79 5706 Packages.gz
 SHA1:
- 6882a6b4040c0db791e75b605b40513ba7f22cd5 17070 Packages
- 1eccf7332678c386ef36db4b019769081311a163 5696 Packages.gz
+ 5467d9e3a3c44b05cab4f26a239c8728584dfee1 17072 Packages
+ 8c2b642b3d432547601509bfc8891ebcd8c6916a 5706 Packages.gz
 SHA256:
- 035dfdf0646e4f02988a0816fe0f97f73dc56fb7e6ce33ea4c722fd847d6b97d 17070 Packages
- 13f54a9cb784c2635628cfcdfa4fbc4bbe73c7e0632aab36689b533be8059c14 5696 Packages.gz
+ 6a1be57ad1a9acec91bd2cd04d28d7efbcfdcb213fc0687481aa73950e43fd8c 17072 Packages
+ ec3da0c2f6a3d828d68532c20438ea30cff3d3e6174db0d5d7135553e78af85e 5706 Packages.gz
 MD5Sum:
- d30482914035fdfb79805e9872bcd9de 5732 Packages.bz2
+ 504550c417247c7bf2e5020901eb15ad 5718 Packages.bz2
 SHA1:
- 56d485dbf22209bd41346cc10747b014efd1e1d2 5732 Packages.bz2
+ 6c91f9978b38573e375cc502fdb6eaeea7625d73 5718 Packages.bz2
 SHA256:
- 18a9cd6f08b9df493fb1cae1c3ea043243a3fe1ae6473019f5a9f39a93115b62 5732 Packages.bz2
+ 7a2af664e9213c331def693c6996a4a87524e5b9e6ce19faf6becec35731ca1e 5718 Packages.bz2
