@@ -1,22 +1,5 @@
 Package: com.brkr1.tweaks.betterccvpn
 Version: 3.8
-Architecture: iphoneos-arm64e
-Maintainer: Ntonia
-Installed-Size: 696
-Depends: mobilesubstrate, com.opa334.ccsupport, firmware (>= 15.0)
-Filename: debs/VPN切换_3.8_RootHide.deb
-Size: 292444
-MD5sum: cac2fcbe7548296c9af76d53ba1c9e37
-SHA1: 4d91556f67b0ecdc95a88d0ac35252aced754176
-SHA256: db4bcf8c09375e03f7ed5c24ba092ed3c2ad559311b3dddd1e0740e11c524bec
-Section: CC模块
-Description: 控制中心 VPN 开关：轻点连接/断开，长按切换配置。设置→控制中心→VPN切换提供「图标主体」统一调整矢量地球与 PNG 的大小和开关颜色，另有彗星、涟漪与 Filza 素材入口。
-Author: Ntonia
-Icon: https://raw.githubusercontent.com/ytj291148207-design/VPNControlCenter/vpn-3.0-sileo-icon/VPNControlCenter/Resources/IconSquare.png
-Name: VPN切换
-
-Package: com.brkr1.tweaks.betterccvpn
-Version: 3.8
 Architecture: iphoneos-arm64
 Maintainer: Ntonia
 Installed-Size: 696
@@ -32,22 +15,22 @@ Author: Ntonia
 Icon: https://raw.githubusercontent.com/ytj291148207-design/VPNControlCenter/vpn-3.0-sileo-icon/VPNControlCenter/Resources/IconSquare.png
 Name: VPN切换
 
-Package: com.minis.cclighttime
-Version: 0.1.31
+Package: com.brkr1.tweaks.betterccvpn
+Version: 3.8
 Architecture: iphoneos-arm64e
 Maintainer: Ntonia
-Installed-Size: 472
-Depends: com.opa334.ccsupport, firmware (>= 15.0)
-Filename: debs/自动锁定_0.1.31_roothide.deb
-Size: 84344
-MD5sum: fd61fbb4e4f17cc6c8511bd9bca197b2
-SHA1: dcc3a082dbd4671fd70730cca7b76493c7ccb2ea
-SHA256: 43fa98a69af4ceb4231458fd6a3577d27ce12e674fc7987506f48bc3585eae22
+Installed-Size: 696
+Depends: mobilesubstrate, com.opa334.ccsupport, firmware (>= 15.0)
+Filename: debs/VPN切换_3.8_RootHide.deb
+Size: 292444
+MD5sum: cac2fcbe7548296c9af76d53ba1c9e37
+SHA1: 4d91556f67b0ecdc95a88d0ac35252aced754176
+SHA256: db4bcf8c09375e03f7ed5c24ba092ed3c2ad559311b3dddd1e0740e11c524bec
 Section: CC模块
-Description: 自定义多少时间锁屏控制中心模块（适配 iOS 16–17.3.1，无根/隐根双版本）
+Description: 控制中心 VPN 开关：轻点连接/断开，长按切换配置。设置→控制中心→VPN切换提供「图标主体」统一调整矢量地球与 PNG 的大小和开关颜色，另有彗星、涟漪与 Filza 素材入口。
 Author: Ntonia
-Icon: https://raw.githubusercontent.com/ytj291148207-design/Ntonia-GameCard/cclighttime-rootHide-fix/CCLightTime/art/package-icon-sileo.png
-Name: 自动锁定cc模块
+Icon: https://raw.githubusercontent.com/ytj291148207-design/VPNControlCenter/vpn-3.0-sileo-icon/VPNControlCenter/Resources/IconSquare.png
+Name: VPN切换
 
 Package: com.minis.cclighttime
 Version: 0.1.31
@@ -60,6 +43,23 @@ Size: 61108
 MD5sum: a6cbaa9d8ea0e4db6dd3e987bc84cee6
 SHA1: 86d28ee8b5bf45da967d214c4f0df39c2e3d5e8e
 SHA256: 47c4589c2455f071781a45d9a9ee2a6426c30191d99752a98c31d5e44114efbe
+Section: CC模块
+Description: 自定义多少时间锁屏控制中心模块（适配 iOS 16–17.3.1，无根/隐根双版本）
+Author: Ntonia
+Icon: https://raw.githubusercontent.com/ytj291148207-design/Ntonia-GameCard/cclighttime-rootHide-fix/CCLightTime/art/package-icon-sileo.png
+Name: 自动锁定cc模块
+
+Package: com.minis.cclighttime
+Version: 0.1.31
+Architecture: iphoneos-arm64e
+Maintainer: Ntonia
+Installed-Size: 472
+Depends: com.opa334.ccsupport, firmware (>= 15.0)
+Filename: debs/自动锁定_0.1.31_roothide.deb
+Size: 84344
+MD5sum: fd61fbb4e4f17cc6c8511bd9bca197b2
+SHA1: dcc3a082dbd4671fd70730cca7b76493c7ccb2ea
+SHA256: 43fa98a69af4ceb4231458fd6a3577d27ce12e674fc7987506f48bc3585eae22
 Section: CC模块
 Description: 自定义多少时间锁屏控制中心模块（适配 iOS 16–17.3.1，无根/隐根双版本）
 Author: Ntonia
@@ -86,59 +86,6 @@ Description: 此插件主要的作用是停止充电后记录亮屏与息屏的�
 Author: Ntonia
 Icon: https://cdn.jsdelivr.net/gh/ytj291148207-design/Ntonia-GameCard@e4a9c27fbfbbacf6dfa24833b64a1b9e043741c7/BatteryCycleTime/icon/icon-sileo.png
 Name: 电池周期
-
-Package: com.netskao.batterycycletime
-Version: 5.02+roothide
-Architecture: iphoneos-arm64e
-Maintainer: Ntonia
-Installed-Size: 1460
-Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0), com.opa334.ccsupport
-Filename: debs/电池周期_5.02_roothide.deb
-Size: 303498
-MD5sum: 2ca98c92bdd2da5d9830449b107f831b
-SHA1: 880f83a16871bddc90dd156d9c9f2eb4157a0ec1
-SHA256: 454510b8dfe106c63d557c506d6810a5bb125ed4dd7670c4ab5b7f4f9070b0a9
-Section: 工具
-Description: 此插件主要的作用是停止充电后记录亮屏与息屏的时间，便于查看续航与app耗电是否有正常；新增充电记录详情，调取MiniWatts的检测方法，取纳实用功能简化内容。
- .
- 新增控制中心cc模块，点击与长按即可展示卡片显示亮屏/熄屏/合计详情；素材太阳转圈圈可在设置-控制中心-电池周期模块点击进入调节转速。
- .
- 素材不喜欢可自行filza跳转到插件路径更换自己的素材。
-Author: Ntonia
-Icon: https://cdn.jsdelivr.net/gh/ytj291148207-design/Ntonia-GameCard@e4a9c27fbfbbacf6dfa24833b64a1b9e043741c7/BatteryCycleTime/icon/icon-sileo.png
-Name: 电池周期
-
-Package: com.netskao.lockscreenheader
-Version: 0.1.4
-Architecture: iphoneos-arm64
-Maintainer: Ntonia
-Installed-Size: 344
-Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0), firmware (<< 17.4)
-Filename: debs/锁屏信息隐藏_0.1.4_Rootless.deb
-Size: 12490
-MD5sum: 58379abea7ddfd2547502082a33d3bf5
-SHA1: a8aa554d6f1fa81ed905afad3d24a801e388eafc
-SHA256: 5faece7810b750d3721a83204b9f2132deb4f670ba8b20b66918692309c93b97
-Section: Tweaks
-Description: 一键隐藏锁屏时间上方的日期/天气内联信息，保留大号时间。适配 iOS 15.0–17.3.1。
-Author: Ntonia
-Name: 锁屏信息隐藏
-
-Package: com.netskao.lockscreenheader
-Version: 0.1.4+roothide
-Architecture: iphoneos-arm64e
-Maintainer: Ntonia
-Installed-Size: 344
-Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0), firmware (<< 17.4)
-Filename: debs/锁屏信息隐藏_0.1.4_RootHide.deb
-Size: 12450
-MD5sum: b1062a6cf5d9cde39ccd864e032b17fe
-SHA1: 899302778fed1b169b50dbba8a27784a97b69fe9
-SHA256: 32db9868c0543451d91ea40aaadead5c3fbb2570a220eec7da2ec1211d7d3e93
-Section: 工具
-Description: 一键隐藏锁屏时间上方的日期/天气内联信息，保留大号时间。适配 iOS 15.0–17.3.1。
-Author: Ntonia
-Name: 锁屏信息隐藏
 
 Package: com.netskao.perfectgrabber
 Version: 3.0
@@ -174,6 +121,80 @@ Author: Ntonia
 Icon: https://raw.githubusercontent.com/ytj291148207-design/Ntonia-GameCard/main/icon/NtoniaGameCard.png
 Name: 游戏便捷卡片
 
+Package: com.ntonia.batterycycletime
+Name: 电池周期
+Description: 此插件主要的作用是停止充电后记录亮屏与息屏的时间，便于查看续航与app耗电是否有正常；新增充电记录详情，调取MiniWatts的检测方法，取纳实用功能简化内容。
+ .
+ 新增控制中心cc模块，点击与长按即可展示卡片显示亮屏/熄屏/合计详情；素材太阳转圈圈可在设置-控制中心-电池周期模块点击进入调节转速。
+ .
+ 素材不喜欢可自行filza跳转到插件路径更换自己的素材。
+Maintainer: Ntonia
+Author: Ntonia
+Section: 工具
+Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0), com.opa334.ccsupport
+Icon: https://cdn.jsdelivr.net/gh/ytj291148207-design/Ntonia-GameCard@e4a9c27fbfbbacf6dfa24833b64a1b9e043741c7/BatteryCycleTime/icon/icon-sileo.png
+Architecture: iphoneos-arm64
+Version: 5.02
+Installed-Size: 1460
+Filename: debs/电池周期_5.02_rootless-edited.deb
+Size: 303488
+MD5sum: 2f4c196cf25e176a6547ab4e2fc23719
+SHA1: a1879678ffe8da06880b4718e98a7ba3971a91a1
+SHA256: f55ed6e1e93339447062f589003fe3a8fcf37a8cb053196f8682a74a6a6d5585
+
+Package: com.ntonia.batterycycletime
+Name: 电池周期
+Description: 此插件主要的作用是停止充电后记录亮屏与息屏的时间，便于查看续航与app耗电是否有正常；新增充电记录详情，调取MiniWatts的检测方法，取纳实用功能简化内容。
+ .
+ 新增控制中心cc模块，点击与长按即可展示卡片显示亮屏/熄屏/合计详情；素材太阳转圈圈可在设置-控制中心-电池周期模块点击进入调节转速。
+ .
+ 素材不喜欢可自行filza跳转到插件路径更换自己的素材。
+Maintainer: Ntonia
+Author: Ntonia
+Section: 工具
+Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0), com.opa334.ccsupport
+Icon: https://cdn.jsdelivr.net/gh/ytj291148207-design/Ntonia-GameCard@e4a9c27fbfbbacf6dfa24833b64a1b9e043741c7/BatteryCycleTime/icon/icon-sileo.png
+Architecture: iphoneos-arm64e
+Version: 5.02+roothide
+Installed-Size: 1460
+Filename: debs/电池周期_5.02_roothide.deb
+Size: 303498
+MD5sum: f70f16d77b916eafff28eea481945d6b
+SHA1: 683f5090a5d30fed14192702b7bb2971bc4687b8
+SHA256: d495ea2e26b5f183ceb38266d4f3723d3e1b074dfe92072d7a54c36f327139f4
+
+Package: com.ntonia.lockscreenheader
+Name: 锁屏信息隐藏
+Description: 一键隐藏锁屏时间上方的日期/天气内联信息，保留大号时间。适配 iOS 15.0–17.3.1。
+Maintainer: Ntonia
+Author: Ntonia
+Section: Tweaks
+Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0), firmware (<< 17.4)
+Architecture: iphoneos-arm64
+Version: 0.1.4
+Installed-Size: 344
+Filename: debs/锁屏信息隐藏_0.1.4_Rootless.deb
+Size: 12490
+MD5sum: 1641dc1937413cc6a351313f3f3f1a11
+SHA1: 515a5f3cae9e5c46887d3fff1dc77d6e4026269e
+SHA256: 4f4ec17dab94fbe7ca76800c7542178e680c83cb6b5ce830f1aebcf690dcca42
+
+Package: com.ntonia.lockscreenheader
+Name: 锁屏信息隐藏
+Description: 一键隐藏锁屏时间上方的日期/天气内联信息，保留大号时间。适配 iOS 15.0–17.3.1。
+Maintainer: Ntonia
+Author: Ntonia
+Section: 工具
+Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0), firmware (<< 17.4)
+Architecture: iphoneos-arm64e
+Version: 0.1.4+roothide
+Installed-Size: 344
+Filename: debs/锁屏信息隐藏_0.1.4_RootHide.deb
+Size: 12446
+MD5sum: 58007f8c37ca4c7625cb136ca1a1345a
+SHA1: ee613d789b6b66e8341b15fd712440d5dfefd885
+SHA256: 879337e7bb34cc7ee43a47295bd1e91d2a081649846fb0b9831767123e67a132
+
 Package: com.ntonia.repo.info
 Version: 1.0.0
 Architecture: all
@@ -192,21 +213,6 @@ Sileodepiction: https://ntonia-ios.github.io/repo/depictions/com.ntonia.repo.inf
 
 Package: com.ntonia.stayshot-edit
 Version: 1.0.0
-Architecture: iphoneos-arm64e
-Maintainer: Ntonia
-Depends: mobilesubstrate, firmware (>= 15.0)
-Filename: debs/stayshot-edit趁热拿铁网友的素材-arm64e.deb
-Size: 43896
-MD5sum: 5ae8f1fda70cc12c9439b56841de99d1
-SHA1: e374c6d34961e2d08a55fc23c04395a477dba916
-SHA256: 938a1e681db3c095738e28b0809c66aaec0022d9653efe8444263115f06c3b40
-Section: 美化插件
-Description: 网友趁热拿铁的素材
-Author: Ntonia
-Name: StayShot Edit-网友素材
-
-Package: com.ntonia.stayshot-edit
-Version: 1.0.0
 Architecture: iphoneos-arm64
 Maintainer: Ntonia
 Depends: mobilesubstrate, firmware (>= 15.0)
@@ -215,6 +221,21 @@ Size: 43900
 MD5sum: 4a0d4793a6f0e1ad551cdc79e7a3208b
 SHA1: 51ea45d85ee43383807e564ede379d454c3c8fcc
 SHA256: 9ab605371267d86943976af64d7c4f0948c5e8d0cb328053a5188ec33307ac2f
+Section: 美化插件
+Description: 网友趁热拿铁的素材
+Author: Ntonia
+Name: StayShot Edit-网友素材
+
+Package: com.ntonia.stayshot-edit
+Version: 1.0.0
+Architecture: iphoneos-arm64e
+Maintainer: Ntonia
+Depends: mobilesubstrate, firmware (>= 15.0)
+Filename: debs/stayshot-edit趁热拿铁网友的素材-arm64e.deb
+Size: 43896
+MD5sum: 5ae8f1fda70cc12c9439b56841de99d1
+SHA1: e374c6d34961e2d08a55fc23c04395a477dba916
+SHA256: 938a1e681db3c095738e28b0809c66aaec0022d9653efe8444263115f06c3b40
 Section: 美化插件
 Description: 网友趁热拿铁的素材
 Author: Ntonia
