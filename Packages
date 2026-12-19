@@ -1,3 +1,101 @@
+Package: com.binglan.dynamicfx
+Name: DynamicFX
+Section: 工具
+Maintainer: 冰蓝
+Author: 冰蓝
+Description: 视频岛纯净无授权版
+Depends: mobilesubstrate, preferenceloader, firmware (>= 16.0)
+Architecture: iphoneos-arm64
+Version: 1.0.8
+Installed-Size: 676
+Filename: debs/com.binglan.dynamicfx_1.0.8_iphoneos-arm64.deb
+Size: 107816
+MD5sum: a79acce8421cd9249d45cb6e65112a27
+SHA1: 150ea2b3ebf7bf352d40dd9f7557fe7825c91298
+SHA256: 2eabf89f3eed91f062fe2646a05b5dc38514f3a615aaade3a7d6c04006a96fee
+
+Package: com.binglan.dynamicfx
+Name: DynamicFX
+Section: 工具
+Maintainer: 冰蓝
+Author: 冰蓝
+Description: 视频岛纯净无授权版
+Depends: mobilesubstrate, preferenceloader, firmware (>= 16.0)
+Architecture: iphoneos-arm64e
+Version: 1.0.8
+Installed-Size: 676
+Filename: debs/com.binglan.dynamicfx_1.0.8_iphoneos-arm64e.deb
+Size: 107964
+MD5sum: 21d92f303261cd9eb083323e4142a349
+SHA1: d86252c3d929fb00376214ab8e0060a3482b5178
+SHA256: a7b9d81572dd6dc7e1dd6aca4fa0d53d79135834bc7bc880bb73f78fbf07f913
+
+Package: com.binglan.kongzhidiy
+Name: CCPrimeX
+Section: 工具
+Maintainer: binglan
+Author: binglan
+Description: 控制中心免挂载纯净无授权版
+Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0), com.opa334.ccsupport
+Architecture: iphoneos-arm64
+Version: 9.9.9
+Installed-Size: 3780
+Filename: debs/com.binglan.kongzhidiy_9.9.9_iphoneos-arm64.deb
+Size: 510812
+MD5sum: 3776da023282113d3f154d9f920fe8ca
+SHA1: 737862e69f5ef16ec2c63bdc896b02ed2bc0b08f
+SHA256: 315af52f2f4f81c3d48439dcdab4753726a502829b7197c4d44f737fb39f4480
+
+Package: com.binglan.kongzhidiy
+Name: CCPrimeX
+Section: 工具
+Maintainer: binglan
+Author: binglan
+Description: 控制中心免挂载纯净无授权版
+Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0), com.opa334.ccsupport
+Architecture: iphoneos-arm64e
+Version: 9.9.9
+Installed-Size: 3780
+Filename: debs/com.binglan.kongzhidiy_9.9.9_iphoneos-arm64e.deb
+Size: 505632
+MD5sum: 89be642e4b97d234c155a29bfeb0ccf9
+SHA1: 28359c5e565491030bacd9accbb15f557f407596
+SHA256: a657e275ee12f5da61691b4caa7ce4f5510c92bf386300586f988c9b4f581e76
+
+Package: com.binglan.snapframe
+Name: SnapFrame Lite
+Section: 工具
+Maintainer: 冰蓝
+Author: 冰蓝
+Description: 全局水印纯净无授权版本
+Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0)
+Recommends: com.opa334.ccsupport
+Architecture: iphoneos-arm64
+Version: 1.0.2
+Installed-Size: 2272
+Filename: debs/com.binglan.snapframe_1.0.2_iphoneos-arm64.deb
+Size: 434618
+MD5sum: c5c1f5f275b0ce3293fdbeee5255da6d
+SHA1: 3dcbe03581d256ab4046ae7a11ff1dcba1fc11a4
+SHA256: 36eb149a3844a2b2769fdb9a5edee34ac66113e075990bbcbbb66f798bbe1a83
+
+Package: com.binglan.snapframe
+Name: SnapFrame Lite
+Section: 工具
+Maintainer: 冰蓝
+Author: 冰蓝
+Description: 全局水印纯净无授权版本
+Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0)
+Recommends: com.opa334.ccsupport
+Architecture: iphoneos-arm64e
+Version: 1.0.2
+Installed-Size: 2272
+Filename: debs/com.binglan.snapframe_1.0.2_iphoneos-arm64e.deb
+Size: 436992
+MD5sum: 2307cde22f9682e9b1a900cdf434bb05
+SHA1: 3f30cc60156325e77df4150f2f9393685239c842
+SHA256: 36c2b8d78331cea771ed078d9c71b4cce06b26f42c5809542076a44030672385
+
 Package: com.brkr1.tweaks.betterccvpn
 Version: 3.8
 Architecture: iphoneos-arm64
