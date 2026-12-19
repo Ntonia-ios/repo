@@ -1,21 +1,5 @@
 Package: com.binglan.dynamicfx
 Version: 1.0.8
-Architecture: iphoneos-arm64e
-Maintainer: 冰蓝
-Installed-Size: 676
-Depends: mobilesubstrate, preferenceloader, firmware (>= 16.0)
-Filename: debs/com.binglan.dynamicfx_1.0.8_iphoneos-arm64e.deb
-Size: 107964
-MD5sum: 21d92f303261cd9eb083323e4142a349
-SHA1: d86252c3d929fb00376214ab8e0060a3482b5178
-SHA256: a7b9d81572dd6dc7e1dd6aca4fa0d53d79135834bc7bc880bb73f78fbf07f913
-Section: 工具
-Description: 视频岛纯净无授权版
-Author: 冰蓝
-Name: DynamicFX
-
-Package: com.binglan.dynamicfx
-Version: 1.0.8
 Architecture: iphoneos-arm64
 Maintainer: 冰蓝
 Installed-Size: 676
@@ -30,21 +14,21 @@ Description: 视频岛纯净无授权版
 Author: 冰蓝
 Name: DynamicFX
 
-Package: com.binglan.kongzhidiy
-Version: 9.9.9
+Package: com.binglan.dynamicfx
+Version: 1.0.8
 Architecture: iphoneos-arm64e
-Maintainer: binglan
-Installed-Size: 3780
-Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0), com.opa334.ccsupport
-Filename: debs/com.binglan.kongzhidiy_9.9.9_iphoneos-arm64e.deb
-Size: 505632
-MD5sum: 89be642e4b97d234c155a29bfeb0ccf9
-SHA1: 28359c5e565491030bacd9accbb15f557f407596
-SHA256: a657e275ee12f5da61691b4caa7ce4f5510c92bf386300586f988c9b4f581e76
+Maintainer: 冰蓝
+Installed-Size: 676
+Depends: mobilesubstrate, preferenceloader, firmware (>= 16.0)
+Filename: debs/com.binglan.dynamicfx_1.0.8_iphoneos-arm64e.deb
+Size: 107964
+MD5sum: 21d92f303261cd9eb083323e4142a349
+SHA1: d86252c3d929fb00376214ab8e0060a3482b5178
+SHA256: a7b9d81572dd6dc7e1dd6aca4fa0d53d79135834bc7bc880bb73f78fbf07f913
 Section: 工具
-Description: 控制中心免挂载纯净无授权版
-Author: binglan
-Name: CCPrimeX
+Description: 视频岛纯净无授权版
+Author: 冰蓝
+Name: DynamicFX
 
 Package: com.binglan.kongzhidiy
 Version: 9.9.9
@@ -57,6 +41,22 @@ Size: 510812
 MD5sum: 3776da023282113d3f154d9f920fe8ca
 SHA1: 737862e69f5ef16ec2c63bdc896b02ed2bc0b08f
 SHA256: 315af52f2f4f81c3d48439dcdab4753726a502829b7197c4d44f737fb39f4480
+Section: 工具
+Description: 控制中心免挂载纯净无授权版
+Author: binglan
+Name: CCPrimeX
+
+Package: com.binglan.kongzhidiy
+Version: 9.9.9
+Architecture: iphoneos-arm64e
+Maintainer: binglan
+Installed-Size: 3780
+Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0), com.opa334.ccsupport
+Filename: debs/com.binglan.kongzhidiy_9.9.9_iphoneos-arm64e.deb
+Size: 505632
+MD5sum: 89be642e4b97d234c155a29bfeb0ccf9
+SHA1: 28359c5e565491030bacd9accbb15f557f407596
+SHA256: a657e275ee12f5da61691b4caa7ce4f5510c92bf386300586f988c9b4f581e76
 Section: 工具
 Description: 控制中心免挂载纯净无授权版
 Author: binglan
@@ -453,36 +453,36 @@ Author: Simon
 Name: 控制中心发光
 
 Package: com.simon.ccweathermodule
-Version: 1.0.1
-Architecture: iphoneos-arm64
-Maintainer: simon
-Installed-Size: 380
-Depends: mobilesubstrate, firmware (>= 14.0)
-Filename: debs/控制中心天气_市级.deb
-Size: 87042
-MD5sum: 9ddb8a1bf3c4281466cfca1fe4ea810e
-SHA1: fee9d64bb31d57fa2858e62fe8cdf99cc5fa9357
-SHA256: 81891f087ec7540c02119f31810e88d45da9787922867da67dc766b28fbc0edd
-Section: CC模块
+Name: CCWeather Module（市）
 Description: 控制中心的天气模块。 显示当前天气、温度和每小时预报（市级）
+Maintainer: simon
 Author: simon
-Name: CCWeather Module
+Section: CC模块
+Depends: mobilesubstrate, firmware (>= 14.0)
+Architecture: iphoneos-arm64
+Version: 1.0.1
+Installed-Size: 380
+Filename: debs/控制中心天气_市级.deb
+Size: 87044
+MD5sum: 887c5bf5b695c65945c58ca9d5f79e92
+SHA1: 7594bf392699cd87447101eb822698cb9ec05e65
+SHA256: 0581752fe3cb87bf33f2234ff6e70869b4f4b9eb9d96a7f7478bc3077ea4c07f
 
 Package: com.simon.ccweathermodule
-Version: 1.0.2
-Architecture: iphoneos-arm64
+Name: CCWeather Module（区）
+Description: 控制中心的天气模块。 显示当前天气、温度和每小时预报（区级）
 Maintainer: simon
-Installed-Size: 380
+Author: simon
+Section: CC模块
 Depends: mobilesubstrate, firmware (>= 14.0)
+Architecture: iphoneos-arm64
+Version: 1.0.2
+Installed-Size: 380
 Filename: debs/控制中心天气_区级.deb
 Size: 88060
-MD5sum: 716ec607d29a277367752f5acc2cfc12
-SHA1: e8ebae6f185d8e8c583e4cf2d59f8ef8e6352632
-SHA256: 45a4d0953504c55e4ca42069c42f5b3589b4a0176ef379b6fcb20379fc4e761b
-Section: CC模块
-Description: 控制中心的天气模块。 显示当前天气、温度和每小时预报（区级）
-Author: simon
-Name: CCWeather Module
+MD5sum: 0e23ec264a1ae8e9fc1c70503cdb2759
+SHA1: aae4c2796c04a458e448c4ea9c8044a329f6b466
+SHA256: fc3ff00d18ff6448849a65db8523f58330b4d0c88a8f5244652418ae592605a8
 
 Package: com.spark.snowboard
 Version: 1.5.50
