@@ -146,17 +146,16 @@ Description: 游戏界面下拉通知栏感受震动呼出卡片，再次下拉�
 Maintainer: Ntonia
 Author: Ntonia
 Section: 工具
-icon: https://raw.githubusercontent.com/ytj291148207-design/Ntonia-GameCard/main/icon/NtoniaGameCard.png
 Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0)
 Architecture: iphoneos-arm64
 Version: 3.0
 Installed-Size: 1032
 Icon: https://raw.githubusercontent.com/ytj291148207-design/Ntonia-GameCard/main/icon/NtoniaGameCard.png
 Filename: debs/游戏便捷卡片_3.0_rootless.deb
-Size: 228314
-MD5sum: 6df770807444399b8b6831dfb28936af
-SHA1: ee021e11d184bddfba3dd3f7926c6919e1e0da49
-SHA256: 20c9af568f403b1af604d5ef9b02e20d11111bff2ca781138233db70f781b041
+Size: 228298
+MD5sum: 9fe0b57fb69dabe54c40b87b1e348f63
+SHA1: b6c9446467d7235ee71085d4ba20f4b296d444a0
+SHA256: 20aa323d3c04c38c3d36e0ee6d8b104dee05a74ea465f0d3d9928bd02ad7c1e5
 
 Package: com.ntonia.perfectgrabber
 Name: 游戏便捷卡片
@@ -164,17 +163,16 @@ Description: 游戏界面下拉通知栏感受震动呼出卡片，再次下拉�
 Maintainer: Ntonia
 Author: Ntonia
 Section: 工具
-icon: https://raw.githubusercontent.com/ytj291148207-design/Ntonia-GameCard/main/icon/NtoniaGameCard.png
 Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0)
 Architecture: iphoneos-arm64e
 Version: 3.0+roothide
 Installed-Size: 1032
 Icon: https://raw.githubusercontent.com/ytj291148207-design/Ntonia-GameCard/main/icon/NtoniaGameCard.png
 Filename: debs/游戏便捷卡片_3.0_roothide.deb
-Size: 364992
-MD5sum: c59b28e038246fa1917f465d4b05471e
-SHA1: b368c3fca952c908f5dd3393ae72156a7d45799c
-SHA256: 22b984b0332f94374ca4d275af920e22c42b566517ffcbea6d09a064113b3f51
+Size: 364986
+MD5sum: 5765795d93260e8ee5f56eca16dd1063
+SHA1: b941705d7e5e3555d789f3fe252b0c40063f5e5b
+SHA256: 144316d09a94ad2c775b551cea416eb2d791c30f28a7de0f4f6d8a86962b31a6
 
 Package: com.ntonia.picsewcc
 Version: 1.1.0
