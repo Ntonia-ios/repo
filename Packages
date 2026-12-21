@@ -1,21 +1,5 @@
 Package: com.binglan.dynamicfx
 Version: 1.0.8
-Architecture: iphoneos-arm64e
-Maintainer: 冰蓝
-Installed-Size: 676
-Depends: mobilesubstrate, preferenceloader, firmware (>= 16.0)
-Filename: debs/com.binglan.dynamicfx_1.0.8_iphoneos-arm64e.deb
-Size: 107964
-MD5sum: 21d92f303261cd9eb083323e4142a349
-SHA1: d86252c3d929fb00376214ab8e0060a3482b5178
-SHA256: a7b9d81572dd6dc7e1dd6aca4fa0d53d79135834bc7bc880bb73f78fbf07f913
-Section: 工具
-Description: 视频岛纯净无授权版
-Author: 冰蓝
-Name: DynamicFX
-
-Package: com.binglan.dynamicfx
-Version: 1.0.8
 Architecture: iphoneos-arm64
 Maintainer: 冰蓝
 Installed-Size: 676
@@ -30,21 +14,21 @@ Description: 视频岛纯净无授权版
 Author: 冰蓝
 Name: DynamicFX
 
-Package: com.binglan.kongzhidiy
-Version: 9.9.9
+Package: com.binglan.dynamicfx
+Version: 1.0.8
 Architecture: iphoneos-arm64e
-Maintainer: binglan
-Installed-Size: 3780
-Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0), com.opa334.ccsupport
-Filename: debs/com.binglan.kongzhidiy_9.9.9_iphoneos-arm64e.deb
-Size: 505632
-MD5sum: 89be642e4b97d234c155a29bfeb0ccf9
-SHA1: 28359c5e565491030bacd9accbb15f557f407596
-SHA256: a657e275ee12f5da61691b4caa7ce4f5510c92bf386300586f988c9b4f581e76
+Maintainer: 冰蓝
+Installed-Size: 676
+Depends: mobilesubstrate, preferenceloader, firmware (>= 16.0)
+Filename: debs/com.binglan.dynamicfx_1.0.8_iphoneos-arm64e.deb
+Size: 107964
+MD5sum: 21d92f303261cd9eb083323e4142a349
+SHA1: d86252c3d929fb00376214ab8e0060a3482b5178
+SHA256: a7b9d81572dd6dc7e1dd6aca4fa0d53d79135834bc7bc880bb73f78fbf07f913
 Section: 工具
-Description: 控制中心免挂载纯净无授权版
-Author: binglan
-Name: CCPrimeX
+Description: 视频岛纯净无授权版
+Author: 冰蓝
+Name: DynamicFX
 
 Package: com.binglan.kongzhidiy
 Version: 9.9.9
@@ -57,6 +41,22 @@ Size: 510812
 MD5sum: 3776da023282113d3f154d9f920fe8ca
 SHA1: 737862e69f5ef16ec2c63bdc896b02ed2bc0b08f
 SHA256: 315af52f2f4f81c3d48439dcdab4753726a502829b7197c4d44f737fb39f4480
+Section: 工具
+Description: 控制中心免挂载纯净无授权版
+Author: binglan
+Name: CCPrimeX
+
+Package: com.binglan.kongzhidiy
+Version: 9.9.9
+Architecture: iphoneos-arm64e
+Maintainer: binglan
+Installed-Size: 3780
+Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0), com.opa334.ccsupport
+Filename: debs/com.binglan.kongzhidiy_9.9.9_iphoneos-arm64e.deb
+Size: 505632
+MD5sum: 89be642e4b97d234c155a29bfeb0ccf9
+SHA1: 28359c5e565491030bacd9accbb15f557f407596
+SHA256: a657e275ee12f5da61691b4caa7ce4f5510c92bf386300586f988c9b4f581e76
 Section: 工具
 Description: 控制中心免挂载纯净无授权版
 Author: binglan
@@ -245,6 +245,46 @@ Description: 通知闪烁模式，缓亮缓灭模式与闪光灯模式二选一
 Author: Ntonia
 Icon: https://raw.githubusercontent.com/ytj291148207-design/FadeTorch-Jailbreak/main/icon.png
 Name: 手电筒调试
+
+Package: com.ntonia.fadetorch
+Name: 手电筒调试
+Description: 手电筒LED灯调试，多种模式自行测试
+Icon: https://raw.githubusercontent.com/ytj291148207-design/FadeTorch-Jailbreak/main/icon.png
+Homepage: https://github.com/ytj291148207-design/FadeTorch-Jailbreak
+Maintainer: Ntonia
+Author: Ntonia
+Section: 工具
+Depends: mobilesubstrate, firmware (>= 15.0)
+Conflicts: com.minis.fadetorch
+Replaces: com.minis.fadetorch
+Architecture: iphoneos-arm64
+Version: 1.7.1
+Installed-Size: 652
+Filename: debs/手电筒调试-1.7.1-rootless.deb
+Size: 187056
+MD5sum: 54247f2242fd2bca29a15c2b184a5ac3
+SHA1: 3d6a74a2075776dd8e0b338217f0e3369c6f2b11
+SHA256: 1b8f61eafcd52e4a769ac868a3f80dcf3c42e79c9617c43251a51d8091b62ed0
+
+Package: com.ntonia.fadetorch
+Name: 手电筒调试
+Description: 手电筒LED灯调试，多种模式自行测试
+Icon: https://raw.githubusercontent.com/ytj291148207-design/FadeTorch-Jailbreak/main/icon.png
+Homepage: https://github.com/ytj291148207-design/FadeTorch-Jailbreak
+Maintainer: Ntonia
+Author: Ntonia
+Section: 工具
+Depends: mobilesubstrate, firmware (>= 15.0)
+Conflicts: com.minis.fadetorch
+Replaces: com.minis.fadetorch
+Architecture: iphoneos-arm64e
+Version: 1.7.1+roothide
+Installed-Size: 652
+Filename: debs/手电筒调试-1.7.1-roothide.deb
+Size: 247444
+MD5sum: 4635a6bbc820be4175fbbd30b56465de
+SHA1: 9fb4211491ef56b243a8e12c2007a6dee2b4ac0d
+SHA256: 4fcd1f4433f3202d3b586a42b308c366e5859c2349f414e92765b56b6c34def6
 
 Package: com.ntonia.lockscreenheader
 Version: 0.1.4
