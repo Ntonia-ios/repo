@@ -1,21 +1,5 @@
 Package: com.binglan.dynamicfx
 Version: 1.0.8
-Architecture: iphoneos-arm64e
-Maintainer: 冰蓝
-Installed-Size: 676
-Depends: mobilesubstrate, preferenceloader, firmware (>= 16.0)
-Filename: debs/com.binglan.dynamicfx_1.0.8_iphoneos-arm64e.deb
-Size: 107964
-MD5sum: 21d92f303261cd9eb083323e4142a349
-SHA1: d86252c3d929fb00376214ab8e0060a3482b5178
-SHA256: a7b9d81572dd6dc7e1dd6aca4fa0d53d79135834bc7bc880bb73f78fbf07f913
-Section: 工具
-Description: 视频岛纯净无授权版
-Author: 冰蓝
-Name: DynamicFX
-
-Package: com.binglan.dynamicfx
-Version: 1.0.8
 Architecture: iphoneos-arm64
 Maintainer: 冰蓝
 Installed-Size: 676
@@ -30,21 +14,21 @@ Description: 视频岛纯净无授权版
 Author: 冰蓝
 Name: DynamicFX
 
-Package: com.binglan.kongzhidiy
-Version: 9.9.9
+Package: com.binglan.dynamicfx
+Version: 1.0.8
 Architecture: iphoneos-arm64e
-Maintainer: binglan
-Installed-Size: 3780
-Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0), com.opa334.ccsupport
-Filename: debs/com.binglan.kongzhidiy_9.9.9_iphoneos-arm64e.deb
-Size: 505632
-MD5sum: 89be642e4b97d234c155a29bfeb0ccf9
-SHA1: 28359c5e565491030bacd9accbb15f557f407596
-SHA256: a657e275ee12f5da61691b4caa7ce4f5510c92bf386300586f988c9b4f581e76
+Maintainer: 冰蓝
+Installed-Size: 676
+Depends: mobilesubstrate, preferenceloader, firmware (>= 16.0)
+Filename: debs/com.binglan.dynamicfx_1.0.8_iphoneos-arm64e.deb
+Size: 107964
+MD5sum: 21d92f303261cd9eb083323e4142a349
+SHA1: d86252c3d929fb00376214ab8e0060a3482b5178
+SHA256: a7b9d81572dd6dc7e1dd6aca4fa0d53d79135834bc7bc880bb73f78fbf07f913
 Section: 工具
-Description: 控制中心免挂载纯净无授权版
-Author: binglan
-Name: CCPrimeX
+Description: 视频岛纯净无授权版
+Author: 冰蓝
+Name: DynamicFX
 
 Package: com.binglan.kongzhidiy
 Version: 9.9.9
@@ -57,6 +41,22 @@ Size: 510812
 MD5sum: 3776da023282113d3f154d9f920fe8ca
 SHA1: 737862e69f5ef16ec2c63bdc896b02ed2bc0b08f
 SHA256: 315af52f2f4f81c3d48439dcdab4753726a502829b7197c4d44f737fb39f4480
+Section: 工具
+Description: 控制中心免挂载纯净无授权版
+Author: binglan
+Name: CCPrimeX
+
+Package: com.binglan.kongzhidiy
+Version: 9.9.9
+Architecture: iphoneos-arm64e
+Maintainer: binglan
+Installed-Size: 3780
+Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0), com.opa334.ccsupport
+Filename: debs/com.binglan.kongzhidiy_9.9.9_iphoneos-arm64e.deb
+Size: 505632
+MD5sum: 89be642e4b97d234c155a29bfeb0ccf9
+SHA1: 28359c5e565491030bacd9accbb15f557f407596
+SHA256: a657e275ee12f5da61691b4caa7ce4f5510c92bf386300586f988c9b4f581e76
 Section: 工具
 Description: 控制中心免挂载纯净无授权版
 Author: binglan
@@ -205,6 +205,46 @@ Description: 自定义多少时间锁屏控制中心模块（适配 iOS 16–17.
 Author: Ntonia
 Icon: https://raw.githubusercontent.com/ytj291148207-design/Ntonia-GameCard/cclighttime-rootHide-fix/CCLightTime/art/package-icon-sileo.png
 Name: 自动锁定cc模块
+
+Package: com.ntonia.fadetorch
+Name: 手电筒调试
+Description: 通知闪烁模式，缓亮缓灭模式与闪光灯模式二选一
+Icon: https://raw.githubusercontent.com/ytj291148207-design/FadeTorch-Jailbreak/main/icon.png
+Homepage: https://github.com/ytj291148207-design/FadeTorch-Jailbreak
+Maintainer: Ntonia
+Author: Ntonia
+Section: 工具
+Depends: mobilesubstrate, firmware (>= 15.0)
+Conflicts: com.minis.fadetorch
+Replaces: com.minis.fadetorch
+Architecture: iphoneos-arm64
+Version: 1.4.0
+Installed-Size: 632
+Filename: debs/手电筒调试-1.4.0-rootless.deb
+Size: 181560
+MD5sum: 94bf1b9e64271ea69228126e93a42924
+SHA1: b8f39b24e901d9fb99d608ed060843e1d5aec5a0
+SHA256: 7897b500f1eb1f3d12a1f131bb7e3479a3ed5c3257739e8779eb8e5bf518bdeb
+
+Package: com.ntonia.fadetorch
+Name: 手电筒调试
+Description: 通知闪烁模式，缓亮缓灭模式与闪光灯模式二选一
+Icon: https://raw.githubusercontent.com/ytj291148207-design/FadeTorch-Jailbreak/main/icon.png
+Homepage: https://github.com/ytj291148207-design/FadeTorch-Jailbreak
+Maintainer: Ntonia
+Author: Ntonia
+Section: 工具
+Depends: mobilesubstrate, firmware (>= 15.0)
+Conflicts: com.minis.fadetorch
+Replaces: com.minis.fadetorch
+Architecture: iphoneos-arm64e
+Version: 1.4.0+roothide
+Installed-Size: 632
+Filename: debs/手电筒调试-1.4.0-roothide.deb
+Size: 235704
+MD5sum: 61f5dd474a1a673f40104d68d8ce07c0
+SHA1: 0e895897e9ea28756d549d4c156c207ebd5480a6
+SHA256: 88906c9bca1701e1d34ffd47aac142bbdc302070704c67beda152a792d15520f
 
 Package: com.ntonia.lockscreenheader
 Version: 0.1.4
