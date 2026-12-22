@@ -1,21 +1,5 @@
 Package: com.binglan.dynamicfx
 Version: 1.0.8
-Architecture: iphoneos-arm64e
-Maintainer: 冰蓝
-Installed-Size: 676
-Depends: mobilesubstrate, preferenceloader, firmware (>= 16.0)
-Filename: debs/com.binglan.dynamicfx_1.0.8_iphoneos-arm64e.deb
-Size: 107964
-MD5sum: 21d92f303261cd9eb083323e4142a349
-SHA1: d86252c3d929fb00376214ab8e0060a3482b5178
-SHA256: a7b9d81572dd6dc7e1dd6aca4fa0d53d79135834bc7bc880bb73f78fbf07f913
-Section: 工具
-Description: 视频岛纯净无授权版
-Author: 冰蓝
-Name: DynamicFX
-
-Package: com.binglan.dynamicfx
-Version: 1.0.8
 Architecture: iphoneos-arm64
 Maintainer: 冰蓝
 Installed-Size: 676
@@ -30,21 +14,21 @@ Description: 视频岛纯净无授权版
 Author: 冰蓝
 Name: DynamicFX
 
-Package: com.binglan.kongzhidiy
-Version: 9.9.9
+Package: com.binglan.dynamicfx
+Version: 1.0.8
 Architecture: iphoneos-arm64e
-Maintainer: binglan
-Installed-Size: 3780
-Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0), com.opa334.ccsupport
-Filename: debs/com.binglan.kongzhidiy_9.9.9_iphoneos-arm64e.deb
-Size: 505632
-MD5sum: 89be642e4b97d234c155a29bfeb0ccf9
-SHA1: 28359c5e565491030bacd9accbb15f557f407596
-SHA256: a657e275ee12f5da61691b4caa7ce4f5510c92bf386300586f988c9b4f581e76
+Maintainer: 冰蓝
+Installed-Size: 676
+Depends: mobilesubstrate, preferenceloader, firmware (>= 16.0)
+Filename: debs/com.binglan.dynamicfx_1.0.8_iphoneos-arm64e.deb
+Size: 107964
+MD5sum: 21d92f303261cd9eb083323e4142a349
+SHA1: d86252c3d929fb00376214ab8e0060a3482b5178
+SHA256: a7b9d81572dd6dc7e1dd6aca4fa0d53d79135834bc7bc880bb73f78fbf07f913
 Section: 工具
-Description: 控制中心免挂载纯净无授权版
-Author: binglan
-Name: CCPrimeX
+Description: 视频岛纯净无授权版
+Author: 冰蓝
+Name: DynamicFX
 
 Package: com.binglan.kongzhidiy
 Version: 9.9.9
@@ -57,6 +41,22 @@ Size: 510812
 MD5sum: 3776da023282113d3f154d9f920fe8ca
 SHA1: 737862e69f5ef16ec2c63bdc896b02ed2bc0b08f
 SHA256: 315af52f2f4f81c3d48439dcdab4753726a502829b7197c4d44f737fb39f4480
+Section: 工具
+Description: 控制中心免挂载纯净无授权版
+Author: binglan
+Name: CCPrimeX
+
+Package: com.binglan.kongzhidiy
+Version: 9.9.9
+Architecture: iphoneos-arm64e
+Maintainer: binglan
+Installed-Size: 3780
+Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0), com.opa334.ccsupport
+Filename: debs/com.binglan.kongzhidiy_9.9.9_iphoneos-arm64e.deb
+Size: 505632
+MD5sum: 89be642e4b97d234c155a29bfeb0ccf9
+SHA1: 28359c5e565491030bacd9accbb15f557f407596
+SHA256: a657e275ee12f5da61691b4caa7ce4f5510c92bf386300586f988c9b4f581e76
 Section: 工具
 Description: 控制中心免挂载纯净无授权版
 Author: binglan
@@ -442,6 +442,44 @@ Description: 截图预览工具，有套壳、水印、编辑、拼图、长截�
 Author: Ntonia
 Icon: https://raw.githubusercontent.com/ytj291148207-design/ScreenshotTools/screenshot-sidebyside-test/ScreenshotTools/icon.png
 Name: 截图工具
+
+Package: com.ntonia.scrollshotcc
+Name: 滚动长截图
+Description: 滚动长截图-控制中心模块CC，自行到控制中心添加模块。❶采用SpringBoard全屏采集，❷ZNCC拼接无损，❸图片PNG保存并可复制到粘贴板，❹内置Picsew的套壳素材204款。提示：第一次震动代表运行了，等待通知横幅消失即可滑动，滑完需要的内容停下手指，第二次震动代表长截图结束，去相册查看即可
+Icon: https://raw.githubusercontent.com/ytj291148207-design/changjietu-CC/main/icons/ScrollshotCC.png
+Maintainer: Ntonia
+Author: Ntonia
+Section: 工具
+Conflicts: com.minis.scrollshotcc, com.minis.picsewcc
+Replaces: com.minis.scrollshotcc, com.minis.picsewcc
+Depends: mobilesubstrate, com.opa334.ccsupport, firmware (>= 15.0)
+Architecture: iphoneos-arm64
+Version: 1.0
+Installed-Size: 33976
+Filename: debs/滚动长截图-1.0-rootless.deb
+Size: 30631996
+MD5sum: 983d9981e6881e6cef8826ba771f06f9
+SHA1: f0545b431cfb80f28f15b4586342e699d0fe1398
+SHA256: 784a1b3813dd918a374d0fa8b1f7189c8fd927e9b15b041bdf80157ed25a0bb3
+
+Package: com.ntonia.scrollshotcc
+Name: 滚动长截图
+Description: 滚动长截图-控制中心模块CC，自行到控制中心添加模块。❶采用SpringBoard全屏采集，❷ZNCC拼接无损，❸图片PNG保存并可复制到粘贴板，❹内置Picsew的套壳素材204款。提示：第一次震动代表运行了，等待通知横幅消失即可滑动，滑完需要的内容停下手指，第二次震动代表长截图结束，去相册查看即可
+Icon: https://raw.githubusercontent.com/ytj291148207-design/changjietu-CC/main/icons/ScrollshotCC.png
+Maintainer: Ntonia
+Author: Ntonia
+Section: 工具
+Conflicts: com.minis.scrollshotcc, com.minis.picsewcc
+Replaces: com.minis.scrollshotcc, com.minis.picsewcc
+Depends: mobilesubstrate, com.opa334.ccsupport, firmware (>= 15.0)
+Architecture: iphoneos-arm64e
+Version: 1.0
+Installed-Size: 33976
+Filename: debs/滚动长截图-1.0-roothide.deb
+Size: 30631004
+MD5sum: c829bc74aae4c4157af51911118bb4b0
+SHA1: c044967c4520fda8ea651ee91ee27f663844cccd
+SHA256: e67ddcc3b9070ee7506ae9834a443241227119f6219a847f5fc65cb3dcf4c3cb
 
 Package: com.ntonia.stayshot-edit
 Version: 1.0.0
