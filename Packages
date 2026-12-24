@@ -1,21 +1,5 @@
 Package: com.binglan.dynamicfx
 Version: 1.0.8
-Architecture: iphoneos-arm64
-Maintainer: 冰蓝
-Installed-Size: 676
-Depends: mobilesubstrate, preferenceloader, firmware (>= 16.0)
-Filename: debs/com.binglan.dynamicfx_1.0.8_iphoneos-arm64.deb
-Size: 107816
-MD5sum: a79acce8421cd9249d45cb6e65112a27
-SHA1: 150ea2b3ebf7bf352d40dd9f7557fe7825c91298
-SHA256: 2eabf89f3eed91f062fe2646a05b5dc38514f3a615aaade3a7d6c04006a96fee
-Section: 工具
-Description: 视频岛纯净无授权版
-Author: 冰蓝
-Name: DynamicFX
-
-Package: com.binglan.dynamicfx
-Version: 1.0.8
 Architecture: iphoneos-arm64e
 Maintainer: 冰蓝
 Installed-Size: 676
@@ -30,21 +14,21 @@ Description: 视频岛纯净无授权版
 Author: 冰蓝
 Name: DynamicFX
 
-Package: com.binglan.kongzhidiy
-Version: 9.9.9
+Package: com.binglan.dynamicfx
+Version: 1.0.8
 Architecture: iphoneos-arm64
-Maintainer: binglan
-Installed-Size: 3780
-Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0), com.opa334.ccsupport
-Filename: debs/com.binglan.kongzhidiy_9.9.9_iphoneos-arm64.deb
-Size: 510812
-MD5sum: 3776da023282113d3f154d9f920fe8ca
-SHA1: 737862e69f5ef16ec2c63bdc896b02ed2bc0b08f
-SHA256: 315af52f2f4f81c3d48439dcdab4753726a502829b7197c4d44f737fb39f4480
+Maintainer: 冰蓝
+Installed-Size: 676
+Depends: mobilesubstrate, preferenceloader, firmware (>= 16.0)
+Filename: debs/com.binglan.dynamicfx_1.0.8_iphoneos-arm64.deb
+Size: 107816
+MD5sum: a79acce8421cd9249d45cb6e65112a27
+SHA1: 150ea2b3ebf7bf352d40dd9f7557fe7825c91298
+SHA256: 2eabf89f3eed91f062fe2646a05b5dc38514f3a615aaade3a7d6c04006a96fee
 Section: 工具
-Description: 控制中心免挂载纯净无授权版
-Author: binglan
-Name: CCPrimeX
+Description: 视频岛纯净无授权版
+Author: 冰蓝
+Name: DynamicFX
 
 Package: com.binglan.kongzhidiy
 Version: 9.9.9
@@ -57,6 +41,22 @@ Size: 505632
 MD5sum: 89be642e4b97d234c155a29bfeb0ccf9
 SHA1: 28359c5e565491030bacd9accbb15f557f407596
 SHA256: a657e275ee12f5da61691b4caa7ce4f5510c92bf386300586f988c9b4f581e76
+Section: 工具
+Description: 控制中心免挂载纯净无授权版
+Author: binglan
+Name: CCPrimeX
+
+Package: com.binglan.kongzhidiy
+Version: 9.9.9
+Architecture: iphoneos-arm64
+Maintainer: binglan
+Installed-Size: 3780
+Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0), com.opa334.ccsupport
+Filename: debs/com.binglan.kongzhidiy_9.9.9_iphoneos-arm64.deb
+Size: 510812
+MD5sum: 3776da023282113d3f154d9f920fe8ca
+SHA1: 737862e69f5ef16ec2c63bdc896b02ed2bc0b08f
+SHA256: 315af52f2f4f81c3d48439dcdab4753726a502829b7197c4d44f737fb39f4480
 Section: 工具
 Description: 控制中心免挂载纯净无授权版
 Author: binglan
@@ -445,25 +445,6 @@ Name: 截图工具
 
 Package: com.ntonia.scrollshotcc
 Version: 1.0
-Architecture: iphoneos-arm64
-Maintainer: Ntonia
-Installed-Size: 33976
-Depends: mobilesubstrate, com.opa334.ccsupport, firmware (>= 15.0)
-Conflicts: com.minis.scrollshotcc, com.minis.picsewcc
-Replaces: com.minis.scrollshotcc, com.minis.picsewcc
-Filename: debs/滚动长截图-1.0-rootless.deb
-Size: 30631974
-MD5sum: 5eb533c0d126ce1727b8be0f4d5c7046
-SHA1: 8d80ed7c51872c578e0bf3be0f0751433d327bd1
-SHA256: 2a2f422c850ed8200d584b28431b8b3f7dadb27f5d16da9d0358e44d7d55d191
-Section: 工具
-Description: 滚动长截图-控制中心模块CC，自行到控制中心添加模块。❶采用SpringBoard全屏采集，❷ZNCC拼接无损，❸图片PNG保存并可复制到粘贴板，❹内置Picsew的套壳素材204款。提示：第一次震动代表运行了，等待通知横幅消失即可滑动，滑到需要的内容停下手指，第二次震动代表长截图结束，去相册查看即可
-Author: Ntonia
-Icon: https://raw.githubusercontent.com/ytj291148207-design/changjietu-CC/main/icons/ScrollshotCC.png
-Name: 滚动长截图
-
-Package: com.ntonia.scrollshotcc
-Version: 1.0
 Architecture: iphoneos-arm64e
 Maintainer: Ntonia
 Installed-Size: 33976
@@ -475,6 +456,25 @@ Size: 30630982
 MD5sum: d95af1599bcec20c58c266a6d8bc84da
 SHA1: 7659c223b49df8fc5f4522f62ba06e6a75339182
 SHA256: a34fe662833334fca81eb31ccabba19e2ca5eb993fb821d2fec1887a9d497599
+Section: 工具
+Description: 滚动长截图-控制中心模块CC，自行到控制中心添加模块。❶采用SpringBoard全屏采集，❷ZNCC拼接无损，❸图片PNG保存并可复制到粘贴板，❹内置Picsew的套壳素材204款。提示：第一次震动代表运行了，等待通知横幅消失即可滑动，滑到需要的内容停下手指，第二次震动代表长截图结束，去相册查看即可
+Author: Ntonia
+Icon: https://raw.githubusercontent.com/ytj291148207-design/changjietu-CC/main/icons/ScrollshotCC.png
+Name: 滚动长截图
+
+Package: com.ntonia.scrollshotcc
+Version: 1.0
+Architecture: iphoneos-arm64
+Maintainer: Ntonia
+Installed-Size: 33976
+Depends: mobilesubstrate, com.opa334.ccsupport, firmware (>= 15.0)
+Conflicts: com.minis.scrollshotcc, com.minis.picsewcc
+Replaces: com.minis.scrollshotcc, com.minis.picsewcc
+Filename: debs/滚动长截图-1.0-rootless.deb
+Size: 30631974
+MD5sum: 5eb533c0d126ce1727b8be0f4d5c7046
+SHA1: 8d80ed7c51872c578e0bf3be0f0751433d327bd1
+SHA256: 2a2f422c850ed8200d584b28431b8b3f7dadb27f5d16da9d0358e44d7d55d191
 Section: 工具
 Description: 滚动长截图-控制中心模块CC，自行到控制中心添加模块。❶采用SpringBoard全屏采集，❷ZNCC拼接无损，❸图片PNG保存并可复制到粘贴板，❹内置Picsew的套壳素材204款。提示：第一次震动代表运行了，等待通知横幅消失即可滑动，滑到需要的内容停下手指，第二次震动代表长截图结束，去相册查看即可
 Author: Ntonia
@@ -516,36 +516,36 @@ Icon: https://raw.githubusercontent.com/ytj291148207-design/changjietu-CC/main/i
 Name: 滚动长截图
 
 Package: com.ntonia.scrollshotcc.mockups
-Name: 滚动长截图套壳素材包
 Version: 1.0
 Architecture: iphoneos-arm
-Description: picesw204 款真机套壳素材资源包（需配合「滚动长截图」插件）
 Maintainer: Ntonia
-Author: Ntonia
-Section: 工具
 Depends: firmware (>= 15.0)
-Icon: https://raw.githubusercontent.com/ytj291148207-design/changjietu-CC/main/icons/ScrollshotCC-F.png
 Filename: debs/滚动长截图套壳素材包-1.0-rootless.deb
 Size: 30707088
 MD5sum: 54f556ce487e7b464d315929700714f5
 SHA1: 32d86a3ec374aad31d7101ba204df3f174449854
 SHA256: c8e60fb7f2d2dcb52260463e332937f58cd756347b867f7bf0b282c5162daf60
+Section: 工具
+Description: picesw204 款真机套壳素材资源包（需配合「滚动长截图」插件）
+Author: Ntonia
+Icon: https://raw.githubusercontent.com/ytj291148207-design/changjietu-CC/main/icons/ScrollshotCC-F.png
+Name: 滚动长截图套壳素材�
 
 Package: com.ntonia.scrollshotcc.mockups
-Name: 滚动长截图套壳素材包
 Version: 1.0
 Architecture: iphoneos-arm64e
-Description: picesw204 款真机套壳素材资源包（需配合「滚动长截图」插件 ）
 Maintainer: Ntonia
-Author: Ntonia
-Section: 工具
 Depends: firmware (>= 15.0)
-Icon: https://raw.githubusercontent.com/ytj291148207-design/changjietu-CC/main/icons/ScrollshotCC-F.png
 Filename: debs/滚动长截图套壳素材包-1.0-roothide.deb
 Size: 30705690
 MD5sum: 4646e6490325387553dc658ddf1e97dd
 SHA1: 8697a34d53b18bf3cb6fd98c44ea1839dfeb1118
 SHA256: ea8e7e363f8b1f4083d4f467bd2b8afe0717a7bcae443dfd48bcd8edd01d91ab
+Section: 工具
+Description: picesw204 款真机套壳素材资源包（需配合「滚动长截图」插件 ）
+Author: Ntonia
+Icon: https://raw.githubusercontent.com/ytj291148207-design/changjietu-CC/main/icons/ScrollshotCC-F.png
+Name: 滚动长截图套壳素材�
 
 Package: com.ntonia.stayshot-edit
 Version: 1.0.0
