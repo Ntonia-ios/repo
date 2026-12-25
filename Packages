@@ -1,32 +1,730 @@
+Package: com.binglan.dynamicfx
+Version: 1.0.8
+Architecture: iphoneos-arm64e
+Maintainer: 冰蓝
+Installed-Size: 676
+Depends: mobilesubstrate, preferenceloader, firmware (>= 16.0)
+Filename: debs/com.binglan.dynamicfx_1.0.8_iphoneos-arm64e.deb
+Size: 107964
+MD5sum: 21d92f303261cd9eb083323e4142a349
+SHA1: d86252c3d929fb00376214ab8e0060a3482b5178
+SHA256: a7b9d81572dd6dc7e1dd6aca4fa0d53d79135834bc7bc880bb73f78fbf07f913
+Section: 工具
+Description: 视频岛纯净无授权版
+Author: 冰蓝
+Name: DynamicFX
+
+Package: com.binglan.dynamicfx
+Version: 1.0.8
+Architecture: iphoneos-arm64
+Maintainer: 冰蓝
+Installed-Size: 676
+Depends: mobilesubstrate, preferenceloader, firmware (>= 16.0)
+Filename: debs/com.binglan.dynamicfx_1.0.8_iphoneos-arm64.deb
+Size: 107816
+MD5sum: a79acce8421cd9249d45cb6e65112a27
+SHA1: 150ea2b3ebf7bf352d40dd9f7557fe7825c91298
+SHA256: 2eabf89f3eed91f062fe2646a05b5dc38514f3a615aaade3a7d6c04006a96fee
+Section: 工具
+Description: 视频岛纯净无授权版
+Author: 冰蓝
+Name: DynamicFX
+
+Package: com.binglan.kongzhidiy
+Version: 9.9.9
+Architecture: iphoneos-arm64e
+Maintainer: binglan
+Installed-Size: 3780
+Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0), com.opa334.ccsupport
+Filename: debs/com.binglan.kongzhidiy_9.9.9_iphoneos-arm64e.deb
+Size: 505632
+MD5sum: 89be642e4b97d234c155a29bfeb0ccf9
+SHA1: 28359c5e565491030bacd9accbb15f557f407596
+SHA256: a657e275ee12f5da61691b4caa7ce4f5510c92bf386300586f988c9b4f581e76
+Section: 工具
+Description: 控制中心免挂载纯净无授权版
+Author: binglan
+Name: CCPrimeX
+
+Package: com.binglan.kongzhidiy
+Version: 9.9.9
+Architecture: iphoneos-arm64
+Maintainer: binglan
+Installed-Size: 3780
+Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0), com.opa334.ccsupport
+Filename: debs/com.binglan.kongzhidiy_9.9.9_iphoneos-arm64.deb
+Size: 510812
+MD5sum: 3776da023282113d3f154d9f920fe8ca
+SHA1: 737862e69f5ef16ec2c63bdc896b02ed2bc0b08f
+SHA256: 315af52f2f4f81c3d48439dcdab4753726a502829b7197c4d44f737fb39f4480
+Section: 工具
+Description: 控制中心免挂载纯净无授权版
+Author: binglan
+Name: CCPrimeX
+
+Package: com.binglan.snapframe
+Version: 1.0.2
+Architecture: iphoneos-arm64
+Maintainer: 冰蓝
+Installed-Size: 2272
+Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0)
+Recommends: com.opa334.ccsupport
+Filename: debs/com.binglan.snapframe_1.0.2_iphoneos-arm64.deb
+Size: 434618
+MD5sum: c5c1f5f275b0ce3293fdbeee5255da6d
+SHA1: 3dcbe03581d256ab4046ae7a11ff1dcba1fc11a4
+SHA256: 36eb149a3844a2b2769fdb9a5edee34ac66113e075990bbcbbb66f798bbe1a83
+Section: 工具
+Description: 全局水印纯净无授权版本
+Author: 冰蓝
+Name: SnapFrame Lite
+
+Package: com.binglan.snapframe
+Version: 1.0.2
+Architecture: iphoneos-arm64e
+Maintainer: 冰蓝
+Installed-Size: 2272
+Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0)
+Recommends: com.opa334.ccsupport
+Filename: debs/com.binglan.snapframe_1.0.2_iphoneos-arm64e.deb
+Size: 436992
+MD5sum: 2307cde22f9682e9b1a900cdf434bb05
+SHA1: 3f30cc60156325e77df4150f2f9393685239c842
+SHA256: 36c2b8d78331cea771ed078d9c71b4cce06b26f42c5809542076a44030672385
+Section: 工具
+Description: 全局水印纯净无授权版本
+Author: 冰蓝
+Name: SnapFrame Lite
+
+Package: com.brkr1.tweaks.betterccvpn
+Version: 3.8
+Architecture: iphoneos-arm64
+Maintainer: Ntonia
+Installed-Size: 696
+Depends: mobilesubstrate, com.opa334.ccsupport, firmware (>= 15.0)
+Filename: debs/VPN切换_3.8_rootless.deb
+Size: 213998
+MD5sum: 776d65cbf1890095e79324d26dff6052
+SHA1: adcc9c46449266f0cb756e3dfdb857290d6b94a1
+SHA256: 1ed40846fa71dff2dbeb066c7b209b934779f88144f3fa4d934710dfe101ab6a
+Section: CC模块
+Description: 控制中心 VPN 开关：轻点连接/断开，长按切换配置。设置→控制中心→VPN切换提供「图标主体」统一调整矢量地球与 PNG 的大小和开关颜色，另有彗星、涟漪与 Filza 素材入口。
+Author: Ntonia
+Icon: https://raw.githubusercontent.com/ytj291148207-design/VPNControlCenter/vpn-3.0-sileo-icon/VPNControlCenter/Resources/IconSquare.png
+Name: VPN切换
+
+Package: com.brkr1.tweaks.betterccvpn
+Version: 3.8
+Architecture: iphoneos-arm64e
+Maintainer: Ntonia
+Installed-Size: 696
+Depends: mobilesubstrate, com.opa334.ccsupport, firmware (>= 15.0)
+Filename: debs/VPN切换_3.8_RootHide.deb
+Size: 292444
+MD5sum: cac2fcbe7548296c9af76d53ba1c9e37
+SHA1: 4d91556f67b0ecdc95a88d0ac35252aced754176
+SHA256: db4bcf8c09375e03f7ed5c24ba092ed3c2ad559311b3dddd1e0740e11c524bec
+Section: CC模块
+Description: 控制中心 VPN 开关：轻点连接/断开，长按切换配置。设置→控制中心→VPN切换提供「图标主体」统一调整矢量地球与 PNG 的大小和开关颜色，另有彗星、涟漪与 Filza 素材入口。
+Author: Ntonia
+Icon: https://raw.githubusercontent.com/ytj291148207-design/VPNControlCenter/vpn-3.0-sileo-icon/VPNControlCenter/Resources/IconSquare.png
+Name: VPN切换
+
+Package: com.ntonia.batterycycletime
+Version: 5.02
+Architecture: iphoneos-arm64
+Maintainer: Ntonia
+Installed-Size: 1460
+Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0), com.opa334.ccsupport
+Filename: debs/电池周期_5.02_rootless.deb
+Size: 303454
+MD5sum: 525389518d983ed3a5ae34e2233fad9d
+SHA1: 479b1f784dd149f3c06d2715b6048e3c08b5a7ce
+SHA256: 302277cc904a074ad16ddc4578f2ceafebb472c521e3429f59b5362429cf7a86
+Section: 工具
+Description: 此插件主要的作用是停止充电后记录亮屏与息屏的时间，便于查看续航与app耗电是否有正常；新增充电记录详情，调取MiniWatts的检测方法，取纳实用功能简化内容。
+ .
+ 新增控制中心cc模块，点击与长按即可展示卡片显示亮屏/熄屏/合计详情；素材太阳转圈圈可在设置-控制中心-电池周期模块点击进入调节转速。
+ .
+ 素材不喜欢可自行filza跳转到插件路径更换自己的素材。
+Author: Ntonia
+Icon: https://cdn.jsdelivr.net/gh/ytj291148207-design/Ntonia-GameCard@e4a9c27fbfbbacf6dfa24833b64a1b9e043741c7/BatteryCycleTime/icon/icon-sileo.png
+Name: 电池周期
+
+Package: com.ntonia.batterycycletime
+Version: 5.02+roothide
+Architecture: iphoneos-arm64e
+Maintainer: Ntonia
+Installed-Size: 1460
+Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0), com.opa334.ccsupport
+Filename: debs/电池周期_5.02_roothide.deb
+Size: 303498
+MD5sum: f70f16d77b916eafff28eea481945d6b
+SHA1: 683f5090a5d30fed14192702b7bb2971bc4687b8
+SHA256: d495ea2e26b5f183ceb38266d4f3723d3e1b074dfe92072d7a54c36f327139f4
+Section: 工具
+Description: 此插件主要的作用是停止充电后记录亮屏与息屏的时间，便于查看续航与app耗电是否有正常；新增充电记录详情，调取MiniWatts的检测方法，取纳实用功能简化内容。
+ .
+ 新增控制中心cc模块，点击与长按即可展示卡片显示亮屏/熄屏/合计详情；素材太阳转圈圈可在设置-控制中心-电池周期模块点击进入调节转速。
+ .
+ 素材不喜欢可自行filza跳转到插件路径更换自己的素材。
+Author: Ntonia
+Icon: https://cdn.jsdelivr.net/gh/ytj291148207-design/Ntonia-GameCard@e4a9c27fbfbbacf6dfa24833b64a1b9e043741c7/BatteryCycleTime/icon/icon-sileo.png
+Name: 电池周期
+
+Package: com.ntonia.cclighttime
+Version: 0.1.31
+Architecture: iphoneos-arm64
+Maintainer: Ntonia
+Installed-Size: 472
+Depends: com.opa334.ccsupport, firmware (>= 15.0)
+Filename: debs/自动锁定_0.1.31_rootless.deb
+Size: 61110
+MD5sum: 5e784920ad9f2ab8cf1a8be85dc1746c
+SHA1: 80b8f326d73e37fdbbe8f76c51fc1f0e8bff56bd
+SHA256: 62e70480203f7e782d0da2c9088a265373055f850e1f3a52d260490da53cd10a
+Section: CC模块
+Description: 自定义多少时间锁屏控制中心模块（适配 iOS 16–17.3.1，无根/隐根双版本）
+Author: Ntonia
+Icon: https://raw.githubusercontent.com/ytj291148207-design/Ntonia-GameCard/cclighttime-rootHide-fix/CCLightTime/art/package-icon-sileo.png
+Name: 自动锁定cc模块
+
+Package: com.ntonia.cclighttime
+Version: 0.1.31
+Architecture: iphoneos-arm64e
+Maintainer: Ntonia
+Installed-Size: 472
+Depends: com.opa334.ccsupport, firmware (>= 15.0)
+Filename: debs/自动锁定_0.1.31_roothide.deb
+Size: 84320
+MD5sum: 2bbb26046641c7a8c1d8f4cdc64c0e4f
+SHA1: f9b4fbc89a481ef99f2b0f8460ba23054ca696c8
+SHA256: 9b859dd10ebb3db9259d38260b9640ec1447a60bd26b10a6dcd47c923c3571df
+Section: CC模块
+Description: 自定义多少时间锁屏控制中心模块（适配 iOS 16–17.3.1，无根/隐根双版本）
+Author: Ntonia
+Icon: https://raw.githubusercontent.com/ytj291148207-design/Ntonia-GameCard/cclighttime-rootHide-fix/CCLightTime/art/package-icon-sileo.png
+Name: 自动锁定cc模块
+
+Package: com.ntonia.fadetorch
+Version: 1.4.0
+Architecture: iphoneos-arm64
+Maintainer: Ntonia
+Installed-Size: 632
+Depends: mobilesubstrate, firmware (>= 15.0)
+Conflicts: com.minis.fadetorch
+Replaces: com.minis.fadetorch
+Filename: debs/手电筒调试-1.4.0-rootless.deb
+Size: 181560
+MD5sum: 94bf1b9e64271ea69228126e93a42924
+SHA1: b8f39b24e901d9fb99d608ed060843e1d5aec5a0
+SHA256: 7897b500f1eb1f3d12a1f131bb7e3479a3ed5c3257739e8779eb8e5bf518bdeb
+Section: 工具
+Homepage: https://github.com/ytj291148207-design/FadeTorch-Jailbreak
+Description: 通知闪烁模式，缓亮缓灭模式与闪光灯模式二选一
+Author: Ntonia
+Icon: https://raw.githubusercontent.com/ytj291148207-design/FadeTorch-Jailbreak/main/icon.png
+Name: 手电筒调试
+
+Package: com.ntonia.fadetorch
+Version: 1.4.0+roothide
+Architecture: iphoneos-arm64e
+Maintainer: Ntonia
+Installed-Size: 632
+Depends: mobilesubstrate, firmware (>= 15.0)
+Conflicts: com.minis.fadetorch
+Replaces: com.minis.fadetorch
+Filename: debs/手电筒调试-1.4.0-roothide.deb
+Size: 235704
+MD5sum: 61f5dd474a1a673f40104d68d8ce07c0
+SHA1: 0e895897e9ea28756d549d4c156c207ebd5480a6
+SHA256: 88906c9bca1701e1d34ffd47aac142bbdc302070704c67beda152a792d15520f
+Section: 工具
+Homepage: https://github.com/ytj291148207-design/FadeTorch-Jailbreak
+Description: 通知闪烁模式，缓亮缓灭模式与闪光灯模式二选一
+Author: Ntonia
+Icon: https://raw.githubusercontent.com/ytj291148207-design/FadeTorch-Jailbreak/main/icon.png
+Name: 手电筒调试
+
+Package: com.ntonia.fadetorch
+Version: 1.7.1
+Architecture: iphoneos-arm64
+Maintainer: Ntonia
+Installed-Size: 652
+Depends: mobilesubstrate, firmware (>= 15.0)
+Conflicts: com.minis.fadetorch
+Replaces: com.minis.fadetorch
+Filename: debs/手电筒调试-1.7.1-rootless.deb
+Size: 187056
+MD5sum: 54247f2242fd2bca29a15c2b184a5ac3
+SHA1: 3d6a74a2075776dd8e0b338217f0e3369c6f2b11
+SHA256: 1b8f61eafcd52e4a769ac868a3f80dcf3c42e79c9617c43251a51d8091b62ed0
+Section: 工具
+Homepage: https://github.com/ytj291148207-design/FadeTorch-Jailbreak
+Description: 手电筒LED灯调试，多种模式自行测试
+Author: Ntonia
+Icon: https://raw.githubusercontent.com/ytj291148207-design/FadeTorch-Jailbreak/main/icon.png
+Name: 手电筒调试
+
+Package: com.ntonia.fadetorch
+Version: 1.7.1+roothide
+Architecture: iphoneos-arm64e
+Maintainer: Ntonia
+Installed-Size: 652
+Depends: mobilesubstrate, firmware (>= 15.0)
+Conflicts: com.minis.fadetorch
+Replaces: com.minis.fadetorch
+Filename: debs/手电筒调试-1.7.1-roothide.deb
+Size: 247444
+MD5sum: 4635a6bbc820be4175fbbd30b56465de
+SHA1: 9fb4211491ef56b243a8e12c2007a6dee2b4ac0d
+SHA256: 4fcd1f4433f3202d3b586a42b308c366e5859c2349f414e92765b56b6c34def6
+Section: 工具
+Homepage: https://github.com/ytj291148207-design/FadeTorch-Jailbreak
+Description: 手电筒LED灯调试，多种模式自行测试
+Author: Ntonia
+Icon: https://raw.githubusercontent.com/ytj291148207-design/FadeTorch-Jailbreak/main/icon.png
+Name: 手电筒调试
+
+Package: com.ntonia.lockscreenheader
+Version: 0.1.4
+Architecture: iphoneos-arm64
+Maintainer: Ntonia
+Installed-Size: 344
+Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0), firmware (<< 17.4)
+Filename: debs/锁屏信息隐藏_0.1.4_Rootless.deb
+Size: 12468
+MD5sum: c738aabb0ec8615240c6d2bf55698f13
+SHA1: ad6f0c9445c588233f4179bbf639493ffea78e4c
+SHA256: 48d8c67129101b6f70fbf78da791ec661f935423216e87fcd6d12c680fcd614f
+Section: 工具
+Description: 一键隐藏锁屏时间上方的日期/天气内联信息，保留大号时间。适配 iOS 15.0–17.3.1。
+Author: Ntonia
+Name: 锁屏信息隐藏
+
+Package: com.ntonia.lockscreenheader
+Version: 0.1.4+roothide
+Architecture: iphoneos-arm64e
+Maintainer: Ntonia
+Installed-Size: 344
+Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0), firmware (<< 17.4)
+Filename: debs/锁屏信息隐藏_0.1.4_RootHide.deb
+Size: 12446
+MD5sum: 58007f8c37ca4c7625cb136ca1a1345a
+SHA1: ee613d789b6b66e8341b15fd712440d5dfefd885
+SHA256: 879337e7bb34cc7ee43a47295bd1e91d2a081649846fb0b9831767123e67a132
+Section: 工具
+Description: 一键隐藏锁屏时间上方的日期/天气内联信息，保留大号时间。适配 iOS 15.0–17.3.1。
+Author: Ntonia
+Name: 锁屏信息隐藏
+
+Package: com.ntonia.perfectgrabber
+Version: 3.0
+Architecture: iphoneos-arm64
+Maintainer: Ntonia
+Installed-Size: 1032
+Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0)
+Filename: debs/游戏便捷卡片_3.0_rootless.deb
+Size: 228298
+MD5sum: 9fe0b57fb69dabe54c40b87b1e348f63
+SHA1: b6c9446467d7235ee71085d4ba20f4b296d444a0
+SHA256: 20aa323d3c04c38c3d36e0ee6d8b104dee05a74ea465f0d3d9928bd02ad7c1e5
+Section: 工具
+Description: 游戏界面下拉通知栏感受震动呼出卡片，再次下拉展开播放控制
+Author: Ntonia
+Icon: https://raw.githubusercontent.com/ytj291148207-design/Ntonia-GameCard/main/icon/NtoniaGameCard.png
+Name: 游戏便捷卡片
+
+Package: com.ntonia.perfectgrabber
+Version: 3.0+roothide
+Architecture: iphoneos-arm64e
+Maintainer: Ntonia
+Installed-Size: 1032
+Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0)
+Filename: debs/游戏便捷卡片_3.0_roothide.deb
+Size: 364986
+MD5sum: 5765795d93260e8ee5f56eca16dd1063
+SHA1: b941705d7e5e3555d789f3fe252b0c40063f5e5b
+SHA256: 144316d09a94ad2c775b551cea416eb2d791c30f28a7de0f4f6d8a86962b31a6
+Section: 工具
+Description: 游戏界面下拉通知栏感受震动呼出卡片，再次下拉展开播放控制
+Author: Ntonia
+Icon: https://raw.githubusercontent.com/ytj291148207-design/Ntonia-GameCard/main/icon/NtoniaGameCard.png
+Name: 游戏便捷卡片
+
+Package: com.ntonia.picsewcc
+Version: 1.1.1
+Architecture: iphoneos-arm64
+Maintainer: Ntonia
+Installed-Size: 392
+Depends: mobilesubstrate, com.opa334.ccsupport, firmware (>= 15.0)
+Filename: debs/PicsewCC-1.1.1-rootless.deb
+Size: 50980
+MD5sum: e214b315feb4896d47f2039f1203f1a5
+SHA1: fc1445e390dc95acbb006b8e3f71e38ddcb9adec
+SHA256: 7ffc55c05a78f2cbab645815d270419e203878b18bf6bac5812a329556602a12
+Section: CC模块
+Description: picsew长截图录屏cc模块，点击模块即可开始，第一次震动代表开始录制，第二次震动代表停止录制，等待Picsew软件弹窗即可（前提要有软件）。——————0.5秒后立即录制，为了避免录制到控制中心，帮你点击模块立即收回控制中心，可自行切换模块大小与素材
+ 。
+Author: Ntonia
+Icon: https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/a7/79/05/a7790535-af8f-e78e-1c0f-c9836af852f2/AppIcon-0-0-1x_U007epad-0-1-0-85-220.jpeg/512x512bb.jpg
+Name: Picsew-cc模块
+
+Package: com.ntonia.picsewcc
+Version: 1.1.1+roothide
+Architecture: iphoneos-arm64e
+Maintainer: Ntonia
+Installed-Size: 392
+Depends: mobilesubstrate, com.opa334.ccsupport, firmware (>= 15.0)
+Filename: debs/PicsewCC-1.1.1-roothide.deb
+Size: 70276
+MD5sum: e06122164ea47b052199f7c7c417aa7b
+SHA1: ceaae0fd9e2d14c9d8454d40bb2c0567be537592
+SHA256: dd5bebaac0e43a17a9a4ff4c39551305f5d7d45fc8048c0b5fa48f71ba0c79e1
+Section: CC模块
+Description: picsew长截图录屏cc模块，点击模块即可开始，第一次震动代表开始录制，第二次震动代表停止录制，等待Picsew软件弹窗即可（前提要有软件）。——————0.5秒后立即录制，为了避免录制到控制中心，帮你点击模块立即收回控制中心，可自行切换模块大小与素材
+Author: Ntonia
+Icon: https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/a7/79/05/a7790535-af8f-e78e-1c0f-c9836af852f2/AppIcon-0-0-1x_U007epad-0-1-0-85-220.jpeg/512x512bb.jpg
+Name: Picsew-cc模块
+
+Package: com.ntonia.repo.info
+Version: 1.0.0
+Architecture: all
+Maintainer: Ntonia
+Filename: debs/空包说明.deb
+Size: 712
+MD5sum: c84c7a357aa2f52a70c2828f3b1f18f4
+SHA1: 9f01397a8439d5af774d1ae36fa839166b865917
+SHA256: 7c7ee26b4d4f640994ee71c16f90d7c469a5de7838bca728ee9ed39f0e74ae9a
+Section: Utilities
+Description: qq：291148207
+Author: Ntonia
+Icon: https://ntonia-ios.github.io/repo/icon/A-kbsm.png
+Name: A-空包说明
+Sileodepiction: https://ntonia-ios.github.io/repo/depictions/com.ntonia.repo.info.json
+
+Package: com.ntonia.screenshottools
+Version: 1.0.1
+Architecture: iphoneos-arm64
+Maintainer: Ntonia
+Installed-Size: 3492
+Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0), firmware (<< 17.4)
+Recommends: com.opa334.ccsupport
+Conflicts: com.netskao.screenshottools
+Replaces: com.netskao.screenshottools
+Filename: debs/截图工具_1.0.1_Rootless.deb
+Size: 1805766
+MD5sum: 589ef34ad89d1ad29118786ec48c74a6
+SHA1: 7de643f521e107a48a4f4f8770f59c64602e38cf
+SHA256: d29513ef1a24bd045117df491e5de5b051b45b14bd5a8037006f4419cac3013d
+Section: 工具
+Description: 截图预览工具，有套壳、水印、编辑、拼图、长截图，录屏添加BGM等功能。作者Ntonia很懒，有问题反馈，有空再修复。
+Author: Ntonia
+Icon: https://raw.githubusercontent.com/ytj291148207-design/ScreenshotTools/screenshot-sidebyside-test/ScreenshotTools/icon.png
+Name: 截图工具
+
+Package: com.ntonia.screenshottools
+Version: 1.0.1+roothide
+Architecture: iphoneos-arm64e
+Maintainer: Ntonia
+Installed-Size: 3492
+Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0), firmware (<< 17.4)
+Recommends: com.opa334.ccsupport
+Conflicts: com.netskao.screenshottools
+Replaces: com.netskao.screenshottools
+Filename: debs/截图工具_1.0.1_RootHide.deb
+Size: 1805726
+MD5sum: 56329b2f44dae47125c0399b9c79b902
+SHA1: 186419717e937ea68dc8cab241700ab03009461c
+SHA256: 329eb98c7d805f6ca1fe042a67e8af8f64f349c7908ea69ddf84c842aeabf4c6
+Section: 工具
+Description: 截图预览工具，有套壳、水印、编辑、拼图、长截图，录屏添加BGM等功能。作者Ntonia很懒，有问题反馈，有空再修复。
+Author: Ntonia
+Icon: https://raw.githubusercontent.com/ytj291148207-design/ScreenshotTools/screenshot-sidebyside-test/ScreenshotTools/icon.png
+Name: 截图工具
+
+Package: com.ntonia.scrollshotcc
+Version: 1.0
+Architecture: iphoneos-arm64e
+Maintainer: Ntonia
+Installed-Size: 33976
+Depends: mobilesubstrate, com.opa334.ccsupport, firmware (>= 15.0)
+Conflicts: com.minis.scrollshotcc, com.minis.picsewcc
+Replaces: com.minis.scrollshotcc, com.minis.picsewcc
+Filename: debs/滚动长截图-1.0-roothide.deb
+Size: 30630982
+MD5sum: d95af1599bcec20c58c266a6d8bc84da
+SHA1: 7659c223b49df8fc5f4522f62ba06e6a75339182
+SHA256: a34fe662833334fca81eb31ccabba19e2ca5eb993fb821d2fec1887a9d497599
+Section: 工具
+Description: 滚动长截图-控制中心模块CC，自行到控制中心添加模块。❶采用SpringBoard全屏采集，❷ZNCC拼接无损，❸图片PNG保存并可复制到粘贴板，❹内置Picsew的套壳素材204款。提示：第一次震动代表运行了，等待通知横幅消失即可滑动，滑到需要的内容停下手指，第二次震动代表长截图结束，去相册查看即可
+Author: Ntonia
+Icon: https://raw.githubusercontent.com/ytj291148207-design/changjietu-CC/main/icons/ScrollshotCC.png
+Name: 滚动长截图
+
+Package: com.ntonia.scrollshotcc
+Version: 1.0
+Architecture: iphoneos-arm64
+Maintainer: Ntonia
+Installed-Size: 33976
+Depends: mobilesubstrate, com.opa334.ccsupport, firmware (>= 15.0)
+Conflicts: com.minis.scrollshotcc, com.minis.picsewcc
+Replaces: com.minis.scrollshotcc, com.minis.picsewcc
+Filename: debs/滚动长截图-1.0-rootless.deb
+Size: 30631974
+MD5sum: 5eb533c0d126ce1727b8be0f4d5c7046
+SHA1: 8d80ed7c51872c578e0bf3be0f0751433d327bd1
+SHA256: 2a2f422c850ed8200d584b28431b8b3f7dadb27f5d16da9d0358e44d7d55d191
+Section: 工具
+Description: 滚动长截图-控制中心模块CC，自行到控制中心添加模块。❶采用SpringBoard全屏采集，❷ZNCC拼接无损，❸图片PNG保存并可复制到粘贴板，❹内置Picsew的套壳素材204款。提示：第一次震动代表运行了，等待通知横幅消失即可滑动，滑到需要的内容停下手指，第二次震动代表长截图结束，去相册查看即可
+Author: Ntonia
+Icon: https://raw.githubusercontent.com/ytj291148207-design/changjietu-CC/main/icons/ScrollshotCC.png
+Name: 滚动长截图
+
+Package: com.ntonia.scrollshotcc
+Version: 1.1.2
+Architecture: iphoneos-arm64
+Maintainer: Ntonia
+Installed-Size: 34180
+Depends: mobilesubstrate, com.opa334.ccsupport, firmware (>= 15.0)
+Filename: debs/滚动长截图_1.1.2_Rootless.deb
+Size: 30607024
+MD5sum: c6829835989a7366345649e0f40d8f56
+SHA1: 1abd8e872e4bf9318aa94ea02ebc74902c03317a
+SHA256: 628b1c2dbe50f92872986d8f37f99c44bb3f28b8414be052cf6353612b92d2fc
+Section: 工具
+Description: 启动方式：URL链接与控制中心模块，支持模块素材更换；内置picesw套壳素材204套
+Author: Ntonia
+Icon: https://raw.githubusercontent.com/ytj291148207-design/changjietu-CC/main/icons/ScrollshotCC-F.png
+Name: 滚动长截图
+
+Package: com.ntonia.scrollshotcc
+Version: 1.1.2
+Architecture: iphoneos-arm64e
+Maintainer: Ntonia
+Installed-Size: 34180
+Depends: mobilesubstrate, com.opa334.ccsupport, firmware (>= 15.0)
+Filename: debs/滚动长截图_1.1.2_RootHide.deb
+Size: 31638662
+MD5sum: 34306b9ba68fc71b6d97bcf2eab58164
+SHA1: 1b6c24b34c8ccb002505c6577bccb3af25ec9aeb
+SHA256: eda9b30ae65e49485118de1e6ffd43d8d0f0628372dc8acbdaaf4d80194f7f2c
+Section: 工具
+Description: 启动方式：URL链接与控制中心模块，支持模块素材更换；内置picesw套壳素材204套
+Author: Ntonia
+Icon: https://raw.githubusercontent.com/ytj291148207-design/changjietu-CC/main/icons/ScrollshotCC-F.png
+Name: 滚动长截图
+
 Package: com.ntonia.scrollshotcc.mockups
-Name: 滚动长截图套壳素材
 Version: 1.0
 Architecture: iphoneos-arm
-Description: picesw204 款真机套壳素材资源包（需配合「滚动长截图」插件）
 Maintainer: Ntonia
-Author: Ntonia
-Section: 工具
 Depends: firmware (>= 15.0)
-Icon: https://raw.githubusercontent.com/ytj291148207-design/changjietu-CC/main/icons/ScrollshotCC-F.png
 Filename: debs/滚动长截图套壳素材包-1.0-rootless.deb
 Size: 30707088
 MD5sum: 896e7394e271674ae7c7427d5c4018fe
 SHA1: d88b59b00ef020d5addbc9343e9f45c561dd7a45
 SHA256: 4c72bc04729014ac19a7aa382c4079fa4726b30a7c0d5571c2685872c27ad80f
+Section: 工具
+Description: picesw204 款真机套壳素材资源包（需配合「滚动长截图」插件）
+Author: Ntonia
+Icon: https://raw.githubusercontent.com/ytj291148207-design/changjietu-CC/main/icons/ScrollshotCC-F.png
+Name: 滚动长截图套壳素材
 
 Package: com.ntonia.scrollshotcc.mockups
-Name: 滚动长截图套壳素材
 Version: 1.0
 Architecture: iphoneos-arm64e
-Description: picesw204 款真机套壳素材资源包（需配合「滚动长截图」插件 ）
 Maintainer: Ntonia
-Author: Ntonia
-Section: 工具
 Depends: firmware (>= 15.0)
-Icon: https://raw.githubusercontent.com/ytj291148207-design/changjietu-CC/main/icons/ScrollshotCC-F.png
 Filename: debs/滚动长截图套壳素材包-1.0-roothide.deb
 Size: 30705688
 MD5sum: 6e0c2ea840c92528f31273cf704ecae2
 SHA1: 95429c2d5a623e1d45fd3b8c13fc3ec42a373c20
 SHA256: cdadc4b249b1474ff88407289524d0fe46513d536312ce110842eef08e7c04a6
+Section: 工具
+Description: picesw204 款真机套壳素材资源包（需配合「滚动长截图」插件 ）
+Author: Ntonia
+Icon: https://raw.githubusercontent.com/ytj291148207-design/changjietu-CC/main/icons/ScrollshotCC-F.png
+Name: 滚动长截图套壳素材
+
+Package: com.ntonia.stayshot-edit
+Version: 1.0.0
+Architecture: iphoneos-arm64
+Maintainer: Ntonia
+Depends: mobilesubstrate, firmware (>= 15.0)
+Filename: debs/stayshot-edit趁热拿铁网友的素材-arm64.deb
+Size: 43900
+MD5sum: 4a0d4793a6f0e1ad551cdc79e7a3208b
+SHA1: 51ea45d85ee43383807e564ede379d454c3c8fcc
+SHA256: 9ab605371267d86943976af64d7c4f0948c5e8d0cb328053a5188ec33307ac2f
+Section: 美化插件
+Description: 网友趁热拿铁的素材
+Author: Ntonia
+Name: StayShot Edit-网友素材
+
+Package: com.ntonia.stayshot-edit
+Version: 1.0.0
+Architecture: iphoneos-arm64e
+Maintainer: Ntonia
+Depends: mobilesubstrate, firmware (>= 15.0)
+Filename: debs/stayshot-edit趁热拿铁网友的素材-arm64e.deb
+Size: 43896
+MD5sum: 5ae8f1fda70cc12c9439b56841de99d1
+SHA1: e374c6d34961e2d08a55fc23c04395a477dba916
+SHA256: 938a1e681db3c095738e28b0809c66aaec0022d9653efe8444263115f06c3b40
+Section: 美化插件
+Description: 网友趁热拿铁的素材
+Author: Ntonia
+Name: StayShot Edit-网友素材
+
+Package: com.ntonia.stayshot-sucai
+Version: 1.0.0
+Architecture: iphoneos-arm64
+Maintainer: Ntonia
+Depends: mobilesubstrate, firmware (>= 15.0)
+Replaces: com.susudear.stayshot.markup,com.susudear.susuocr,com.susudear.stayshot.long-screenshot,com.susudear.stayshot,com.ntonia.stayshot-edit
+Filename: debs/StayShot-中文大字素材-arm64.deb
+Size: 63292
+MD5sum: 0bce02b3dd33b3fcf0061b28dd8d926e
+SHA1: 60fdd8f0eee67d2b30d878e5df243edb9fd54c60
+SHA256: a10dd71467b4e3456aba9c3e8b88b5182f4e058b88051b10884cd89e80b56e7c
+Section: 美化插件
+Description: 航·中文大字素材
+Author: Ntonia
+Name: StayShot-中文大字素材
+
+Package: com.ntonia.stayshot-sucai
+Version: 1.0.0
+Architecture: iphoneos-arm64e
+Maintainer: Ntonia
+Depends: mobilesubstrate, firmware (>= 15.0)
+Replaces: com.susudear.stayshot.markup,com.susudear.susuocr,com.susudear.stayshot.long-screenshot,com.susudear.stayshot,com.ntonia.stayshot-edit
+Filename: debs/StayShot-中文大字素材-arm64e.deb
+Size: 63220
+MD5sum: b0cf244dba4adac06e357c8a53269304
+SHA1: 7356221810ca17c7ce690b9c24b032c9bae7a210
+SHA256: 2ea25115620cfe8ece5ea086ec7ebb0eba3f14d8fc4e62b67e06d30613bbbe6b
+Section: 美化插件
+Description: 航·中文大字素材
+Author: Ntonia
+Name: StayShot-中文大字素材
+
+Package: com.opa334.crane
+Version: 1.3.18
+Architecture: iphoneos-arm64
+Maintainer: opa334
+Installed-Size: 3268
+Depends: firmware (>= 11.0), mobilesubstrate, preferenceloader, com.opa334.altlist (>= 1.0.5), com.opa334.libsandy (>= 1.1.6), com.opa334.libundirect (>= 1.1.4) | firmware (<< 14.0)
+Conflicts: com.opa334.cranelite, com.opa334.crane13lite, com.opa334.crane13, com.rpgfarm.slices3, com.subdiox.slices2, com.expetelek.slices
+Filename: debs/Crane_1.3.18_iphoneos-arm64.deb
+Size: 606912
+MD5sum: d106cb438c8033e3dca6df8ff81ce9d5
+SHA1: 7dfbb098e08c34156ecd3374c44b912f80144c5d
+SHA256: bdc4362e4c1bbc6a9f013ee6277625f8b76716d5a7a9217692ec971d2e33f09a
+Section: 工具
+Description: Multiple containers for your applications!
+Author: opa334
+Name: Crane
+
+Package: com.roothide.patcher
+Version: 2.1.5
+Architecture: iphoneos-arm64e
+Installed-Size: 2476
+Depends: firmware (>= 15.0), libxar1, ldid, file, dpkg, gawk, plutil(>= 0.2.2-1), uikittools(>= 2.1.6-4)
+Filename: debs/插件转换器-中文版.deb
+Size: 894740
+MD5sum: 328186290f25afba4e985ae488e0f435
+SHA1: eb0cf29b38add5d4f34dd8d6a161a46d738de754
+SHA256: 8212edb9580f76e4bd4d7b704f3f29ecfbca39605d1d92b465417ec8efaf3356
+Section: 工具
+Description: 插件转换器，将插件转换成隐根版本，这款转换器将英文改成中文
+Author: roothide
+Depiction: https://github.com/roothide/RootHidePatcher
+Icon: https://github.com/roothide/RootHidePatcher/blob/master/derootifier-2-modified.png?raw=true
+Name: Patcher-中文版
+Support: https://github.com/roothide/RootHidePatcher
+
+Package: com.saoqiang.switchart
+Version: 0.1.3-13
+Architecture: iphoneos-arm64e
+Maintainer: 骚强
+Installed-Size: 624
+Depends: mobilesubstrate, preferenceloader, roothide, firmware (>= 15.0)
+Filename: debs/骚强动态开关_roothide.deb
+Size: 225642
+MD5sum: be18f5463cd8777a37bd14a59820cc3e
+SHA1: c02a42673fe0f39c0022b7894c317ffe1a3ae940
+SHA256: 7385d3255b31b8cb21d199bebd39cb809263ce5fc929d96b315a9e242adbbaaa
+Section: 工具
+Description: 全局 UISwitch 双层动态素材
+Author: 骚强
+Name: 骚强动态开关
+
+Package: com.simon.ccglow
+Version: 2.0.3
+Architecture: iphoneos-arm64
+Maintainer: Simon
+Installed-Size: 536
+Depends: mobilesubstrate
+Filename: debs/控制中心发光_2.0.3.deb
+Size: 78734
+MD5sum: db5c233fc64aeebf25f1888e14c883e7
+SHA1: 7d0829645b7bddbdb4a246a9f99950b7a12159e4
+SHA256: ab74cb1124a9fe079a958729f48c860a2501fe5f3a2ec2f589b9c8d2517f9bab
+Section: 工具
+Description: 控制中心发光
+Author: Simon
+Name: 控制中心发光
+
+Package: com.simon.ccweathermodule
+Version: 1.0.1
+Architecture: iphoneos-arm64
+Maintainer: simon
+Installed-Size: 380
+Depends: mobilesubstrate, firmware (>= 14.0)
+Filename: debs/控制中心天气_市级.deb
+Size: 87044
+MD5sum: 887c5bf5b695c65945c58ca9d5f79e92
+SHA1: 7594bf392699cd87447101eb822698cb9ec05e65
+SHA256: 0581752fe3cb87bf33f2234ff6e70869b4f4b9eb9d96a7f7478bc3077ea4c07f
+Section: CC模块
+Description: 控制中心的天气模块。 显示当前天气、温度和每小时预报（市级）
+Author: simon
+Name: CCWeather Module（市）
+
+Package: com.simon.ccweathermodule
+Version: 1.0.2
+Architecture: iphoneos-arm64
+Maintainer: simon
+Installed-Size: 380
+Depends: mobilesubstrate, firmware (>= 14.0)
+Filename: debs/控制中心天气_区级.deb
+Size: 88060
+MD5sum: 0e23ec264a1ae8e9fc1c70503cdb2759
+SHA1: aae4c2796c04a458e448c4ea9c8044a329f6b466
+SHA256: fc3ff00d18ff6448849a65db8523f58330b4d0c88a8f5244652418ae592605a8
+Section: CC模块
+Description: 控制中心的天气模块。 显示当前天气、温度和每小时预报（区级）
+Author: simon
+Name: CCWeather Module（区）
+
+Package: com.spark.snowboard
+Version: 1.5.50
+Architecture: iphoneos-arm64
+Maintainer: Spark
+Installed-Size: 3268
+Depends: mobilesubstrate, preferenceloader
+Conflicts: anemoneteam.anemone, com.anemonetheming.anemone, winterboard
+Replaces: anemoneteam.anemone, com.anemonetheming.anemone, winterboard
+Provides: anemoneteam.anemone, com.anemonetheming.anemone, winterboard
+Filename: debs/滑雪板-内置扩展_1.5.50.deb
+Size: 1255596
+MD5sum: 069b3abe4e9317ea301568357dd59ea1
+SHA1: 34ac02aebc8f633fdba518304b4b7c69dd535ed9
+SHA256: 9ac5bb5d7c2fc0e98e749f257394859ab365f01fdad62fd0f956dccf7b012bf9
+Section: SnowBoard
+Description: Snowboard本体，所有扩展都将依赖此插件，单独使用可以更换桌面图标（抖动后双击）等其他功能，此源仅作备份与注释。
+Author: Spark & Dennis D. Bednarz
+Icon: https://s1.imagehub.cc/images/2025/02/16/6184f5a172c0da2db10df7ddce6977bc.png
+Name: SnowBoard
 
