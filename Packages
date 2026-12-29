@@ -444,40 +444,6 @@ Icon: https://raw.githubusercontent.com/ytj291148207-design/ScreenshotTools/scre
 Name: 截图工具
 
 Package: com.ntonia.scrollshotcc
-Version: 2.0
-Architecture: iphoneos-arm64
-Maintainer: Ntonia
-Installed-Size: 2760
-Depends: mobilesubstrate, com.opa334.ccsupport, firmware (>= 15.0)
-Filename: debs/滚动长截图-2.0-rootless.deb
-Size: 743422
-MD5sum: 17951710920cac5bf10dc0738a60a630
-SHA1: 0f17010f9acca37bce38bd8b3ee2311be9e5ae64
-SHA256: 0449e7aec67b0b4e244372bfcd7f3f1f09eb7e9d6620952176252261ff7554a8
-Section: 工具
-Description: 启动方式：URL链接、控制中心模块、实体按键，点击预览进入编辑界面，支持自定义调节长截图区域。
-Author: Ntonia
-Icon: https://raw.githubusercontent.com/ytj291148207-design/changjietu-CC/main/icons/ScrollshotCC-F.png
-Name: 滚动长截图
-
-Package: com.ntonia.scrollshotcc
-Version: 2.0
-Architecture: iphoneos-arm64e
-Maintainer: Ntonia
-Installed-Size: 2760
-Depends: mobilesubstrate, com.opa334.ccsupport, firmware (>= 15.0)
-Filename: debs/滚动长截图-2.0-roothide.deb
-Size: 1322488
-MD5sum: a5f988b84cb6af8fd54fc33ef99d2d62
-SHA1: 8f667cf02a5bb49d90430359380c345a5538bd34
-SHA256: 69c3058face0228a56756a7a7572d219a612a8e4479225ca74b36b863cdecaeb
-Section: 工具
-Description: 启动方式：URL链接、控制中心模块、实体按键，点击预览进入编辑界面，支持自定义调节长截图区域。
-Author: Ntonia
-Icon: https://raw.githubusercontent.com/ytj291148207-design/changjietu-CC/main/icons/ScrollshotCC-F.png
-Name: 滚动长截图
-
-Package: com.ntonia.scrollshotcc
 Version: 2.1
 Architecture: iphoneos-arm64
 Maintainer: Ntonia
@@ -510,38 +476,6 @@ Description: 启动方式：URL链接、控制中心模块、实体按键，点�
 Author: Ntonia
 Icon: https://raw.githubusercontent.com/ytj291148207-design/changjietu-CC/main/icons/ScrollshotCC-F.png
 Name: 滚动长截图
-
-Package: com.ntonia.scrollshotcc.global
-Version: 2.0
-Architecture: iphoneos-arm64
-Maintainer: 夕熙
-Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0)
-Filename: debs/滚动长截图-注入版-2.0-rootless.deb
-Size: 1091918
-MD5sum: d66dd69a27504dd7396798447025e65b
-SHA1: d2b67453b452ad2cdfc725bd4233e5ac6c39bd2d
-SHA256: 55b304619763a973a2df1d8489b5541e1bae601dd0b89d744ab2987e849e5e87
-Section: 工具
-Description: 注入任意 App 的滚动长截图，音量双击/摇一摇/三指双击触发/快捷指令URL
-Author: 夕熙
-Icon: https://raw.githubusercontent.com/ytj291148207-design/changjietu-CC/main/icons/ScrollshotCC-F.png
-Name: 滚动长截图-全局版
-
-Package: com.ntonia.scrollshotcc.global
-Version: 2.0
-Architecture: iphoneos-arm64e
-Maintainer: 夕熙
-Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0)
-Filename: debs/滚动长截图-注入版-2.0-roothide.deb
-Size: 1091874
-MD5sum: 82d5b993d6f523da63d02275649771a7
-SHA1: 8ded9d9f0ba5d382251ab34782449a63efcce159
-SHA256: 322eb9851618205aa0e1998214b28d9e9e6bc5fda523455f5425e41803ad2ccf
-Section: 工具
-Description: 注入任意 App 的滚动长截图，音量双击/摇一摇/三指双击触发/快捷指令URL
-Author: 夕熙
-Icon: https://raw.githubusercontent.com/ytj291148207-design/changjietu-CC/main/icons/ScrollshotCC-F.png
-Name: 滚动长截图-注入版
 
 Package: com.ntonia.scrollshotcc.global
 Version: 2.1
