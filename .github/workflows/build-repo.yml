@@ -44,7 +44,38 @@ jobs:
           # 强制 UTF-8 环境，避免中文 Name/Section/Description 被转码乱码。
           export LANG=C.UTF-8
           export LC_ALL=C.UTF-8
-          dpkg-scanpackages -m debs /dev/null > Packages
+          # dpkg-scanpackages 在此环境会把中文转码乱码，改 Python 直读 deb control 原始 UTF-8 生成。
+          python3 <<'PYEOF'
+          import hashlib, io, tarfile
+          from pathlib import Path
+          entries = []
+          for deb in sorted(Path("debs").glob("*.deb")):
+              data = deb.read_bytes()
+              assert data[:8] == b"!<arch>\n", deb
+              off, ctrl = 8, None
+              while off < len(data):
+                  hdr = data[off:off+60]
+                  name = hdr[:16].decode("ascii", "replace").strip()
+                  size = int(hdr[48:58])
+                  body = data[off+60:off+60+size]
+                  if name.startswith("control.tar"):
+                      tf = tarfile.open(fileobj=io.BytesIO(body))
+                      for m in tf.getmembers():
+                          if m.name.rstrip("/").endswith("control"):
+                              ctrl = tf.extractfile(m).read().decode("utf-8")
+                  off += 60 + size + (size % 2)
+              assert ctrl, deb
+              lines = [l for l in ctrl.strip().splitlines()
+                       if not l.startswith(("Filename:", "Size:", "MD5sum:", "SHA1:", "SHA256:"))]
+              lines.append(f"Filename: debs/{deb.name}")
+              lines.append(f"Size: {len(data)}")
+              lines.append(f"MD5sum: {hashlib.md5(data).hexdigest()}")
+              lines.append(f"SHA1: {hashlib.sha1(data).hexdigest()}")
+              lines.append(f"SHA256: {hashlib.sha256(data).hexdigest()}")
+              entries.append("\n".join(lines))
+          Path("Packages").write_text("\n\n".join(entries) + "\n", encoding="utf-8")
+          print(f"Wrote {len(entries)} entries to Packages.")
+          PYEOF
 
           # 中文校验：出现替换字符或已知乱码就让构建失败，不把乱码推上去。
           python3 <<'PY'
