@@ -282,46 +282,6 @@ MD5sum: 5ae8f1fda70cc12c9439b56841de99d1
 SHA1: e374c6d34961e2d08a55fc23c04395a477dba916
 SHA256: 938a1e681db3c095738e28b0809c66aaec0022d9653efe8444263115f06c3b40
 
-Package: com.ntonia.screenshottools
-Name: 截图工具
-Description: 截图预览工具，有套壳、水印、编辑、拼图、长截图，录屏添加BGM等功能。作者Ntonia很懒，有问题反馈，有空再修复。
-Maintainer: Ntonia
-Author: Ntonia
-Section: 工具
-Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0), firmware (<< 17.4)
-Recommends: com.opa334.ccsupport
-Replaces: com.netskao.screenshottools
-Conflicts: com.netskao.screenshottools
-Icon: https://raw.githubusercontent.com/ytj291148207-design/ScreenshotTools/screenshot-sidebyside-test/ScreenshotTools/icon.png
-Architecture: iphoneos-arm64e
-Version: 1.0.1+roothide
-Installed-Size: 3492
-Filename: debs/截图工具_1.0.1_RootHide.deb
-Size: 1805726
-MD5sum: 56329b2f44dae47125c0399b9c79b902
-SHA1: 186419717e937ea68dc8cab241700ab03009461c
-SHA256: 329eb98c7d805f6ca1fe042a67e8af8f64f349c7908ea69ddf84c842aeabf4c6
-
-Package: com.ntonia.screenshottools
-Name: 截图工具
-Description: 截图预览工具，有套壳、水印、编辑、拼图、长截图，录屏添加BGM等功能。作者Ntonia很懒，有问题反馈，有空再修复。
-Maintainer: Ntonia
-Author: Ntonia
-Section: 工具
-Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0), firmware (<< 17.4)
-Recommends: com.opa334.ccsupport
-Replaces: com.netskao.screenshottools
-Conflicts: com.netskao.screenshottools
-Icon: https://raw.githubusercontent.com/ytj291148207-design/ScreenshotTools/screenshot-sidebyside-test/ScreenshotTools/icon.png
-Architecture: iphoneos-arm64
-Version: 1.0.1
-Installed-Size: 3492
-Filename: debs/截图工具_1.0.1_Rootless.deb
-Size: 1805766
-MD5sum: 589ef34ad89d1ad29118786ec48c74a6
-SHA1: 7de643f521e107a48a4f4f8770f59c64602e38cf
-SHA256: d29513ef1a24bd045117df491e5de5b051b45b14bd5a8037006f4419cac3013d
-
 Package: com.ntonia.fadetorch
 Name: 手电筒调试
 Description: 手电筒LED灯调试，多种模式自行测试
