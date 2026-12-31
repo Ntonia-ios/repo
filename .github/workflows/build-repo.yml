@@ -22,6 +22,9 @@ concurrency:
 jobs:
   build:
     runs-on: ubuntu-latest
+    env:
+      LANG: C.UTF-8
+      LC_ALL: C.UTF-8
 
     steps:
       - name: Checkout
@@ -38,7 +41,20 @@ jobs:
           set -euo pipefail
 
           # 所有压缩索引都从同一份 Packages 生成。
+          # 强制 UTF-8 环境，避免中文 Name/Section/Description 被转码乱码。
+          export LANG=C.UTF-8
+          export LC_ALL=C.UTF-8
           dpkg-scanpackages -m debs /dev/null > Packages
+
+          # 中文校验：出现替换字符或已知乱码就让构建失败，不把乱码推上去。
+          python3 <<'PY'
+          from pathlib import Path
+          text = Path("Packages").read_text(encoding="utf-8")
+          assert "\ufffd" not in text, "Packages contains replacement characters"
+          for bad in ("撌亙", "璅∪", "�"):
+              assert bad not in text, f"Packages contains mojibake: {bad}"
+          print("Packages UTF-8 check passed.")
+          PY
 
           gzip -n -9 -c Packages > Packages.gz
           xz -9 -c Packages > Packages.xz
