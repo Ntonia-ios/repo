@@ -548,37 +548,6 @@ MD5sum: 57406dfe87b92650209014e9315d50c8
 SHA1: a50eaa061dccb7bdc65ef261244658b28a2c632f
 SHA256: 2f22ab1ca2cd4df373cd3c8072188c91edd0d52ea62ad6d73f72fdb95a0748a5
 
-Package: com.ntonia.scrollshotcc.mockups
-Name: 滚动长截图套壳素材
-Version: 1.0
-Architecture: iphoneos-arm64e
-Description: picesw204 款真机套壳素材资源包（需配合「滚动长截图」插件 ）
-Maintainer: Ntonia
-Author: Ntonia
-Section: 工具
-Depends: firmware (>= 15.0)
-Icon: https://raw.githubusercontent.com/ytj291148207-design/changjietu-CC/main/icons/ScrollshotCC-F.png
-Filename: debs/滚动长截图套壳素材包-1.0-roothide.deb
-Size: 30705688
-MD5sum: 6e0c2ea840c92528f31273cf704ecae2
-SHA1: 95429c2d5a623e1d45fd3b8c13fc3ec42a373c20
-SHA256: cdadc4b249b1474ff88407289524d0fe46513d536312ce110842eef08e7c04a6
-
-Package: com.ntonia.scrollshotcc.mockups
-Name: 滚动长截图套壳素材包
-Version: 1.0
-Architecture: iphoneos-arm64
-Description: 滚动长截图 204 款真机套壳素材资源包（需配合「滚动长截图」插件使用）
-Maintainer: Ntonia
-Author: Ntonia
-Section: 工具
-Depends: firmware (>= 15.0)
-Filename: debs/滚动长截图套壳素材包-1.0-rootless.deb
-Size: 30707008
-MD5sum: 6ca58eab2d35f138998bebb28abaa4f8
-SHA1: ebb79a49be9039b200ad0e8cbacc2e14eab6872d
-SHA256: 09743a330f599a1e70477260257f1e486418950269c606693b2d4ac9c47791ce
-
 Package: com.ntonia.scrollshotassets
 Name: 滚动长截图套壳素材
 Version: 1.0.0+roothide
@@ -814,3 +783,4 @@ Size: 225642
 MD5sum: be18f5463cd8777a37bd14a59820cc3e
 SHA1: c02a42673fe0f39c0022b7894c317ffe1a3ae940
 SHA256: 7385d3255b31b8cb21d199bebd39cb809263ce5fc929d96b315a9e242adbbaaa
+
