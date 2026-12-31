@@ -286,46 +286,6 @@ SHA256: d29513ef1a24bd045117df491e5de5b051b45b14bd5a8037006f4419cac3013d
 
 Package: com.ntonia.fadetorch
 Name: 手电筒调试
-Description: 通知闪烁模式，缓亮缓灭模式与闪光灯模式二选一
-Icon: https://raw.githubusercontent.com/ytj291148207-design/FadeTorch-Jailbreak/main/icon.png
-Homepage: https://github.com/ytj291148207-design/FadeTorch-Jailbreak
-Maintainer: Ntonia
-Author: Ntonia
-Section: 工具
-Depends: mobilesubstrate, firmware (>= 15.0)
-Conflicts: com.minis.fadetorch
-Replaces: com.minis.fadetorch
-Architecture: iphoneos-arm64e
-Version: 1.4.0+roothide
-Installed-Size: 632
-Filename: debs/手电筒调试-1.4.0-roothide.deb
-Size: 235704
-MD5sum: 61f5dd474a1a673f40104d68d8ce07c0
-SHA1: 0e895897e9ea28756d549d4c156c207ebd5480a6
-SHA256: 88906c9bca1701e1d34ffd47aac142bbdc302070704c67beda152a792d15520f
-
-Package: com.ntonia.fadetorch
-Name: 手电筒调试
-Description: 通知闪烁模式，缓亮缓灭模式与闪光灯模式二选一
-Icon: https://raw.githubusercontent.com/ytj291148207-design/FadeTorch-Jailbreak/main/icon.png
-Homepage: https://github.com/ytj291148207-design/FadeTorch-Jailbreak
-Maintainer: Ntonia
-Author: Ntonia
-Section: 工具
-Depends: mobilesubstrate, firmware (>= 15.0)
-Conflicts: com.minis.fadetorch
-Replaces: com.minis.fadetorch
-Architecture: iphoneos-arm64
-Version: 1.4.0
-Installed-Size: 632
-Filename: debs/手电筒调试-1.4.0-rootless.deb
-Size: 181560
-MD5sum: 94bf1b9e64271ea69228126e93a42924
-SHA1: b8f39b24e901d9fb99d608ed060843e1d5aec5a0
-SHA256: 7897b500f1eb1f3d12a1f131bb7e3479a3ed5c3257739e8779eb8e5bf518bdeb
-
-Package: com.ntonia.fadetorch
-Name: 手电筒调试
 Description: 手电筒LED灯调试，多种模式自行测试
 Icon: https://raw.githubusercontent.com/ytj291148207-design/FadeTorch-Jailbreak/main/icon.png
 Homepage: https://github.com/ytj291148207-design/FadeTorch-Jailbreak
@@ -783,3 +743,4 @@ Size: 225642
 MD5sum: be18f5463cd8777a37bd14a59820cc3e
 SHA1: c02a42673fe0f39c0022b7894c317ffe1a3ae940
 SHA256: 7385d3255b31b8cb21d199bebd39cb809263ce5fc929d96b315a9e242adbbaaa
+
