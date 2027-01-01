@@ -586,36 +586,6 @@ MD5sum: 73586d0080f68b1b18a213da26b43cb1
 SHA1: 568a0cf2a1e524fc18357fea293b04d49f030a9b
 SHA256: b7daad9e9d409c7280427c27313d32a2ac5127f52a1793c16f8fc66fe93cc8d0
 
-Package: com.ntonia.scrollshotassets
-Name: 滚动长截图套壳素材
-Version: 1.0.0
-Architecture: iphoneos-arm64e
-Description: 滚动长截图真实设备套壳素材（204款），供截图工具选择使用。
-Maintainer: Ntonia
-Author: Ntonia
-Section: 工具
-Depends: firmware (>= 15.0)
-Filename: debs/滚动长截图素材包-1.0.0-roothide.deb
-Size: 30380306
-MD5sum: 7c6733c72bf6ecb51d941248f26cbf88
-SHA1: 55cb4e06d94b37f671be7518e54c723c752332ac
-SHA256: 9575a2ee93835e748c3c23a8a03647b1a262b8e3a4f221a8c5587cfe627cb5cb
-
-Package: com.ntonia.scrollshotassets
-Name: 滚动长截图套壳素材
-Version: 1.0.0
-Architecture: iphoneos-arm64
-Description: 滚动长截图真实设备套壳素材（204款），供截图工具选择使用。
-Maintainer: Ntonia
-Author: Ntonia
-Section: 工具
-Depends: firmware (>= 15.0)
-Filename: debs/滚动长截图素材包-1.0.0-rootless.deb
-Size: 30380560
-MD5sum: 14496f8b9de25d21cd79aab037c23b4e
-SHA1: 01b02101399c9644b948b0fc75da1138a02f1f60
-SHA256: a728340ca6805e3e87050ac3f90798f8e71a09ad2d037c3538d5d24774657e57
-
 Package: com.ntonia.batterycycletime
 Name: 电池周期
 Description: 此插件主要的作用是停止充电后记录亮屏与息屏的时间，便于查看续航与app耗电是否有正常；新增充电记录详情，调取MiniWatts的检测方法，取纳实用功能简化内容。
