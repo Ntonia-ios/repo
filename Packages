@@ -1,319 +1,3 @@
-Package: com.opa334.crane
-Section: 工具
-Installed-Size: 3268
-Maintainer: opa334
-Architecture: iphoneos-arm64
-Version: 1.3.18
-Depends: firmware (>= 11.0), mobilesubstrate, preferenceloader, com.opa334.altlist (>= 1.0.5), com.opa334.libsandy (>= 1.1.6), com.opa334.libundirect (>= 1.1.4) | firmware (<< 14.0)
-Conflicts: com.opa334.cranelite, com.opa334.crane13lite, com.opa334.crane13, com.rpgfarm.slices3, com.subdiox.slices2, com.expetelek.slices
-Description: Multiple containers for your applications!
-Name: Crane
-Author: opa334
-Filename: debs/Crane_1.3.18_iphoneos-arm64.deb
-Size: 606912
-MD5sum: d106cb438c8033e3dca6df8ff81ce9d5
-SHA1: 7dfbb098e08c34156ecd3374c44b912f80144c5d
-SHA256: bdc4362e4c1bbc6a9f013ee6277625f8b76716d5a7a9217692ec971d2e33f09a
-
-Package: com.ntonia.picsewcc
-Name: Picsew-cc模块
-Description: picsew长截图录屏cc模块，点击模块即可开始，第一次震动代表开始录制，第二次震动代表停止录制，等待Picsew软件弹窗即可（前提要有软件）。——————0.5秒后立即录制，为了避免录制到控制中心，帮你点击模块立即收回控制中心，可自行切换模块大小与素材
-Icon: https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/a7/79/05/a7790535-af8f-e78e-1c0f-c9836af852f2/AppIcon-0-0-1x_U007epad-0-1-0-85-220.jpeg/512x512bb.jpg
-Maintainer: Ntonia
-Author: Ntonia
-Section: CC模块
-Depends: mobilesubstrate, com.opa334.ccsupport, firmware (>= 15.0)
-Architecture: iphoneos-arm64e
-Version: 1.1.1+roothide
-Installed-Size: 392
-Filename: debs/PicsewCC-1.1.1-roothide.deb
-Size: 70276
-MD5sum: e06122164ea47b052199f7c7c417aa7b
-SHA1: ceaae0fd9e2d14c9d8454d40bb2c0567be537592
-SHA256: dd5bebaac0e43a17a9a4ff4c39551305f5d7d45fc8048c0b5fa48f71ba0c79e1
-
-Package: com.ntonia.picsewcc
-Name: Picsew-cc模块
-Description: picsew长截图录屏cc模块，点击模块即可开始，第一次震动代表开始录制，第二次震动代表停止录制，等待Picsew软件弹窗即可（前提要有软件）。——————0.5秒后立即录制，为了避免录制到控制中心，帮你点击模块立即收回控制中心，可自行切换模块大小与素材
- 。
-Icon: https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/a7/79/05/a7790535-af8f-e78e-1c0f-c9836af852f2/AppIcon-0-0-1x_U007epad-0-1-0-85-220.jpeg/512x512bb.jpg
-Maintainer: Ntonia
-Author: Ntonia
-Section: CC模块
-Depends: mobilesubstrate, com.opa334.ccsupport, firmware (>= 15.0)
-Architecture: iphoneos-arm64
-Version: 1.1.1
-Installed-Size: 392
-Filename: debs/PicsewCC-1.1.1-rootless.deb
-Size: 50980
-MD5sum: e214b315feb4896d47f2039f1203f1a5
-SHA1: fc1445e390dc95acbb006b8e3f71e38ddcb9adec
-SHA256: 7ffc55c05a78f2cbab645815d270419e203878b18bf6bac5812a329556602a12
-
-Package: com.ntonia.screenshottools
-Name: ScreenshotTools
-Description: 截图工具测试版
-Maintainer: Ntonia
-Author: Ntonia
-Section: 工具
-Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0), firmware (<< 17.4)
-Replaces: com.netskao.screenshottools
-Conflicts: com.netskao.screenshottools
-Icon: https://raw.githubusercontent.com/ytj291148207-design/ScreenshotTools/st-1.0/ScreenshotTools/icon.png
-Architecture: iphoneos-arm64e
-Version: 1.0.0
-Installed-Size: 8904
-Filename: debs/ScreenshotTools_1.0.0-RootHide.deb
-Size: 4905514
-MD5sum: 4ac5a3bf34b56d84cc52a57e3160b297
-SHA1: 75f718f203e5af953d9d90ccd34b9fa90ac2ee28
-SHA256: e83482ac011c69b5a09391581092cc05e6c5fcaf34830c366fe49d96ad3fb404
-
-Package: com.ntonia.screenshottools
-Name: ScreenshotTools
-Description: 截图工具测试版
-Maintainer: Ntonia
-Author: Ntonia
-Section: 工具
-Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0), firmware (<< 17.4)
-Replaces: com.netskao.screenshottools
-Conflicts: com.netskao.screenshottools
-Icon: https://raw.githubusercontent.com/ytj291148207-design/ScreenshotTools/st-1.0/ScreenshotTools/icon.png
-Architecture: iphoneos-arm64
-Version: 1.0.0
-Installed-Size: 8904
-Filename: debs/ScreenshotTools_1.0.0-Rootless.deb
-Size: 4905464
-MD5sum: 75fc8ff59084e6cd7eb1837913dd7472
-SHA1: 514511d0b0012ebd7ec8263f575da2a1ddc3a554
-SHA256: 8dce6dd1da2b5ea4bd7e332432a667a09ad6e28349852a91b11814d6c0e07560
-
-Package: com.ntonia.screenshottools
-Name: ScreenshotTools
-Description: 截图工具测试版
-Maintainer: Ntonia
-Author: Ntonia
-Section: 工具
-Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0), firmware (<< 17.4)
-Replaces: com.netskao.screenshottools
-Conflicts: com.netskao.screenshottools
-Icon: https://raw.githubusercontent.com/ytj291148207-design/ScreenshotTools/st-1.0/ScreenshotTools/icon.png
-SileoDepiction: https://raw.githubusercontent.com/ytj291148207-design/ScreenshotTools/st-1.0/ScreenshotTools/depiction.json
-Architecture: iphoneos-arm64e
-Version: 1.0.1
-Installed-Size: 8904
-Filename: debs/ScreenshotTools_1.0.1-RootHide.deb
-Size: 4912566
-MD5sum: 168ddb9d0a8ae9d376fa8b07dd5abf02
-SHA1: 254f6b1701e58429c495ec9cab2c9444bc318f67
-SHA256: 2792af298f982b468bbd4f4c0807ab8cdb2031aed854f7bc66648d3c8b652b74
-
-Package: com.ntonia.screenshottools
-Name: ScreenshotTools
-Description: 截图工具测试版
-Maintainer: Ntonia
-Author: Ntonia
-Section: 工具
-Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0), firmware (<< 17.4)
-Replaces: com.netskao.screenshottools
-Conflicts: com.netskao.screenshottools
-Icon: https://raw.githubusercontent.com/ytj291148207-design/ScreenshotTools/st-1.0/ScreenshotTools/icon.png
-SileoDepiction: https://raw.githubusercontent.com/ytj291148207-design/ScreenshotTools/st-1.0/ScreenshotTools/depiction.json
-Architecture: iphoneos-arm64
-Version: 1.0.1
-Installed-Size: 8904
-Filename: debs/ScreenshotTools_1.0.1-Rootless.deb
-Size: 4912474
-MD5sum: a09362849295c62464eb35aa5583cea3
-SHA1: 0e56f9058a034a69459f48b5cac9adac5bd89c30
-SHA256: f204dc8f9abdfd4a7574f46714bccd21ce3b9b98e109b7bad7becbd94012f276
-
-Package: com.ntonia.screenshottools
-Name: ScreenshotTools
-Description: 截图工具测试版
-Maintainer: Ntonia
-Author: Ntonia
-Section: 工具
-Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0), firmware (<< 17.4)
-Replaces: com.netskao.screenshottools
-Conflicts: com.netskao.screenshottools
-Icon: https://raw.githubusercontent.com/ytj291148207-design/ScreenshotTools/st-1.0/ScreenshotTools/icon.png
-SileoDepiction: https://raw.githubusercontent.com/ytj291148207-design/ScreenshotTools/st-1.0/ScreenshotTools/depiction.json
-Architecture: iphoneos-arm64e
-Version: 1.0.2
-Installed-Size: 8952
-Filename: debs/ScreenshotTools_1.0.2-RootHide.deb
-Size: 4927126
-MD5sum: 1806a6ee374a1bc8845be12b0fda9cad
-SHA1: 2156a18766b9c68fbfef1b76db5c9de02950f45a
-SHA256: 486392991dd63614f44ebcb7de3f5c639b02b6d77cd1753ce66375594ae21927
-
-Package: com.ntonia.screenshottools
-Name: ScreenshotTools
-Description: 截图工具测试版
-Maintainer: Ntonia
-Author: Ntonia
-Section: 工具
-Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0), firmware (<< 17.4)
-Replaces: com.netskao.screenshottools
-Conflicts: com.netskao.screenshottools
-Icon: https://raw.githubusercontent.com/ytj291148207-design/ScreenshotTools/st-1.0/ScreenshotTools/icon.png
-SileoDepiction: https://raw.githubusercontent.com/ytj291148207-design/ScreenshotTools/st-1.0/ScreenshotTools/depiction.json
-Architecture: iphoneos-arm64
-Version: 1.0.2
-Installed-Size: 8952
-Filename: debs/ScreenshotTools_1.0.2-Rootless.deb
-Size: 4927054
-MD5sum: 48dc158507af085d056e5d1de2f37d6f
-SHA1: 900f78731e6c29e35e8e16c515b4456f6948a407
-SHA256: 43e7a8f2f32283acf09b39be62d11776aeca83674825d596583152a55a5d756a
-
-Package: com.ntonia.screenshottools
-Name: ScreenshotTools
-Description: 截图工具测试版
-Maintainer: Ntonia
-Author: Ntonia
-Section: 工具
-Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0)
-Replaces: com.netskao.screenshottools
-Conflicts: com.netskao.screenshottools
-Icon: https://raw.githubusercontent.com/ytj291148207-design/ScreenshotTools/st-1.0/ScreenshotTools/icon.png
-SileoDepiction: https://raw.githubusercontent.com/ytj291148207-design/ScreenshotTools/st-1.0/ScreenshotTools/depiction.json
-Architecture: iphoneos-arm64e
-Version: 1.0.3
-Installed-Size: 9036
-Filename: debs/ScreenshotTools_1.0.3-RootHide.deb
-Size: 4971314
-MD5sum: 120ea728732b9d4712b4ee304ce32a69
-SHA1: 021f2f3bf28788bb1db95f4b97f863f342d126df
-SHA256: b6618bbad1b675484e82f9524992314746334dd0d4f7e4ae18c401fd193ddcf8
-
-Package: com.ntonia.screenshottools
-Name: ScreenshotTools
-Description: 截图工具测试版
-Maintainer: Ntonia
-Author: Ntonia
-Section: 工具
-Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0)
-Replaces: com.netskao.screenshottools
-Conflicts: com.netskao.screenshottools
-Icon: https://raw.githubusercontent.com/ytj291148207-design/ScreenshotTools/st-1.0/ScreenshotTools/icon.png
-SileoDepiction: https://raw.githubusercontent.com/ytj291148207-design/ScreenshotTools/st-1.0/ScreenshotTools/depiction.json
-Architecture: iphoneos-arm64
-Version: 1.0.3
-Installed-Size: 9036
-Filename: debs/ScreenshotTools_1.0.3-Rootless.deb
-Size: 4971242
-MD5sum: a76c40d0bceee75123eedae981eaadb8
-SHA1: 5c0f5e711746daa98b0e23f5c4a9e9cee2491b01
-SHA256: b02a0b765de0cd072e539689c1ecbb1134a42991b197c16d77e10cb186ea3a68
-
-Package: com.ntonia.screenshottools
-Name: ScreenshotTools
-Description: 截图工具测试版
-Maintainer: Ntonia
-Author: Ntonia
-Section: 工具
-Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0)
-Replaces: com.netskao.screenshottools
-Conflicts: com.netskao.screenshottools
-Icon: https://raw.githubusercontent.com/ytj291148207-design/ScreenshotTools/st-1.0/ScreenshotTools/icon.png
-SileoDepiction: https://raw.githubusercontent.com/ytj291148207-design/ScreenshotTools/st-1.0/ScreenshotTools/depiction.json
-Architecture: iphoneos-arm64e
-Version: 1.0.4
-Installed-Size: 7160
-Filename: debs/ScreenshotTools_1.0.4-RootHide.deb
-Size: 4458432
-MD5sum: cb8a704bbc48a31abc99f21327a0a2b2
-SHA1: fee0496cdd444dc84eeb79a636c0e824df11db38
-SHA256: d67790cd7671a92015a28f3405483f1c7fd50de300e6ad6db01d1b2f0ae30ddf
-
-Package: com.ntonia.screenshottools
-Name: ScreenshotTools
-Description: 截图工具测试版
-Maintainer: Ntonia
-Author: Ntonia
-Section: 工具
-Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0)
-Replaces: com.netskao.screenshottools
-Conflicts: com.netskao.screenshottools
-Icon: https://raw.githubusercontent.com/ytj291148207-design/ScreenshotTools/st-1.0/ScreenshotTools/icon.png
-SileoDepiction: https://raw.githubusercontent.com/ytj291148207-design/ScreenshotTools/st-1.0/ScreenshotTools/depiction.json
-Architecture: iphoneos-arm64
-Version: 1.0.4
-Installed-Size: 7160
-Filename: debs/ScreenshotTools_1.0.4-Rootless.deb
-Size: 4458388
-MD5sum: b92e2f173ddace8662400665ccc5d491
-SHA1: 4b3b528a28e78be9f1faf8d78255d594276646e1
-SHA256: 4c06e7fbdbcc1e30de6b5570d47e6c3adc56481e28459692c5e0f7f9f2b10f08
-
-Package: com.ntonia.stayshot-sucai
-Section: 美化插件
-Maintainer: Ntonia
-Architecture: iphoneos-arm64
-Version: 1.0.0
-Depends: mobilesubstrate, firmware (>= 15.0)
-Replaces: com.susudear.stayshot.markup,com.susudear.susuocr,com.susudear.stayshot.long-screenshot,com.susudear.stayshot,com.ntonia.stayshot-edit
-Description: 航·中文大字素材
-Name: StayShot-中文大字素材
-Author: Ntonia
-Filename: debs/StayShot-中文大字素材-arm64.deb
-Size: 63292
-MD5sum: 0bce02b3dd33b3fcf0061b28dd8d926e
-SHA1: 60fdd8f0eee67d2b30d878e5df243edb9fd54c60
-SHA256: a10dd71467b4e3456aba9c3e8b88b5182f4e058b88051b10884cd89e80b56e7c
-
-Package: com.ntonia.stayshot-sucai
-Section: 美化插件
-Maintainer: Ntonia
-Architecture: iphoneos-arm64e
-Version: 1.0.0
-Depends: mobilesubstrate, firmware (>= 15.0)
-Replaces: com.susudear.stayshot.markup,com.susudear.susuocr,com.susudear.stayshot.long-screenshot,com.susudear.stayshot,com.ntonia.stayshot-edit
-Description: 航·中文大字素材
-Name: StayShot-中文大字素材
-Author: Ntonia
-Filename: debs/StayShot-中文大字素材-arm64e.deb
-Size: 63220
-MD5sum: b0cf244dba4adac06e357c8a53269304
-SHA1: 7356221810ca17c7ce690b9c24b032c9bae7a210
-SHA256: 2ea25115620cfe8ece5ea086ec7ebb0eba3f14d8fc4e62b67e06d30613bbbe6b
-
-Package: com.brkr1.tweaks.betterccvpn
-Name: VPN切换
-Depends: mobilesubstrate, com.opa334.ccsupport, firmware (>= 15.0)
-Description: 控制中心 VPN 开关：轻点连接/断开，长按切换配置。设置→控制中心→VPN切换提供「图标主体」统一调整矢量地球与 PNG 的大小和开关颜色，另有彗星、涟漪与 Filza 素材入口。
-Maintainer: Ntonia
-Author: Ntonia
-Section: CC模块
-Icon: https://raw.githubusercontent.com/ytj291148207-design/VPNControlCenter/vpn-3.0-sileo-icon/VPNControlCenter/Resources/IconSquare.png
-Architecture: iphoneos-arm64e
-Version: 3.8
-Installed-Size: 696
-Filename: debs/VPN切换_3.8_RootHide.deb
-Size: 292444
-MD5sum: cac2fcbe7548296c9af76d53ba1c9e37
-SHA1: 4d91556f67b0ecdc95a88d0ac35252aced754176
-SHA256: db4bcf8c09375e03f7ed5c24ba092ed3c2ad559311b3dddd1e0740e11c524bec
-
-Package: com.brkr1.tweaks.betterccvpn
-Name: VPN切换
-Depends: mobilesubstrate, com.opa334.ccsupport, firmware (>= 15.0)
-Description: 控制中心 VPN 开关：轻点连接/断开，长按切换配置。设置→控制中心→VPN切换提供「图标主体」统一调整矢量地球与 PNG 的大小和开关颜色，另有彗星、涟漪与 Filza 素材入口。
-Maintainer: Ntonia
-Author: Ntonia
-Section: CC模块
-Icon: https://raw.githubusercontent.com/ytj291148207-design/VPNControlCenter/vpn-3.0-sileo-icon/VPNControlCenter/Resources/IconSquare.png
-Architecture: iphoneos-arm64
-Version: 3.8
-Installed-Size: 696
-Filename: debs/VPN切换_3.8_rootless.deb
-Size: 213998
-MD5sum: 776d65cbf1890095e79324d26dff6052
-SHA1: adcc9c46449266f0cb756e3dfdb857290d6b94a1
-SHA256: 1ed40846fa71dff2dbeb066c7b209b934779f88144f3fa4d934710dfe101ab6a
-
 Package: com.binglan.dynamicfx
 Name: DynamicFX
 Section: 工具
@@ -412,6 +96,633 @@ MD5sum: 2307cde22f9682e9b1a900cdf434bb05
 SHA1: 3f30cc60156325e77df4150f2f9393685239c842
 SHA256: 36c2b8d78331cea771ed078d9c71b4cce06b26f42c5809542076a44030672385
 
+Package: com.brkr1.tweaks.betterccvpn
+Name: VPN切换
+Depends: mobilesubstrate, com.opa334.ccsupport, firmware (>= 15.0)
+Description: 控制中心 VPN 开关：轻点连接/断开，长按切换配置。设置→控制中心→VPN切换提供「图标主体」统一调整矢量地球与 PNG 的大小和开关颜色，另有彗星、涟漪与 Filza 素材入口。
+Maintainer: Ntonia
+Author: Ntonia
+Section: CC模块
+Icon: https://raw.githubusercontent.com/ytj291148207-design/VPNControlCenter/vpn-3.0-sileo-icon/VPNControlCenter/Resources/IconSquare.png
+Architecture: iphoneos-arm64
+Version: 3.8
+Installed-Size: 696
+Filename: debs/VPN切换_3.8_rootless.deb
+Size: 213998
+MD5sum: 776d65cbf1890095e79324d26dff6052
+SHA1: adcc9c46449266f0cb756e3dfdb857290d6b94a1
+SHA256: 1ed40846fa71dff2dbeb066c7b209b934779f88144f3fa4d934710dfe101ab6a
+
+Package: com.brkr1.tweaks.betterccvpn
+Name: VPN切换
+Depends: mobilesubstrate, com.opa334.ccsupport, firmware (>= 15.0)
+Description: 控制中心 VPN 开关：轻点连接/断开，长按切换配置。设置→控制中心→VPN切换提供「图标主体」统一调整矢量地球与 PNG 的大小和开关颜色，另有彗星、涟漪与 Filza 素材入口。
+Maintainer: Ntonia
+Author: Ntonia
+Section: CC模块
+Icon: https://raw.githubusercontent.com/ytj291148207-design/VPNControlCenter/vpn-3.0-sileo-icon/VPNControlCenter/Resources/IconSquare.png
+Architecture: iphoneos-arm64e
+Version: 3.8
+Installed-Size: 696
+Filename: debs/VPN切换_3.8_RootHide.deb
+Size: 292444
+MD5sum: cac2fcbe7548296c9af76d53ba1c9e37
+SHA1: 4d91556f67b0ecdc95a88d0ac35252aced754176
+SHA256: db4bcf8c09375e03f7ed5c24ba092ed3c2ad559311b3dddd1e0740e11c524bec
+
+Package: com.ntonia.airdropdeb2sileo
+Name: 隔空投送兼容Sileo
+Version: 1.0.0
+Architecture: iphoneos-arm64
+Description: 隔空投送deb文件可选择sileo打开
+Maintainer: Ntonia
+Author: Ntonia
+Section: 工具
+Depends: mobilesubstrate, firmware (>= 15.0), firmware (<< 17.4)
+Icon: https://raw.githubusercontent.com/ytj291148207-design/AirDropDeb2Sileo-Jailbreak/main/icon.png
+Filename: debs/隔空投送兼容Sileo-1.0.0-rootless.deb
+Size: 256328
+MD5sum: bb0363ece3b640b2cb095f12d4b8dd21
+SHA1: af99c066cbf74f683283666b339cd184c3f77d99
+SHA256: f0f0619362fee2409df8ccb6d046f6885a31eb113819c9ee38f8f00979f3d08a
+
+Package: com.ntonia.airdropdeb2sileo
+Name: 隔空投送兼容Sileo
+Version: 1.0.0
+Architecture: iphoneos-arm64e
+Description: 隔空投送deb文件可选择sileo打开
+Maintainer: Ntonia
+Author: Ntonia
+Section: 工具
+Depends: mobilesubstrate, firmware (>= 15.0), firmware (<< 17.4)
+Icon: https://raw.githubusercontent.com/ytj291148207-design/AirDropDeb2Sileo-Jailbreak/main/icon.png
+Filename: debs/隔空投送兼容Sileo-1.0.0-roothide.deb
+Size: 256290
+MD5sum: 97297ea1f0459a893dbb3c054bd330b9
+SHA1: 9039e103103a19bb1e79bafc83052c1b5328cdc7
+SHA256: 8fcf6f38e9ff4ca258300179355a5d34d66dc320e5783f9a3bfed76a197c207d
+
+Package: com.ntonia.batterycycletime
+Name: 电池周期
+Description: 此插件主要的作用是停止充电后记录亮屏与息屏的时间，便于查看续航与app耗电是否有正常；新增充电记录详情，调取MiniWatts的检测方法，取纳实用功能简化内容。
+ .
+ 新增控制中心cc模块，点击与长按即可展示卡片显示亮屏/熄屏/合计详情；素材太阳转圈圈可在设置-控制中心-电池周期模块点击进入调节转速。
+ .
+ 素材不喜欢可自行filza跳转到插件路径更换自己的素材。
+Maintainer: Ntonia
+Author: Ntonia
+Section: 工具
+Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0), com.opa334.ccsupport
+Icon: https://cdn.jsdelivr.net/gh/ytj291148207-design/Ntonia-GameCard@e4a9c27fbfbbacf6dfa24833b64a1b9e043741c7/BatteryCycleTime/icon/icon-sileo.png
+Architecture: iphoneos-arm64
+Version: 5.02
+Installed-Size: 1460
+Filename: debs/电池周期_5.02_rootless.deb
+Size: 303454
+MD5sum: 525389518d983ed3a5ae34e2233fad9d
+SHA1: 479b1f784dd149f3c06d2715b6048e3c08b5a7ce
+SHA256: 302277cc904a074ad16ddc4578f2ceafebb472c521e3429f59b5362429cf7a86
+
+Package: com.ntonia.batterycycletime
+Name: 电池周期
+Description: 此插件主要的作用是停止充电后记录亮屏与息屏的时间，便于查看续航与app耗电是否有正常；新增充电记录详情，调取MiniWatts的检测方法，取纳实用功能简化内容。
+ .
+ 新增控制中心cc模块，点击与长按即可展示卡片显示亮屏/熄屏/合计详情；素材太阳转圈圈可在设置-控制中心-电池周期模块点击进入调节转速。
+ .
+ 素材不喜欢可自行filza跳转到插件路径更换自己的素材。
+Maintainer: Ntonia
+Author: Ntonia
+Section: 工具
+Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0), com.opa334.ccsupport
+Icon: https://cdn.jsdelivr.net/gh/ytj291148207-design/Ntonia-GameCard@e4a9c27fbfbbacf6dfa24833b64a1b9e043741c7/BatteryCycleTime/icon/icon-sileo.png
+Architecture: iphoneos-arm64e
+Version: 5.02+roothide
+Installed-Size: 1460
+Filename: debs/电池周期_5.02_roothide.deb
+Size: 303498
+MD5sum: f70f16d77b916eafff28eea481945d6b
+SHA1: 683f5090a5d30fed14192702b7bb2971bc4687b8
+SHA256: d495ea2e26b5f183ceb38266d4f3723d3e1b074dfe92072d7a54c36f327139f4
+
+Package: com.ntonia.cclighttime
+Name: 自动锁定cc模块
+Description: 自定义多少时间锁屏控制中心模块（适配 iOS 16–17.3.1，无根/隐根双版本）
+Icon: https://raw.githubusercontent.com/ytj291148207-design/Ntonia-GameCard/cclighttime-rootHide-fix/CCLightTime/art/package-icon-sileo.png
+Maintainer: Ntonia
+Author: Ntonia
+Section: CC模块
+Depends: com.opa334.ccsupport, firmware (>= 15.0)
+Architecture: iphoneos-arm64
+Version: 0.1.31
+Installed-Size: 472
+Filename: debs/自动锁定_0.1.31_rootless.deb
+Size: 61110
+MD5sum: 5e784920ad9f2ab8cf1a8be85dc1746c
+SHA1: 80b8f326d73e37fdbbe8f76c51fc1f0e8bff56bd
+SHA256: 62e70480203f7e782d0da2c9088a265373055f850e1f3a52d260490da53cd10a
+
+Package: com.ntonia.cclighttime
+Name: 自动锁定cc模块
+Description: 自定义多少时间锁屏控制中心模块（适配 iOS 16–17.3.1，无根/隐根双版本）
+Icon: https://raw.githubusercontent.com/ytj291148207-design/Ntonia-GameCard/cclighttime-rootHide-fix/CCLightTime/art/package-icon-sileo.png
+Maintainer: Ntonia
+Author: Ntonia
+Section: CC模块
+Depends: com.opa334.ccsupport, firmware (>= 15.0)
+Architecture: iphoneos-arm64e
+Version: 0.1.31
+Installed-Size: 472
+Filename: debs/自动锁定_0.1.31_roothide.deb
+Size: 84320
+MD5sum: 2bbb26046641c7a8c1d8f4cdc64c0e4f
+SHA1: f9b4fbc89a481ef99f2b0f8460ba23054ca696c8
+SHA256: 9b859dd10ebb3db9259d38260b9640ec1447a60bd26b10a6dcd47c923c3571df
+
+Package: com.ntonia.fadetorch
+Name: 手电筒调试
+Description: 手电筒LED灯调试，多种模式自行测试
+Icon: https://raw.githubusercontent.com/ytj291148207-design/FadeTorch-Jailbreak/main/icon.png
+Homepage: https://github.com/ytj291148207-design/FadeTorch-Jailbreak
+Maintainer: Ntonia
+Author: Ntonia
+Section: 工具
+Depends: mobilesubstrate, firmware (>= 15.0)
+Conflicts: com.minis.fadetorch
+Replaces: com.minis.fadetorch
+Architecture: iphoneos-arm64
+Version: 1.7.1
+Installed-Size: 652
+Filename: debs/手电筒调试-1.7.1-rootless.deb
+Size: 187056
+MD5sum: 54247f2242fd2bca29a15c2b184a5ac3
+SHA1: 3d6a74a2075776dd8e0b338217f0e3369c6f2b11
+SHA256: 1b8f61eafcd52e4a769ac868a3f80dcf3c42e79c9617c43251a51d8091b62ed0
+
+Package: com.ntonia.fadetorch
+Name: 手电筒调试
+Description: 手电筒LED灯调试，多种模式自行测试
+Icon: https://raw.githubusercontent.com/ytj291148207-design/FadeTorch-Jailbreak/main/icon.png
+Homepage: https://github.com/ytj291148207-design/FadeTorch-Jailbreak
+Maintainer: Ntonia
+Author: Ntonia
+Section: 工具
+Depends: mobilesubstrate, firmware (>= 15.0)
+Conflicts: com.minis.fadetorch
+Replaces: com.minis.fadetorch
+Architecture: iphoneos-arm64e
+Version: 1.7.1+roothide
+Installed-Size: 652
+Filename: debs/手电筒调试-1.7.1-roothide.deb
+Size: 247444
+MD5sum: 4635a6bbc820be4175fbbd30b56465de
+SHA1: 9fb4211491ef56b243a8e12c2007a6dee2b4ac0d
+SHA256: 4fcd1f4433f3202d3b586a42b308c366e5859c2349f414e92765b56b6c34def6
+
+Package: com.ntonia.lockscreenheader
+Name: 锁屏信息隐藏
+Description: 一键隐藏锁屏时间上方的日期/天气内联信息，保留大号时间。适配 iOS 15.0–17.3.1。
+Maintainer: Ntonia
+Author: Ntonia
+Section: 工具
+Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0), firmware (<< 17.4)
+Architecture: iphoneos-arm64
+Version: 0.1.4
+Installed-Size: 344
+Filename: debs/锁屏信息隐藏_0.1.4_Rootless.deb
+Size: 12468
+MD5sum: c738aabb0ec8615240c6d2bf55698f13
+SHA1: ad6f0c9445c588233f4179bbf639493ffea78e4c
+SHA256: 48d8c67129101b6f70fbf78da791ec661f935423216e87fcd6d12c680fcd614f
+
+Package: com.ntonia.lockscreenheader
+Name: 锁屏信息隐藏
+Description: 一键隐藏锁屏时间上方的日期/天气内联信息，保留大号时间。适配 iOS 15.0–17.3.1。
+Maintainer: Ntonia
+Author: Ntonia
+Section: 工具
+Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0), firmware (<< 17.4)
+Architecture: iphoneos-arm64e
+Version: 0.1.4+roothide
+Installed-Size: 344
+Filename: debs/锁屏信息隐藏_0.1.4_RootHide.deb
+Size: 12446
+MD5sum: 58007f8c37ca4c7625cb136ca1a1345a
+SHA1: ee613d789b6b66e8341b15fd712440d5dfefd885
+SHA256: 879337e7bb34cc7ee43a47295bd1e91d2a081649846fb0b9831767123e67a132
+
+Package: com.ntonia.perfectgrabber
+Name: 游戏便捷卡片
+Description: 游戏界面下拉通知栏感受震动呼出卡片，再次下拉展开播放控制
+Maintainer: Ntonia
+Author: Ntonia
+Section: 工具
+Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0)
+Architecture: iphoneos-arm64
+Version: 3.0
+Installed-Size: 1032
+Icon: https://raw.githubusercontent.com/ytj291148207-design/Ntonia-GameCard/main/icon/NtoniaGameCard.png
+Filename: debs/游戏便捷卡片_3.0_rootless.deb
+Size: 228298
+MD5sum: 9fe0b57fb69dabe54c40b87b1e348f63
+SHA1: b6c9446467d7235ee71085d4ba20f4b296d444a0
+SHA256: 20aa323d3c04c38c3d36e0ee6d8b104dee05a74ea465f0d3d9928bd02ad7c1e5
+
+Package: com.ntonia.perfectgrabber
+Name: 游戏便捷卡片
+Description: 游戏界面下拉通知栏感受震动呼出卡片，再次下拉展开播放控制
+Maintainer: Ntonia
+Author: Ntonia
+Section: 工具
+Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0)
+Architecture: iphoneos-arm64e
+Version: 3.0+roothide
+Installed-Size: 1032
+Icon: https://raw.githubusercontent.com/ytj291148207-design/Ntonia-GameCard/main/icon/NtoniaGameCard.png
+Filename: debs/游戏便捷卡片_3.0_roothide.deb
+Size: 364986
+MD5sum: 5765795d93260e8ee5f56eca16dd1063
+SHA1: b941705d7e5e3555d789f3fe252b0c40063f5e5b
+SHA256: 144316d09a94ad2c775b551cea416eb2d791c30f28a7de0f4f6d8a86962b31a6
+
+Package: com.ntonia.picsewcc
+Name: Picsew-cc模块
+Description: picsew长截图录屏cc模块，点击模块即可开始，第一次震动代表开始录制，第二次震动代表停止录制，等待Picsew软件弹窗即可（前提要有软件）。——————0.5秒后立即录制，为了避免录制到控制中心，帮你点击模块立即收回控制中心，可自行切换模块大小与素材
+ 。
+Icon: https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/a7/79/05/a7790535-af8f-e78e-1c0f-c9836af852f2/AppIcon-0-0-1x_U007epad-0-1-0-85-220.jpeg/512x512bb.jpg
+Maintainer: Ntonia
+Author: Ntonia
+Section: CC模块
+Depends: mobilesubstrate, com.opa334.ccsupport, firmware (>= 15.0)
+Architecture: iphoneos-arm64
+Version: 1.1.1
+Installed-Size: 392
+Filename: debs/PicsewCC-1.1.1-rootless.deb
+Size: 50980
+MD5sum: e214b315feb4896d47f2039f1203f1a5
+SHA1: fc1445e390dc95acbb006b8e3f71e38ddcb9adec
+SHA256: 7ffc55c05a78f2cbab645815d270419e203878b18bf6bac5812a329556602a12
+
+Package: com.ntonia.picsewcc
+Name: Picsew-cc模块
+Description: picsew长截图录屏cc模块，点击模块即可开始，第一次震动代表开始录制，第二次震动代表停止录制，等待Picsew软件弹窗即可（前提要有软件）。——————0.5秒后立即录制，为了避免录制到控制中心，帮你点击模块立即收回控制中心，可自行切换模块大小与素材
+Icon: https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/a7/79/05/a7790535-af8f-e78e-1c0f-c9836af852f2/AppIcon-0-0-1x_U007epad-0-1-0-85-220.jpeg/512x512bb.jpg
+Maintainer: Ntonia
+Author: Ntonia
+Section: CC模块
+Depends: mobilesubstrate, com.opa334.ccsupport, firmware (>= 15.0)
+Architecture: iphoneos-arm64e
+Version: 1.1.1+roothide
+Installed-Size: 392
+Filename: debs/PicsewCC-1.1.1-roothide.deb
+Size: 70276
+MD5sum: e06122164ea47b052199f7c7c417aa7b
+SHA1: ceaae0fd9e2d14c9d8454d40bb2c0567be537592
+SHA256: dd5bebaac0e43a17a9a4ff4c39551305f5d7d45fc8048c0b5fa48f71ba0c79e1
+
+Package: com.ntonia.repo.info
+Name: A-空包说明
+Version: 1.0.0
+Architecture: all
+Maintainer: Ntonia
+Section: Utilities
+Description: qq：291148207
+Author: Ntonia
+SileoDepiction: https://ntonia-ios.github.io/repo/depictions/com.ntonia.repo.info.json
+Icon: https://ntonia-ios.github.io/repo/icon/A-kbsm.png
+Filename: debs/空包说明.deb
+Size: 712
+MD5sum: c84c7a357aa2f52a70c2828f3b1f18f4
+SHA1: 9f01397a8439d5af774d1ae36fa839166b865917
+SHA256: 7c7ee26b4d4f640994ee71c16f90d7c469a5de7838bca728ee9ed39f0e74ae9a
+
+Package: com.ntonia.screenshottools
+Name: ScreenshotTools
+Description: 截图工具测试版
+Maintainer: Ntonia
+Author: Ntonia
+Section: 工具
+Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0), firmware (<< 17.4)
+Replaces: com.netskao.screenshottools
+Conflicts: com.netskao.screenshottools
+Icon: https://raw.githubusercontent.com/ytj291148207-design/ScreenshotTools/st-1.0/ScreenshotTools/icon.png
+Architecture: iphoneos-arm64
+Version: 1.0.0
+Installed-Size: 8904
+Filename: debs/ScreenshotTools_1.0.0-Rootless.deb
+Size: 4905464
+MD5sum: 75fc8ff59084e6cd7eb1837913dd7472
+SHA1: 514511d0b0012ebd7ec8263f575da2a1ddc3a554
+SHA256: 8dce6dd1da2b5ea4bd7e332432a667a09ad6e28349852a91b11814d6c0e07560
+
+Package: com.ntonia.screenshottools
+Name: ScreenshotTools
+Description: 截图工具测试版
+Maintainer: Ntonia
+Author: Ntonia
+Section: 工具
+Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0), firmware (<< 17.4)
+Replaces: com.netskao.screenshottools
+Conflicts: com.netskao.screenshottools
+Icon: https://raw.githubusercontent.com/ytj291148207-design/ScreenshotTools/st-1.0/ScreenshotTools/icon.png
+Architecture: iphoneos-arm64e
+Version: 1.0.0
+Installed-Size: 8904
+Filename: debs/ScreenshotTools_1.0.0-RootHide.deb
+Size: 4905514
+MD5sum: 4ac5a3bf34b56d84cc52a57e3160b297
+SHA1: 75f718f203e5af953d9d90ccd34b9fa90ac2ee28
+SHA256: e83482ac011c69b5a09391581092cc05e6c5fcaf34830c366fe49d96ad3fb404
+
+Package: com.ntonia.screenshottools
+Name: ScreenshotTools
+Description: 截图工具测试版
+Maintainer: Ntonia
+Author: Ntonia
+Section: 工具
+Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0), firmware (<< 17.4)
+Replaces: com.netskao.screenshottools
+Conflicts: com.netskao.screenshottools
+Icon: https://raw.githubusercontent.com/ytj291148207-design/ScreenshotTools/st-1.0/ScreenshotTools/icon.png
+SileoDepiction: https://raw.githubusercontent.com/ytj291148207-design/ScreenshotTools/st-1.0/ScreenshotTools/depiction.json
+Architecture: iphoneos-arm64
+Version: 1.0.1
+Installed-Size: 8904
+Filename: debs/ScreenshotTools_1.0.1-Rootless.deb
+Size: 4912474
+MD5sum: a09362849295c62464eb35aa5583cea3
+SHA1: 0e56f9058a034a69459f48b5cac9adac5bd89c30
+SHA256: f204dc8f9abdfd4a7574f46714bccd21ce3b9b98e109b7bad7becbd94012f276
+
+Package: com.ntonia.screenshottools
+Name: ScreenshotTools
+Description: 截图工具测试版
+Maintainer: Ntonia
+Author: Ntonia
+Section: 工具
+Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0), firmware (<< 17.4)
+Replaces: com.netskao.screenshottools
+Conflicts: com.netskao.screenshottools
+Icon: https://raw.githubusercontent.com/ytj291148207-design/ScreenshotTools/st-1.0/ScreenshotTools/icon.png
+SileoDepiction: https://raw.githubusercontent.com/ytj291148207-design/ScreenshotTools/st-1.0/ScreenshotTools/depiction.json
+Architecture: iphoneos-arm64e
+Version: 1.0.1
+Installed-Size: 8904
+Filename: debs/ScreenshotTools_1.0.1-RootHide.deb
+Size: 4912566
+MD5sum: 168ddb9d0a8ae9d376fa8b07dd5abf02
+SHA1: 254f6b1701e58429c495ec9cab2c9444bc318f67
+SHA256: 2792af298f982b468bbd4f4c0807ab8cdb2031aed854f7bc66648d3c8b652b74
+
+Package: com.ntonia.screenshottools
+Name: ScreenshotTools
+Description: 截图工具测试版
+Maintainer: Ntonia
+Author: Ntonia
+Section: 工具
+Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0), firmware (<< 17.4)
+Replaces: com.netskao.screenshottools
+Conflicts: com.netskao.screenshottools
+Icon: https://raw.githubusercontent.com/ytj291148207-design/ScreenshotTools/st-1.0/ScreenshotTools/icon.png
+SileoDepiction: https://raw.githubusercontent.com/ytj291148207-design/ScreenshotTools/st-1.0/ScreenshotTools/depiction.json
+Architecture: iphoneos-arm64
+Version: 1.0.2
+Installed-Size: 8952
+Filename: debs/ScreenshotTools_1.0.2-Rootless.deb
+Size: 4927054
+MD5sum: 48dc158507af085d056e5d1de2f37d6f
+SHA1: 900f78731e6c29e35e8e16c515b4456f6948a407
+SHA256: 43e7a8f2f32283acf09b39be62d11776aeca83674825d596583152a55a5d756a
+
+Package: com.ntonia.screenshottools
+Name: ScreenshotTools
+Description: 截图工具测试版
+Maintainer: Ntonia
+Author: Ntonia
+Section: 工具
+Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0), firmware (<< 17.4)
+Replaces: com.netskao.screenshottools
+Conflicts: com.netskao.screenshottools
+Icon: https://raw.githubusercontent.com/ytj291148207-design/ScreenshotTools/st-1.0/ScreenshotTools/icon.png
+SileoDepiction: https://raw.githubusercontent.com/ytj291148207-design/ScreenshotTools/st-1.0/ScreenshotTools/depiction.json
+Architecture: iphoneos-arm64e
+Version: 1.0.2
+Installed-Size: 8952
+Filename: debs/ScreenshotTools_1.0.2-RootHide.deb
+Size: 4927126
+MD5sum: 1806a6ee374a1bc8845be12b0fda9cad
+SHA1: 2156a18766b9c68fbfef1b76db5c9de02950f45a
+SHA256: 486392991dd63614f44ebcb7de3f5c639b02b6d77cd1753ce66375594ae21927
+
+Package: com.ntonia.screenshottools
+Name: ScreenshotTools
+Description: 截图工具测试版
+Maintainer: Ntonia
+Author: Ntonia
+Section: 工具
+Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0)
+Replaces: com.netskao.screenshottools
+Conflicts: com.netskao.screenshottools
+Icon: https://raw.githubusercontent.com/ytj291148207-design/ScreenshotTools/st-1.0/ScreenshotTools/icon.png
+SileoDepiction: https://raw.githubusercontent.com/ytj291148207-design/ScreenshotTools/st-1.0/ScreenshotTools/depiction.json
+Architecture: iphoneos-arm64
+Version: 1.0.3
+Installed-Size: 9036
+Filename: debs/ScreenshotTools_1.0.3-Rootless.deb
+Size: 4971242
+MD5sum: a76c40d0bceee75123eedae981eaadb8
+SHA1: 5c0f5e711746daa98b0e23f5c4a9e9cee2491b01
+SHA256: b02a0b765de0cd072e539689c1ecbb1134a42991b197c16d77e10cb186ea3a68
+
+Package: com.ntonia.screenshottools
+Name: ScreenshotTools
+Description: 截图工具测试版
+Maintainer: Ntonia
+Author: Ntonia
+Section: 工具
+Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0)
+Replaces: com.netskao.screenshottools
+Conflicts: com.netskao.screenshottools
+Icon: https://raw.githubusercontent.com/ytj291148207-design/ScreenshotTools/st-1.0/ScreenshotTools/icon.png
+SileoDepiction: https://raw.githubusercontent.com/ytj291148207-design/ScreenshotTools/st-1.0/ScreenshotTools/depiction.json
+Architecture: iphoneos-arm64e
+Version: 1.0.3
+Installed-Size: 9036
+Filename: debs/ScreenshotTools_1.0.3-RootHide.deb
+Size: 4971314
+MD5sum: 120ea728732b9d4712b4ee304ce32a69
+SHA1: 021f2f3bf28788bb1db95f4b97f863f342d126df
+SHA256: b6618bbad1b675484e82f9524992314746334dd0d4f7e4ae18c401fd193ddcf8
+
+Package: com.ntonia.screenshottools
+Name: ScreenshotTools
+Description: 截图工具测试版
+Maintainer: Ntonia
+Author: Ntonia
+Section: 工具
+Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0)
+Replaces: com.netskao.screenshottools
+Conflicts: com.netskao.screenshottools
+Icon: https://raw.githubusercontent.com/ytj291148207-design/ScreenshotTools/st-1.0/ScreenshotTools/icon.png
+SileoDepiction: https://raw.githubusercontent.com/ytj291148207-design/ScreenshotTools/st-1.0/ScreenshotTools/depiction.json
+Architecture: iphoneos-arm64
+Version: 1.0.4
+Installed-Size: 7160
+Filename: debs/ScreenshotTools_1.0.4-Rootless.deb
+Size: 4458388
+MD5sum: b92e2f173ddace8662400665ccc5d491
+SHA1: 4b3b528a28e78be9f1faf8d78255d594276646e1
+SHA256: 4c06e7fbdbcc1e30de6b5570d47e6c3adc56481e28459692c5e0f7f9f2b10f08
+
+Package: com.ntonia.screenshottools
+Name: ScreenshotTools
+Description: 截图工具测试版
+Maintainer: Ntonia
+Author: Ntonia
+Section: 工具
+Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0)
+Replaces: com.netskao.screenshottools
+Conflicts: com.netskao.screenshottools
+Icon: https://raw.githubusercontent.com/ytj291148207-design/ScreenshotTools/st-1.0/ScreenshotTools/icon.png
+SileoDepiction: https://raw.githubusercontent.com/ytj291148207-design/ScreenshotTools/st-1.0/ScreenshotTools/depiction.json
+Architecture: iphoneos-arm64e
+Version: 1.0.4
+Installed-Size: 7160
+Filename: debs/ScreenshotTools_1.0.4-RootHide.deb
+Size: 4458432
+MD5sum: cb8a704bbc48a31abc99f21327a0a2b2
+SHA1: fee0496cdd444dc84eeb79a636c0e824df11db38
+SHA256: d67790cd7671a92015a28f3405483f1c7fd50de300e6ad6db01d1b2f0ae30ddf
+
+Package: com.ntonia.scrollshotassets
+Name: 套壳素材包
+Version: 1.0.0
+Architecture: iphoneos-arm64
+Description: 滚动长截图真实设备套壳素材（204款），供截图工具选择使用。
+Icon: https://raw.githubusercontent.com/ytj291148207-design/changjietu-CC/main/icons/ScrollshotAssets.png
+Maintainer: Ntonia
+Author: Ntonia
+Section: 工具
+Depends: firmware (>= 15.0)
+Filename: debs/套壳素材包-1.0.0-rootless.deb
+Size: 30705976
+MD5sum: 04a5b8e34e82a06ed392d1726c0617cc
+SHA1: 3470e4bbd4f662d844cb27440601e231f8270b97
+SHA256: d229e2da29a061d83ebe274dcb32e5969044a957c8c2f6697cb61f98dfdadad3
+
+Package: com.ntonia.scrollshotassets
+Name: 套壳素材包
+Version: 1.0.0
+Architecture: iphoneos-arm64e
+Description: 滚动长截图真实设备套壳素材（204款），供截图工具选择使用。
+Icon: https://raw.githubusercontent.com/ytj291148207-design/changjietu-CC/main/icons/ScrollshotAssets.png
+Maintainer: Ntonia
+Author: Ntonia
+Section: 工具
+Depends: firmware (>= 15.0)
+Filename: debs/套壳素材包-1.0.0-roothide.deb
+Size: 30705980
+MD5sum: 1c6fb25431e8550b4c3e5806df99f526
+SHA1: d52a13fa12c3a38388e01652b43626506dd75269
+SHA256: 418f57ff3afaab632f4124f4de47298f34e3e87a27c01424ef1a66178136961a
+
+Package: com.ntonia.scrollshotcc
+Name: 滚动长截图
+Description: 启动方式：URL链接、控制中心模块、实体按键，点击预览进入编辑界面，支持自定义调节长截图区域。
+Icon: https://raw.githubusercontent.com/ytj291148207-design/changjietu-CC/main/icons/ScrollshotCC-F.png
+Maintainer: Ntonia
+Author: Ntonia
+Section: 工具
+Depends: mobilesubstrate, com.opa334.ccsupport, firmware (>= 15.0)
+Architecture: iphoneos-arm64
+Version: 2.1
+Installed-Size: 2892
+Filename: debs/滚动长截图-2.1-rootless.deb
+Size: 775858
+MD5sum: 34e95a4aa34c88dba28ed34038c40534
+SHA1: 8efecaf968e1ec9fdb74e396a6b7c4c3a5120d7d
+SHA256: b8cd84f9e6809b89fb6b11a10a483a2220ca267de7eb6d26a9b2a9d3753540b9
+
+Package: com.ntonia.scrollshotcc
+Name: 滚动长截图
+Description: 启动方式：URL链接、控制中心模块、实体按键，点击预览进入编辑界面，支持自定义调节长截图区域。
+Icon: https://raw.githubusercontent.com/ytj291148207-design/changjietu-CC/main/icons/ScrollshotCC-F.png
+Maintainer: Ntonia
+Author: Ntonia
+Section: 工具
+Depends: mobilesubstrate, com.opa334.ccsupport, firmware (>= 15.0)
+Architecture: iphoneos-arm64e
+Version: 2.1
+Installed-Size: 2892
+Filename: debs/滚动长截图-2.1-roothide.deb
+Size: 1385050
+MD5sum: 20068c657fa18c7fe9235f6c3c337c7c
+SHA1: 58935967d4e84a9388f73971c7e8348e506c62a0
+SHA256: 6852289ea2bd25417088ca9f71405a6195d02712b7558c0b9318241655d92d06
+
+Package: com.ntonia.scrollshotcc
+Name: 滚动长截图
+Description: 启动方式：URL链接、控制中心模块、实体按键，点击预览进入编辑界面，支持自定义调节长截图区域。
+Icon: https://raw.githubusercontent.com/ytj291148207-design/changjietu-CC/main/icons/ScrollshotCC-F.png
+Maintainer: Ntonia
+Author: Ntonia
+Section: 工具
+Depends: mobilesubstrate, com.opa334.ccsupport, firmware (>= 15.0)
+Architecture: iphoneos-arm64
+Version: 2.2
+Installed-Size: 3040
+Filename: debs/滚动长截图-2.2-rootless.deb
+Size: 813656
+MD5sum: 7887c13a0a9c67d868f1e30d69c8178a
+SHA1: 4906e652caa561aff9be6d8fa81ad5377ba0bf25
+SHA256: f43f9a661f230ae23d3ba0f389670a0259ebc0a79d23b0b182c4bc4e123a825c
+
+Package: com.ntonia.scrollshotcc
+Name: 滚动长截图
+Description: 启动方式：URL链接、控制中心模块、实体按键，点击预览进入编辑界面，支持自定义调节长截图区域。
+Icon: https://raw.githubusercontent.com/ytj291148207-design/changjietu-CC/main/icons/ScrollshotCC-F.png
+Maintainer: Ntonia
+Author: Ntonia
+Section: 工具
+Depends: mobilesubstrate, com.opa334.ccsupport, firmware (>= 15.0)
+Architecture: iphoneos-arm64e
+Version: 2.2
+Installed-Size: 3040
+Filename: debs/滚动长截图-2.2-roothide.deb
+Size: 1457082
+MD5sum: 86e658321cc3f46378fca3935dfaadd2
+SHA1: 6be9c6ea97ac23e00583caa6f9674a102bd713ec
+SHA256: 207d1f437d10a7d1b05a9aceee9ef1e0410103063b7c49ce42f6c241dacf8bf4
+
+Package: com.ntonia.scrollshotcc.global
+Name: 滚动长截图-注入版
+Version: 2.1
+Architecture: iphoneos-arm64
+Description: 注入任意 App 的滚动长截图，单指长按/摇一摇/三指双击触发/快捷指令URL
+Maintainer: Ntonia
+Author: Ntonia
+Section: 工具
+Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0)
+Filename: debs/滚动长截图-注入版-2.1-rootless.deb
+Size: 1160764
+MD5sum: 73586d0080f68b1b18a213da26b43cb1
+SHA1: 568a0cf2a1e524fc18357fea293b04d49f030a9b
+SHA256: b7daad9e9d409c7280427c27313d32a2ac5127f52a1793c16f8fc66fe93cc8d0
+
+Package: com.ntonia.scrollshotcc.global
+Name: 滚动长截图-注入版
+Version: 2.1
+Architecture: iphoneos-arm64e
+Description: 注入任意 App 的滚动长截图，单指长按/摇一摇/三指双击触发/快捷指令URL
+Maintainer: Ntonia
+Author: Ntonia
+Section: 工具
+Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0)
+Filename: debs/滚动长截图-注入版-2.1-roothide.deb
+Size: 1160730
+MD5sum: 8f7ee9acc7d61af96c1916716da6fbf2
+SHA1: c47a4f01cc2c3398947782f28503555bccd9f7eb
+SHA256: f21f23509963564981f7f22b4f25923460a790a5c631e35577444ee43a012d78
+
 Package: com.ntonia.stayshot-edit
 Section: 美化插件
 Maintainer: Ntonia
@@ -442,77 +753,120 @@ MD5sum: 5ae8f1fda70cc12c9439b56841de99d1
 SHA1: e374c6d34961e2d08a55fc23c04395a477dba916
 SHA256: 938a1e681db3c095738e28b0809c66aaec0022d9653efe8444263115f06c3b40
 
-Package: com.ntonia.scrollshotassets
-Name: 套壳素材包
-Version: 1.0.0
-Architecture: iphoneos-arm64e
-Description: 滚动长截图真实设备套壳素材（204款），供截图工具选择使用。
-Icon: https://raw.githubusercontent.com/ytj291148207-design/changjietu-CC/main/icons/ScrollshotAssets.png
+Package: com.ntonia.stayshot-sucai
+Section: 美化插件
 Maintainer: Ntonia
+Architecture: iphoneos-arm64
+Version: 1.0.0
+Depends: mobilesubstrate, firmware (>= 15.0)
+Replaces: com.susudear.stayshot.markup,com.susudear.susuocr,com.susudear.stayshot.long-screenshot,com.susudear.stayshot,com.ntonia.stayshot-edit
+Description: 航·中文大字素材
+Name: StayShot-中文大字素材
 Author: Ntonia
-Section: 工具
-Depends: firmware (>= 15.0)
-Filename: debs/套壳素材包-1.0.0-roothide.deb
-Size: 30705980
-MD5sum: 1c6fb25431e8550b4c3e5806df99f526
-SHA1: d52a13fa12c3a38388e01652b43626506dd75269
-SHA256: 418f57ff3afaab632f4124f4de47298f34e3e87a27c01424ef1a66178136961a
+Filename: debs/StayShot-中文大字素材-arm64.deb
+Size: 63292
+MD5sum: 0bce02b3dd33b3fcf0061b28dd8d926e
+SHA1: 60fdd8f0eee67d2b30d878e5df243edb9fd54c60
+SHA256: a10dd71467b4e3456aba9c3e8b88b5182f4e058b88051b10884cd89e80b56e7c
 
-Package: com.ntonia.scrollshotassets
-Name: 套壳素材包
+Package: com.ntonia.stayshot-sucai
+Section: 美化插件
+Maintainer: Ntonia
+Architecture: iphoneos-arm64e
+Version: 1.0.0
+Depends: mobilesubstrate, firmware (>= 15.0)
+Replaces: com.susudear.stayshot.markup,com.susudear.susuocr,com.susudear.stayshot.long-screenshot,com.susudear.stayshot,com.ntonia.stayshot-edit
+Description: 航·中文大字素材
+Name: StayShot-中文大字素材
+Author: Ntonia
+Filename: debs/StayShot-中文大字素材-arm64e.deb
+Size: 63220
+MD5sum: b0cf244dba4adac06e357c8a53269304
+SHA1: 7356221810ca17c7ce690b9c24b032c9bae7a210
+SHA256: 2ea25115620cfe8ece5ea086ec7ebb0eba3f14d8fc4e62b67e06d30613bbbe6b
+
+Package: com.ntonia.zijiushenqi
+Name: 自救神器
 Version: 1.0.0
 Architecture: iphoneos-arm64
-Description: 滚动长截图真实设备套壳素材（204款），供截图工具选择使用。
-Icon: https://raw.githubusercontent.com/ytj291148207-design/changjietu-CC/main/icons/ScrollshotAssets.png
+Description: 自定义按键触发安全模式拯救手机
 Maintainer: Ntonia
 Author: Ntonia
 Section: 工具
-Depends: firmware (>= 15.0)
-Filename: debs/套壳素材包-1.0.0-rootless.deb
-Size: 30705976
-MD5sum: 04a5b8e34e82a06ed392d1726c0617cc
-SHA1: 3470e4bbd4f662d844cb27440601e231f8270b97
-SHA256: d229e2da29a061d83ebe274dcb32e5969044a957c8c2f6697cb61f98dfdadad3
+Depends: firmware (>= 15.0), firmware (<< 17.4), mobilesubstrate
+Icon: https://raw.githubusercontent.com/Ntonia-ios/repo/main/icon/%E8%87%AA%E6%95%91%E7%A5%9E%E5%99%A8.png
+Filename: debs/自救神器-1.0.0-rootless.deb
+Size: 426878
+MD5sum: 946a8400669d2654d3a38a410c3e5c4f
+SHA1: a0401480d7b5479adb4698f764a4e1dda3d9c6e6
+SHA256: 9c2bc09436c8792f4f798783b9ac874898a3555bfe0580cac064caa3b987ee77
 
-Package: com.ntonia.fadetorch
-Name: 手电筒调试
-Description: 手电筒LED灯调试，多种模式自行测试
-Icon: https://raw.githubusercontent.com/ytj291148207-design/FadeTorch-Jailbreak/main/icon.png
-Homepage: https://github.com/ytj291148207-design/FadeTorch-Jailbreak
-Maintainer: Ntonia
-Author: Ntonia
-Section: 工具
-Depends: mobilesubstrate, firmware (>= 15.0)
-Conflicts: com.minis.fadetorch
-Replaces: com.minis.fadetorch
+Package: com.ntonia.zijiushenqi
+Name: 自救神器
+Version: 1.0.0
 Architecture: iphoneos-arm64e
-Version: 1.7.1+roothide
-Installed-Size: 652
-Filename: debs/手电筒调试-1.7.1-roothide.deb
-Size: 247444
-MD5sum: 4635a6bbc820be4175fbbd30b56465de
-SHA1: 9fb4211491ef56b243a8e12c2007a6dee2b4ac0d
-SHA256: 4fcd1f4433f3202d3b586a42b308c366e5859c2349f414e92765b56b6c34def6
-
-Package: com.ntonia.fadetorch
-Name: 手电筒调试
-Description: 手电筒LED灯调试，多种模式自行测试
-Icon: https://raw.githubusercontent.com/ytj291148207-design/FadeTorch-Jailbreak/main/icon.png
-Homepage: https://github.com/ytj291148207-design/FadeTorch-Jailbreak
+Description: 自定义按键触发安全模式拯救手机
 Maintainer: Ntonia
 Author: Ntonia
 Section: 工具
-Depends: mobilesubstrate, firmware (>= 15.0)
-Conflicts: com.minis.fadetorch
-Replaces: com.minis.fadetorch
+Depends: firmware (>= 15.0), firmware (<< 17.4), mobilesubstrate
+Icon: https://raw.githubusercontent.com/Ntonia-ios/repo/main/icon/%E8%87%AA%E6%95%91%E7%A5%9E%E5%99%A8.png
+Filename: debs/自救神器-1.0.0-roothide.deb
+Size: 426794
+MD5sum: 66b62c9c885f6a2d284292e2b36fbb08
+SHA1: edbac581ede1a009701444e82ab5aa55c3209016
+SHA256: 97b66208bfa63b74ff4e8460217acc1c812a84123ff4d1a257dd2840c71c20c8
+
+Package: com.opa334.crane
+Section: 工具
+Installed-Size: 3268
+Maintainer: opa334
 Architecture: iphoneos-arm64
-Version: 1.7.1
-Installed-Size: 652
-Filename: debs/手电筒调试-1.7.1-rootless.deb
-Size: 187056
-MD5sum: 54247f2242fd2bca29a15c2b184a5ac3
-SHA1: 3d6a74a2075776dd8e0b338217f0e3369c6f2b11
-SHA256: 1b8f61eafcd52e4a769ac868a3f80dcf3c42e79c9617c43251a51d8091b62ed0
+Version: 1.3.18
+Depends: firmware (>= 11.0), mobilesubstrate, preferenceloader, com.opa334.altlist (>= 1.0.5), com.opa334.libsandy (>= 1.1.6), com.opa334.libundirect (>= 1.1.4) | firmware (<< 14.0)
+Conflicts: com.opa334.cranelite, com.opa334.crane13lite, com.opa334.crane13, com.rpgfarm.slices3, com.subdiox.slices2, com.expetelek.slices
+Description: Multiple containers for your applications!
+Name: Crane
+Author: opa334
+Filename: debs/Crane_1.3.18_iphoneos-arm64.deb
+Size: 606912
+MD5sum: d106cb438c8033e3dca6df8ff81ce9d5
+SHA1: 7dfbb098e08c34156ecd3374c44b912f80144c5d
+SHA256: bdc4362e4c1bbc6a9f013ee6277625f8b76716d5a7a9217692ec971d2e33f09a
+
+Package: com.roothide.patcher
+Name: Patcher-中文版
+Depends: firmware (>= 15.0), libxar1, ldid, file, dpkg, gawk, plutil(>= 0.2.2-1), uikittools(>= 2.1.6-4)
+Description:插件转换器，将插件转换成隐根版本，这款转换器将英文改成中文
+Author: roothide
+Section: 工具
+Icon: https://github.com/roothide/RootHidePatcher/blob/master/derootifier-2-modified.png?raw=true
+Depiction: https://github.com/roothide/RootHidePatcher
+Support: https://github.com/roothide/RootHidePatcher
+Architecture: iphoneos-arm64e
+Version: 2.1.5
+Installed-Size: 2476
+Filename: debs/插件转换器-中文版.deb
+Size: 894740
+MD5sum: 328186290f25afba4e985ae488e0f435
+SHA1: eb0cf29b38add5d4f34dd8d6a161a46d738de754
+SHA256: 8212edb9580f76e4bd4d7b704f3f29ecfbca39605d1d92b465417ec8efaf3356
+
+Package: com.saoqiang.switchart
+Name: 骚强动态开关
+Description: 全局 UISwitch 双层动态素材
+Maintainer: 骚强
+Author: 骚强
+Section: 工具
+Depends: mobilesubstrate, preferenceloader, roothide, firmware (>= 15.0)
+Architecture: iphoneos-arm64e
+Version: 0.1.3-13
+Installed-Size: 624
+Filename: debs/骚强动态开关_roothide.deb
+Size: 225642
+MD5sum: be18f5463cd8777a37bd14a59820cc3e
+SHA1: c02a42673fe0f39c0022b7894c317ffe1a3ae940
+SHA256: 7385d3255b31b8cb21d199bebd39cb809263ce5fc929d96b315a9e242adbbaaa
 
 Package: com.simon.ccglow
 Name: 控制中心发光
@@ -562,58 +916,6 @@ MD5sum: 9819fb7ef0559422684adcda238dbe19
 SHA1: d49fe7f86a6896deb4daf9822148f358fc8fb62f
 SHA256: 5b77e106034964d1c16c663edbf4d05cc1c0247934827e2a5f3df33a39040441
 
-Package: com.roothide.patcher
-Name: Patcher-中文版
-Depends: firmware (>= 15.0), libxar1, ldid, file, dpkg, gawk, plutil(>= 0.2.2-1), uikittools(>= 2.1.6-4)
-Description:插件转换器，将插件转换成隐根版本，这款转换器将英文改成中文
-Author: roothide
-Section: 工具
-Icon: https://github.com/roothide/RootHidePatcher/blob/master/derootifier-2-modified.png?raw=true
-Depiction: https://github.com/roothide/RootHidePatcher
-Support: https://github.com/roothide/RootHidePatcher
-Architecture: iphoneos-arm64e
-Version: 2.1.5
-Installed-Size: 2476
-Filename: debs/插件转换器-中文版.deb
-Size: 894740
-MD5sum: 328186290f25afba4e985ae488e0f435
-SHA1: eb0cf29b38add5d4f34dd8d6a161a46d738de754
-SHA256: 8212edb9580f76e4bd4d7b704f3f29ecfbca39605d1d92b465417ec8efaf3356
-
-Package: com.ntonia.perfectgrabber
-Name: 游戏便捷卡片
-Description: 游戏界面下拉通知栏感受震动呼出卡片，再次下拉展开播放控制
-Maintainer: Ntonia
-Author: Ntonia
-Section: 工具
-Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0)
-Architecture: iphoneos-arm64e
-Version: 3.0+roothide
-Installed-Size: 1032
-Icon: https://raw.githubusercontent.com/ytj291148207-design/Ntonia-GameCard/main/icon/NtoniaGameCard.png
-Filename: debs/游戏便捷卡片_3.0_roothide.deb
-Size: 364986
-MD5sum: 5765795d93260e8ee5f56eca16dd1063
-SHA1: b941705d7e5e3555d789f3fe252b0c40063f5e5b
-SHA256: 144316d09a94ad2c775b551cea416eb2d791c30f28a7de0f4f6d8a86962b31a6
-
-Package: com.ntonia.perfectgrabber
-Name: 游戏便捷卡片
-Description: 游戏界面下拉通知栏感受震动呼出卡片，再次下拉展开播放控制
-Maintainer: Ntonia
-Author: Ntonia
-Section: 工具
-Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0)
-Architecture: iphoneos-arm64
-Version: 3.0
-Installed-Size: 1032
-Icon: https://raw.githubusercontent.com/ytj291148207-design/Ntonia-GameCard/main/icon/NtoniaGameCard.png
-Filename: debs/游戏便捷卡片_3.0_rootless.deb
-Size: 228298
-MD5sum: 9fe0b57fb69dabe54c40b87b1e348f63
-SHA1: b6c9446467d7235ee71085d4ba20f4b296d444a0
-SHA256: 20aa323d3c04c38c3d36e0ee6d8b104dee05a74ea465f0d3d9928bd02ad7c1e5
-
 Author: Spark & Dennis D. Bednarz
 Architecture: iphoneos-arm64
 Maintainer: Spark
@@ -634,270 +936,3 @@ MD5sum: 069b3abe4e9317ea301568357dd59ea1
 SHA1: 34ac02aebc8f633fdba518304b4b7c69dd535ed9
 SHA256: 9ac5bb5d7c2fc0e98e749f257394859ab365f01fdad62fd0f956dccf7b012bf9
 
-Package: com.ntonia.scrollshotcc
-Name: 滚动长截图
-Description: 启动方式：URL链接、控制中心模块、实体按键，点击预览进入编辑界面，支持自定义调节长截图区域。
-Icon: https://raw.githubusercontent.com/ytj291148207-design/changjietu-CC/main/icons/ScrollshotCC-F.png
-Maintainer: Ntonia
-Author: Ntonia
-Section: 工具
-Depends: mobilesubstrate, com.opa334.ccsupport, firmware (>= 15.0)
-Architecture: iphoneos-arm64e
-Version: 2.1
-Installed-Size: 2892
-Filename: debs/滚动长截图-2.1-roothide.deb
-Size: 1385050
-MD5sum: 20068c657fa18c7fe9235f6c3c337c7c
-SHA1: 58935967d4e84a9388f73971c7e8348e506c62a0
-SHA256: 6852289ea2bd25417088ca9f71405a6195d02712b7558c0b9318241655d92d06
-
-Package: com.ntonia.scrollshotcc
-Name: 滚动长截图
-Description: 启动方式：URL链接、控制中心模块、实体按键，点击预览进入编辑界面，支持自定义调节长截图区域。
-Icon: https://raw.githubusercontent.com/ytj291148207-design/changjietu-CC/main/icons/ScrollshotCC-F.png
-Maintainer: Ntonia
-Author: Ntonia
-Section: 工具
-Depends: mobilesubstrate, com.opa334.ccsupport, firmware (>= 15.0)
-Architecture: iphoneos-arm64
-Version: 2.1
-Installed-Size: 2892
-Filename: debs/滚动长截图-2.1-rootless.deb
-Size: 775858
-MD5sum: 34e95a4aa34c88dba28ed34038c40534
-SHA1: 8efecaf968e1ec9fdb74e396a6b7c4c3a5120d7d
-SHA256: b8cd84f9e6809b89fb6b11a10a483a2220ca267de7eb6d26a9b2a9d3753540b9
-
-Package: com.ntonia.scrollshotcc.global
-Name: 滚动长截图-注入版
-Version: 2.1
-Architecture: iphoneos-arm64e
-Description: 注入任意 App 的滚动长截图，单指长按/摇一摇/三指双击触发/快捷指令URL
-Maintainer: Ntonia
-Author: Ntonia
-Section: 工具
-Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0)
-Filename: debs/滚动长截图-注入版-2.1-roothide.deb
-Size: 1160730
-MD5sum: 8f7ee9acc7d61af96c1916716da6fbf2
-SHA1: c47a4f01cc2c3398947782f28503555bccd9f7eb
-SHA256: f21f23509963564981f7f22b4f25923460a790a5c631e35577444ee43a012d78
-
-Package: com.ntonia.scrollshotcc.global
-Name: 滚动长截图-注入版
-Version: 2.1
-Architecture: iphoneos-arm64
-Description: 注入任意 App 的滚动长截图，单指长按/摇一摇/三指双击触发/快捷指令URL
-Maintainer: Ntonia
-Author: Ntonia
-Section: 工具
-Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0)
-Filename: debs/滚动长截图-注入版-2.1-rootless.deb
-Size: 1160764
-MD5sum: 73586d0080f68b1b18a213da26b43cb1
-SHA1: 568a0cf2a1e524fc18357fea293b04d49f030a9b
-SHA256: b7daad9e9d409c7280427c27313d32a2ac5127f52a1793c16f8fc66fe93cc8d0
-
-Package: com.ntonia.batterycycletime
-Name: 电池周期
-Description: 此插件主要的作用是停止充电后记录亮屏与息屏的时间，便于查看续航与app耗电是否有正常；新增充电记录详情，调取MiniWatts的检测方法，取纳实用功能简化内容。
- .
- 新增控制中心cc模块，点击与长按即可展示卡片显示亮屏/熄屏/合计详情；素材太阳转圈圈可在设置-控制中心-电池周期模块点击进入调节转速。
- .
- 素材不喜欢可自行filza跳转到插件路径更换自己的素材。
-Maintainer: Ntonia
-Author: Ntonia
-Section: 工具
-Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0), com.opa334.ccsupport
-Icon: https://cdn.jsdelivr.net/gh/ytj291148207-design/Ntonia-GameCard@e4a9c27fbfbbacf6dfa24833b64a1b9e043741c7/BatteryCycleTime/icon/icon-sileo.png
-Architecture: iphoneos-arm64e
-Version: 5.02+roothide
-Installed-Size: 1460
-Filename: debs/电池周期_5.02_roothide.deb
-Size: 303498
-MD5sum: f70f16d77b916eafff28eea481945d6b
-SHA1: 683f5090a5d30fed14192702b7bb2971bc4687b8
-SHA256: d495ea2e26b5f183ceb38266d4f3723d3e1b074dfe92072d7a54c36f327139f4
-
-Package: com.ntonia.batterycycletime
-Name: 电池周期
-Description: 此插件主要的作用是停止充电后记录亮屏与息屏的时间，便于查看续航与app耗电是否有正常；新增充电记录详情，调取MiniWatts的检测方法，取纳实用功能简化内容。
- .
- 新增控制中心cc模块，点击与长按即可展示卡片显示亮屏/熄屏/合计详情；素材太阳转圈圈可在设置-控制中心-电池周期模块点击进入调节转速。
- .
- 素材不喜欢可自行filza跳转到插件路径更换自己的素材。
-Maintainer: Ntonia
-Author: Ntonia
-Section: 工具
-Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0), com.opa334.ccsupport
-Icon: https://cdn.jsdelivr.net/gh/ytj291148207-design/Ntonia-GameCard@e4a9c27fbfbbacf6dfa24833b64a1b9e043741c7/BatteryCycleTime/icon/icon-sileo.png
-Architecture: iphoneos-arm64
-Version: 5.02
-Installed-Size: 1460
-Filename: debs/电池周期_5.02_rootless.deb
-Size: 303454
-MD5sum: 525389518d983ed3a5ae34e2233fad9d
-SHA1: 479b1f784dd149f3c06d2715b6048e3c08b5a7ce
-SHA256: 302277cc904a074ad16ddc4578f2ceafebb472c521e3429f59b5362429cf7a86
-
-Package: com.ntonia.repo.info
-Name: A-空包说明
-Version: 1.0.0
-Architecture: all
-Maintainer: Ntonia
-Section: Utilities
-Description: qq：291148207
-Author: Ntonia
-SileoDepiction: https://ntonia-ios.github.io/repo/depictions/com.ntonia.repo.info.json
-Icon: https://ntonia-ios.github.io/repo/icon/A-kbsm.png
-Filename: debs/空包说明.deb
-Size: 712
-MD5sum: c84c7a357aa2f52a70c2828f3b1f18f4
-SHA1: 9f01397a8439d5af774d1ae36fa839166b865917
-SHA256: 7c7ee26b4d4f640994ee71c16f90d7c469a5de7838bca728ee9ed39f0e74ae9a
-
-Package: com.ntonia.cclighttime
-Name: 自动锁定cc模块
-Description: 自定义多少时间锁屏控制中心模块（适配 iOS 16–17.3.1，无根/隐根双版本）
-Icon: https://raw.githubusercontent.com/ytj291148207-design/Ntonia-GameCard/cclighttime-rootHide-fix/CCLightTime/art/package-icon-sileo.png
-Maintainer: Ntonia
-Author: Ntonia
-Section: CC模块
-Depends: com.opa334.ccsupport, firmware (>= 15.0)
-Architecture: iphoneos-arm64e
-Version: 0.1.31
-Installed-Size: 472
-Filename: debs/自动锁定_0.1.31_roothide.deb
-Size: 84320
-MD5sum: 2bbb26046641c7a8c1d8f4cdc64c0e4f
-SHA1: f9b4fbc89a481ef99f2b0f8460ba23054ca696c8
-SHA256: 9b859dd10ebb3db9259d38260b9640ec1447a60bd26b10a6dcd47c923c3571df
-
-Package: com.ntonia.cclighttime
-Name: 自动锁定cc模块
-Description: 自定义多少时间锁屏控制中心模块（适配 iOS 16–17.3.1，无根/隐根双版本）
-Icon: https://raw.githubusercontent.com/ytj291148207-design/Ntonia-GameCard/cclighttime-rootHide-fix/CCLightTime/art/package-icon-sileo.png
-Maintainer: Ntonia
-Author: Ntonia
-Section: CC模块
-Depends: com.opa334.ccsupport, firmware (>= 15.0)
-Architecture: iphoneos-arm64
-Version: 0.1.31
-Installed-Size: 472
-Filename: debs/自动锁定_0.1.31_rootless.deb
-Size: 61110
-MD5sum: 5e784920ad9f2ab8cf1a8be85dc1746c
-SHA1: 80b8f326d73e37fdbbe8f76c51fc1f0e8bff56bd
-SHA256: 62e70480203f7e782d0da2c9088a265373055f850e1f3a52d260490da53cd10a
-
-Package: com.ntonia.zijiushenqi
-Name: 自救神器
-Version: 1.0.0
-Architecture: iphoneos-arm64e
-Description: 自定义按键触发安全模式拯救手机
-Maintainer: Ntonia
-Author: Ntonia
-Section: 工具
-Depends: firmware (>= 15.0), firmware (<< 17.4), mobilesubstrate
-Icon: https://raw.githubusercontent.com/Ntonia-ios/repo/main/icon/%E8%87%AA%E6%95%91%E7%A5%9E%E5%99%A8.png
-Filename: debs/自救神器-1.0.0-roothide.deb
-Size: 426794
-MD5sum: 66b62c9c885f6a2d284292e2b36fbb08
-SHA1: edbac581ede1a009701444e82ab5aa55c3209016
-SHA256: 97b66208bfa63b74ff4e8460217acc1c812a84123ff4d1a257dd2840c71c20c8
-
-Package: com.ntonia.zijiushenqi
-Name: 自救神器
-Version: 1.0.0
-Architecture: iphoneos-arm64
-Description: 自定义按键触发安全模式拯救手机
-Maintainer: Ntonia
-Author: Ntonia
-Section: 工具
-Depends: firmware (>= 15.0), firmware (<< 17.4), mobilesubstrate
-Icon: https://raw.githubusercontent.com/Ntonia-ios/repo/main/icon/%E8%87%AA%E6%95%91%E7%A5%9E%E5%99%A8.png
-Filename: debs/自救神器-1.0.0-rootless.deb
-Size: 426878
-MD5sum: 946a8400669d2654d3a38a410c3e5c4f
-SHA1: a0401480d7b5479adb4698f764a4e1dda3d9c6e6
-SHA256: 9c2bc09436c8792f4f798783b9ac874898a3555bfe0580cac064caa3b987ee77
-
-Package: com.ntonia.lockscreenheader
-Name: 锁屏信息隐藏
-Description: 一键隐藏锁屏时间上方的日期/天气内联信息，保留大号时间。适配 iOS 15.0–17.3.1。
-Maintainer: Ntonia
-Author: Ntonia
-Section: 工具
-Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0), firmware (<< 17.4)
-Architecture: iphoneos-arm64e
-Version: 0.1.4+roothide
-Installed-Size: 344
-Filename: debs/锁屏信息隐藏_0.1.4_RootHide.deb
-Size: 12446
-MD5sum: 58007f8c37ca4c7625cb136ca1a1345a
-SHA1: ee613d789b6b66e8341b15fd712440d5dfefd885
-SHA256: 879337e7bb34cc7ee43a47295bd1e91d2a081649846fb0b9831767123e67a132
-
-Package: com.ntonia.lockscreenheader
-Name: 锁屏信息隐藏
-Description: 一键隐藏锁屏时间上方的日期/天气内联信息，保留大号时间。适配 iOS 15.0–17.3.1。
-Maintainer: Ntonia
-Author: Ntonia
-Section: 工具
-Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0), firmware (<< 17.4)
-Architecture: iphoneos-arm64
-Version: 0.1.4
-Installed-Size: 344
-Filename: debs/锁屏信息隐藏_0.1.4_Rootless.deb
-Size: 12468
-MD5sum: c738aabb0ec8615240c6d2bf55698f13
-SHA1: ad6f0c9445c588233f4179bbf639493ffea78e4c
-SHA256: 48d8c67129101b6f70fbf78da791ec661f935423216e87fcd6d12c680fcd614f
-
-Package: com.ntonia.airdropdeb2sileo
-Name: 隔空投送兼容Sileo
-Version: 1.0.0
-Architecture: iphoneos-arm64e
-Description: 隔空投送deb文件可选择sileo打开
-Maintainer: Ntonia
-Author: Ntonia
-Section: 工具
-Depends: mobilesubstrate, firmware (>= 15.0), firmware (<< 17.4)
-Icon: https://raw.githubusercontent.com/ytj291148207-design/AirDropDeb2Sileo-Jailbreak/main/icon.png
-Filename: debs/隔空投送兼容Sileo-1.0.0-roothide.deb
-Size: 256290
-MD5sum: 97297ea1f0459a893dbb3c054bd330b9
-SHA1: 9039e103103a19bb1e79bafc83052c1b5328cdc7
-SHA256: 8fcf6f38e9ff4ca258300179355a5d34d66dc320e5783f9a3bfed76a197c207d
-
-Package: com.ntonia.airdropdeb2sileo
-Name: 隔空投送兼容Sileo
-Version: 1.0.0
-Architecture: iphoneos-arm64
-Description: 隔空投送deb文件可选择sileo打开
-Maintainer: Ntonia
-Author: Ntonia
-Section: 工具
-Depends: mobilesubstrate, firmware (>= 15.0), firmware (<< 17.4)
-Icon: https://raw.githubusercontent.com/ytj291148207-design/AirDropDeb2Sileo-Jailbreak/main/icon.png
-Filename: debs/隔空投送兼容Sileo-1.0.0-rootless.deb
-Size: 256328
-MD5sum: bb0363ece3b640b2cb095f12d4b8dd21
-SHA1: af99c066cbf74f683283666b339cd184c3f77d99
-SHA256: f0f0619362fee2409df8ccb6d046f6885a31eb113819c9ee38f8f00979f3d08a
-
-Package: com.saoqiang.switchart
-Name: 骚强动态开关
-Description: 全局 UISwitch 双层动态素材
-Maintainer: 骚强
-Author: 骚强
-Section: 工具
-Depends: mobilesubstrate, preferenceloader, roothide, firmware (>= 15.0)
-Architecture: iphoneos-arm64e
-Version: 0.1.3-13
-Installed-Size: 624
-Filename: debs/骚强动态开关_roothide.deb
-Size: 225642
-MD5sum: be18f5463cd8777a37bd14a59820cc3e
-SHA1: c02a42673fe0f39c0022b7894c317ffe1a3ae940
-SHA256: 7385d3255b31b8cb21d199bebd39cb809263ce5fc929d96b315a9e242adbbaaa
